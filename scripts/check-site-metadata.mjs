@@ -34,11 +34,11 @@ globalThis.document = {
 };
 
 const { updateSiteMetadata } = await importTypeScript(fs.readFileSync('src/lib/siteMetadata.ts', 'utf8'));
-for (const name of ['Bankera', 'Ocean Finance', 'North & South <Bank>', '']) {
+for (const name of ['LLOYDS Bank', 'Ocean Finance', 'North & South <Bank>', '']) {
   updateSiteMetadata(name);
-  assert.equal(document.title, name || 'Secure Digital Banking');
+  assert.equal(document.title, name || 'LLOYDS Bank');
   for (const meta of tags) {
-    assert.ok(meta.attrs.content.toLowerCase().includes((name || 'Banking').toLowerCase()), `Missing brand in ${JSON.stringify(meta.attrs)}`);
+    assert.ok(meta.attrs.content.toLowerCase().includes((name || 'LLOYDS Bank').toLowerCase()), `Missing brand in ${JSON.stringify(meta.attrs)}`);
     assert.doesNotMatch(meta.attrs.content, /betashares|Old site title/i);
   }
 }
@@ -47,7 +47,7 @@ assert.equal(tags.length, 11, 'Updates should reuse existing tags');
 // Check fallback behavior for cached/database legacy branding without loading React.
 const brandingText = fs.readFileSync('src/contexts/BrandingContext.tsx', 'utf8');
 const brandingSource = ts.createSourceFile('BrandingContext.tsx', brandingText, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
-const wanted = new Set(['LEGACY_BRAND_WORD', 'DEFAULT_BRANDING', 'cleanText', 'cleanBrandText', 'matchReplacementCase', 'applyBrandingToText']);
+const wanted = new Set(['LEGACY_BRAND_WORD', 'LEGACY_BRAND_NAME', 'SITE_PALETTES', 'DEFAULT_BRANDING', 'cleanText', 'cleanOptionalText', 'cleanBrandText', 'cleanLogoSize', 'normalizePalette', 'cleanHttpUrl', 'normalizeBranding', 'applyBrandingToText']);
 const declarations = [];
 for (const statement of brandingSource.statements) {
   if (ts.isFunctionDeclaration(statement) && wanted.has(statement.name?.text)) declarations.push(statement.getText(brandingSource));
@@ -55,11 +55,32 @@ for (const statement of brandingSource.statements) {
     declarations.push(statement.getText(brandingSource));
   }
 }
-const branding = await importTypeScript(`${declarations.join('\n')}\nexport { cleanBrandText };`);
+const branding = await importTypeScript(`${declarations.join('\n')}\nexport { cleanBrandText, normalizeBranding };`);
 assert.doesNotMatch(JSON.stringify(branding.DEFAULT_BRANDING), /betashares/i);
 assert.equal(branding.cleanBrandText(' BetaShares ', 'Banking'), 'Banking');
-assert.equal(branding.cleanBrandText('Bankera', 'Banking'), 'Bankera');
+assert.equal(branding.cleanBrandText('Ocean Finance', 'Banking'), 'Ocean Finance');
+for (const name of ['VTB Capital', 'vtb capital', 'VTB', 'BetaShares', 'Bankera', ' bankera ', 'Banking']) {
+  assert.equal(branding.cleanBrandText(name, 'LLOYDS Bank'), 'LLOYDS Bank');
+}
+assert.equal(branding.applyBrandingToText('VTB Capital / VTB / BETASHARES / LLOYDS Bank'), 'LLOYDS Bank / LLOYDS Bank / LLOYDS Bank / LLOYDS Bank');
 assert.equal(branding.applyBrandingToText('Why BetaShares', { brandKeyword: 'Bankera' }), 'Why Bankera');
-assert.equal(branding.applyBrandingToText('Why BetaShares'), 'Why Banking');
+assert.equal(branding.applyBrandingToText('Why BetaShares'), 'Why LLOYDS Bank');
+for (const saved of [
+  { brandName: 'Bankera', brandKeyword: 'Bankera', navbarLogoUrl: 'data:image/png;base64,OLD', institutionalDescription: 'Welcome to Bankera' },
+  { brand_name: 'Bankera', brand_keyword: 'Bankera', navbar_logo_url: '/old-logo.png', institutional_description: 'Welcome to Bankera' },
+  { brandName: 'VTB Capital', brandKeyword: 'VTB', navbarLogoUrl: 'data:image/png;base64,OLD', institutionalDescription: 'Welcome to VTB Capital' },
+  { brand_name: 'VTB Capital', brand_keyword: 'VTB', navbar_logo_url: '/old-logo.png', institutional_description: 'Welcome to VTB Capital' },
+]) {
+  const normalized = branding.normalizeBranding(saved);
+  assert.equal(normalized.brandName, 'LLOYDS Bank');
+  assert.equal(normalized.brandKeyword, 'LLOYDS Bank');
+  assert.equal(normalized.navbarLogoUrl, '/lloyds-bank.svg');
+  assert.equal(normalized.institutionalDescription, 'Welcome to LLOYDS Bank');
+  updateSiteMetadata(normalized.brandName);
+  assert.equal(document.title, 'LLOYDS Bank', 'Saved legacy branding must not restore the old tab title');
+}
+const manifest = JSON.parse(fs.readFileSync('public/site.webmanifest', 'utf8'));
+assert.equal(manifest.name, 'LLOYDS Bank');
+assert.match(fs.readFileSync('index.html', 'utf8'), /<title>LLOYDS Bank<\/title>/);
 delete globalThis.document;
 console.log('Metadata checks passed: static cleanup, CRM brand changes, missing/duplicate tags, legacy fallback.');

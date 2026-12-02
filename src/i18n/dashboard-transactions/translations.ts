@@ -10,7 +10,6 @@ registerTranslations({
     'dashboardTransactions.subtitle': 'View and search your transaction history',
 
     'dashboardTransactions.tabs.banking': 'Banking',
-    'dashboardTransactions.tabs.crypto': 'Crypto',
 
     'dashboardTransactions.fiat.searchPlaceholder': 'Search transactions...',
     'dashboardTransactions.fiat.count': 'transactions',
@@ -40,44 +39,6 @@ registerTranslations({
     'dashboardTransactions.fiat.filters.categories.bills': 'Bills',
     'dashboardTransactions.fiat.filters.categories.withdrawal': 'Withdrawal',
 
-    'dashboardTransactions.crypto.searchPlaceholder': 'Search crypto transactions...',
-    'dashboardTransactions.crypto.count': 'transactions',
-    'dashboardTransactions.crypto.count.one': 'transaction',
-    'dashboardTransactions.crypto.count.few': 'transactions',
-    'dashboardTransactions.crypto.count.many': 'transactions',
-    'dashboardTransactions.crypto.count.other': 'transactions',
-    'dashboardTransactions.crypto.empty': 'No crypto transactions match your filters',
-    'dashboardTransactions.crypto.transactionsCard': 'Transactions',
-
-    'dashboardTransactions.crypto.status.completed': 'Completed',
-    'dashboardTransactions.crypto.status.pending': 'Pending',
-    'dashboardTransactions.crypto.status.failed': 'Failed',
-
-    'dashboardTransactions.crypto.filters.types.all': 'All Types',
-    'dashboardTransactions.crypto.filters.types.buy': 'Buy',
-    'dashboardTransactions.crypto.filters.types.sell': 'Sell',
-    'dashboardTransactions.crypto.filters.types.send': 'Send',
-    'dashboardTransactions.crypto.filters.types.receive': 'Receive',
-    'dashboardTransactions.crypto.filters.types.swap': 'Swap',
-
-    'dashboardTransactions.crypto.filters.symbols.all': 'All Coins',
-    'dashboardTransactions.crypto.filters.symbols.BTC': 'Bitcoin',
-    'dashboardTransactions.crypto.filters.symbols.ETH': 'Ethereum',
-    'dashboardTransactions.crypto.filters.symbols.SOL': 'Solana',
-    'dashboardTransactions.crypto.filters.symbols.DOGE': 'Dogecoin',
-    'dashboardTransactions.crypto.filters.symbols.USDT': 'Tether',
-    'dashboardTransactions.crypto.filters.symbols.USDC': 'USD Coin',
-
-    'dashboardTransactions.crypto.details.type': 'Type',
-    'dashboardTransactions.crypto.details.asset': 'Asset',
-    'dashboardTransactions.crypto.details.amount': 'Amount',
-    'dashboardTransactions.crypto.details.pricePerUnit': 'Price per Unit',
-    'dashboardTransactions.crypto.details.totalValue': 'Total Value',
-    'dashboardTransactions.crypto.details.fee': 'Fee',
-    'dashboardTransactions.crypto.details.txHash': 'Tx Hash',
-    'dashboardTransactions.crypto.details.swap': 'Swap',
-    'dashboardTransactions.crypto.details.to': 'to',
-
     'dashboardTransactions.types.credit': 'Credit',
     'dashboardTransactions.types.debit': 'Debit',
     'dashboardTransactions.types.deposit': 'Deposit',
@@ -105,14 +66,12 @@ registerTranslations({
     'dashboardTransactions.common.amountUnavailable': 'Amount unavailable',
     'dashboardTransactions.common.bankingTransaction': 'Banking transaction',
     'dashboardTransactions.common.bankingConfirmation': 'Official banking transaction confirmation generated for customer records.',
-    'dashboardTransactions.common.cryptoConfirmation': 'Official crypto transaction confirmation generated for customer records.',
     'dashboardTransactions.details.heading': 'Transaction details',
     'dashboardTransactions.details.downloadInvoice': 'Download Invoice',
     'dashboardTransactions.details.downloadTitle': 'Download invoice',
     'dashboardTransactions.details.invoiceUnavailable': 'Invoice available when transaction is completed',
     'dashboardTransactions.details.close': 'Close transaction details',
     'dashboardTransactions.details.fiatSubtitle': '{type} transaction — {date}',
-    'dashboardTransactions.details.cryptoSubtitle': '{type} crypto transaction — {date}',
     'dashboardTransactions.details.created': 'Created',
     'dashboardTransactions.details.transactionDate': 'Transaction Date',
     'dashboardTransactions.details.transactionType': 'Transaction Type',
@@ -156,7 +115,6 @@ registerTranslations({
     'dashboardTransactions.subtitle': 'Consultez et recherchez votre historique de transactions',
 
     'dashboardTransactions.tabs.banking': 'Banque',
-    'dashboardTransactions.tabs.crypto': 'Crypto',
 
     'dashboardTransactions.fiat.searchPlaceholder': 'Rechercher des transactions...',
     'dashboardTransactions.fiat.count': 'transactions',
@@ -179,40 +137,6 @@ registerTranslations({
     'dashboardTransactions.fiat.filters.categories.subscription': 'Abonnement',
     'dashboardTransactions.fiat.filters.categories.bills': 'Factures',
     'dashboardTransactions.fiat.filters.categories.withdrawal': 'Retrait',
-
-    'dashboardTransactions.crypto.searchPlaceholder': 'Rechercher des transactions crypto...',
-    'dashboardTransactions.crypto.count': 'transactions',
-    'dashboardTransactions.crypto.empty': 'Aucune transaction crypto ne correspond à vos filtres',
-    'dashboardTransactions.crypto.transactionsCard': 'Transactions',
-
-    'dashboardTransactions.crypto.status.completed': 'Terminée',
-    'dashboardTransactions.crypto.status.pending': 'En attente',
-    'dashboardTransactions.crypto.status.failed': 'Échouée',
-
-    'dashboardTransactions.crypto.filters.types.all': 'Tous les types',
-    'dashboardTransactions.crypto.filters.types.buy': 'Acheter',
-    'dashboardTransactions.crypto.filters.types.sell': 'Vendre',
-    'dashboardTransactions.crypto.filters.types.send': 'Envoyer',
-    'dashboardTransactions.crypto.filters.types.receive': 'Recevoir',
-    'dashboardTransactions.crypto.filters.types.swap': 'Échanger',
-
-    'dashboardTransactions.crypto.filters.symbols.all': 'Toutes les pièces',
-    'dashboardTransactions.crypto.filters.symbols.BTC': 'Bitcoin',
-    'dashboardTransactions.crypto.filters.symbols.ETH': 'Ethereum',
-    'dashboardTransactions.crypto.filters.symbols.SOL': 'Solana',
-    'dashboardTransactions.crypto.filters.symbols.DOGE': 'Dogecoin',
-    'dashboardTransactions.crypto.filters.symbols.USDT': 'Tether',
-    'dashboardTransactions.crypto.filters.symbols.USDC': 'USD Coin',
-
-    'dashboardTransactions.crypto.details.type': 'Type',
-    'dashboardTransactions.crypto.details.asset': 'Actif',
-    'dashboardTransactions.crypto.details.amount': 'Montant',
-    'dashboardTransactions.crypto.details.pricePerUnit': 'Prix unitaire',
-    'dashboardTransactions.crypto.details.totalValue': 'Valeur totale',
-    'dashboardTransactions.crypto.details.fee': 'Frais',
-    'dashboardTransactions.crypto.details.txHash': 'Hash Tx',
-    'dashboardTransactions.crypto.details.swap': 'Échange',
-    'dashboardTransactions.crypto.details.to': 'vers',
   },
 
   de: {
@@ -220,7 +144,6 @@ registerTranslations({
     'dashboardTransactions.subtitle': 'Sehen und durchsuchen Sie Ihren Transaktionsverlauf',
 
     'dashboardTransactions.tabs.banking': 'Banking',
-    'dashboardTransactions.tabs.crypto': 'Krypto',
 
     'dashboardTransactions.fiat.searchPlaceholder': 'Transaktionen suchen...',
     'dashboardTransactions.fiat.count': 'Transaktionen',
@@ -243,40 +166,6 @@ registerTranslations({
     'dashboardTransactions.fiat.filters.categories.subscription': 'Abonnement',
     'dashboardTransactions.fiat.filters.categories.bills': 'Rechnungen',
     'dashboardTransactions.fiat.filters.categories.withdrawal': 'Abhebung',
-
-    'dashboardTransactions.crypto.searchPlaceholder': 'Krypto-Transaktionen suchen...',
-    'dashboardTransactions.crypto.count': 'Transaktionen',
-    'dashboardTransactions.crypto.empty': 'Keine Krypto-Transaktionen entsprechen Ihren Filtern',
-    'dashboardTransactions.crypto.transactionsCard': 'Transaktionen',
-
-    'dashboardTransactions.crypto.status.completed': 'Abgeschlossen',
-    'dashboardTransactions.crypto.status.pending': 'Ausstehend',
-    'dashboardTransactions.crypto.status.failed': 'Fehlgeschlagen',
-
-    'dashboardTransactions.crypto.filters.types.all': 'Alle Typen',
-    'dashboardTransactions.crypto.filters.types.buy': 'Kaufen',
-    'dashboardTransactions.crypto.filters.types.sell': 'Verkaufen',
-    'dashboardTransactions.crypto.filters.types.send': 'Senden',
-    'dashboardTransactions.crypto.filters.types.receive': 'Empfangen',
-    'dashboardTransactions.crypto.filters.types.swap': 'Tauschen',
-
-    'dashboardTransactions.crypto.filters.symbols.all': 'Alle Coins',
-    'dashboardTransactions.crypto.filters.symbols.BTC': 'Bitcoin',
-    'dashboardTransactions.crypto.filters.symbols.ETH': 'Ethereum',
-    'dashboardTransactions.crypto.filters.symbols.SOL': 'Solana',
-    'dashboardTransactions.crypto.filters.symbols.DOGE': 'Dogecoin',
-    'dashboardTransactions.crypto.filters.symbols.USDT': 'Tether',
-    'dashboardTransactions.crypto.filters.symbols.USDC': 'USD Coin',
-
-    'dashboardTransactions.crypto.details.type': 'Typ',
-    'dashboardTransactions.crypto.details.asset': 'Asset',
-    'dashboardTransactions.crypto.details.amount': 'Menge',
-    'dashboardTransactions.crypto.details.pricePerUnit': 'Preis pro Einheit',
-    'dashboardTransactions.crypto.details.totalValue': 'Gesamtwert',
-    'dashboardTransactions.crypto.details.fee': 'Gebühr',
-    'dashboardTransactions.crypto.details.txHash': 'Tx-Hash',
-    'dashboardTransactions.crypto.details.swap': 'Tausch',
-    'dashboardTransactions.crypto.details.to': 'zu',
   },
 
   es: {
@@ -284,7 +173,6 @@ registerTranslations({
     'dashboardTransactions.subtitle': 'Consulta y busca tu historial de transacciones',
 
     'dashboardTransactions.tabs.banking': 'Banca',
-    'dashboardTransactions.tabs.crypto': 'Cripto',
 
     'dashboardTransactions.fiat.searchPlaceholder': 'Buscar transacciones...',
     'dashboardTransactions.fiat.count': 'transacciones',
@@ -307,40 +195,6 @@ registerTranslations({
     'dashboardTransactions.fiat.filters.categories.subscription': 'Suscripción',
     'dashboardTransactions.fiat.filters.categories.bills': 'Facturas',
     'dashboardTransactions.fiat.filters.categories.withdrawal': 'Retiro',
-
-    'dashboardTransactions.crypto.searchPlaceholder': 'Buscar transacciones cripto...',
-    'dashboardTransactions.crypto.count': 'transacciones',
-    'dashboardTransactions.crypto.empty': 'Ninguna transacción cripto coincide con tus filtros',
-    'dashboardTransactions.crypto.transactionsCard': 'Transacciones',
-
-    'dashboardTransactions.crypto.status.completed': 'Completada',
-    'dashboardTransactions.crypto.status.pending': 'Pendiente',
-    'dashboardTransactions.crypto.status.failed': 'Fallida',
-
-    'dashboardTransactions.crypto.filters.types.all': 'Todos los tipos',
-    'dashboardTransactions.crypto.filters.types.buy': 'Comprar',
-    'dashboardTransactions.crypto.filters.types.sell': 'Vender',
-    'dashboardTransactions.crypto.filters.types.send': 'Enviar',
-    'dashboardTransactions.crypto.filters.types.receive': 'Recibir',
-    'dashboardTransactions.crypto.filters.types.swap': 'Intercambiar',
-
-    'dashboardTransactions.crypto.filters.symbols.all': 'Todas las monedas',
-    'dashboardTransactions.crypto.filters.symbols.BTC': 'Bitcoin',
-    'dashboardTransactions.crypto.filters.symbols.ETH': 'Ethereum',
-    'dashboardTransactions.crypto.filters.symbols.SOL': 'Solana',
-    'dashboardTransactions.crypto.filters.symbols.DOGE': 'Dogecoin',
-    'dashboardTransactions.crypto.filters.symbols.USDT': 'Tether',
-    'dashboardTransactions.crypto.filters.symbols.USDC': 'USD Coin',
-
-    'dashboardTransactions.crypto.details.type': 'Tipo',
-    'dashboardTransactions.crypto.details.asset': 'Activo',
-    'dashboardTransactions.crypto.details.amount': 'Cantidad',
-    'dashboardTransactions.crypto.details.pricePerUnit': 'Precio por unidad',
-    'dashboardTransactions.crypto.details.totalValue': 'Valor total',
-    'dashboardTransactions.crypto.details.fee': 'Comisión',
-    'dashboardTransactions.crypto.details.txHash': 'Hash Tx',
-    'dashboardTransactions.crypto.details.swap': 'Intercambio',
-    'dashboardTransactions.crypto.details.to': 'a',
   },
 
   it: {
@@ -348,7 +202,6 @@ registerTranslations({
     'dashboardTransactions.subtitle': 'Visualizza e cerca la cronologia delle tue transazioni',
 
     'dashboardTransactions.tabs.banking': 'Bancario',
-    'dashboardTransactions.tabs.crypto': 'Crypto',
 
     'dashboardTransactions.fiat.searchPlaceholder': 'Cerca transazioni...',
     'dashboardTransactions.fiat.count': 'transazioni',
@@ -371,40 +224,6 @@ registerTranslations({
     'dashboardTransactions.fiat.filters.categories.subscription': 'Abbonamento',
     'dashboardTransactions.fiat.filters.categories.bills': 'Bollette',
     'dashboardTransactions.fiat.filters.categories.withdrawal': 'Prelievo',
-
-    'dashboardTransactions.crypto.searchPlaceholder': 'Cerca transazioni crypto...',
-    'dashboardTransactions.crypto.count': 'transazioni',
-    'dashboardTransactions.crypto.empty': 'Nessuna transazione crypto corrisponde ai tuoi filtri',
-    'dashboardTransactions.crypto.transactionsCard': 'Transazioni',
-
-    'dashboardTransactions.crypto.status.completed': 'Completata',
-    'dashboardTransactions.crypto.status.pending': 'In attesa',
-    'dashboardTransactions.crypto.status.failed': 'Fallita',
-
-    'dashboardTransactions.crypto.filters.types.all': 'Tutti i tipi',
-    'dashboardTransactions.crypto.filters.types.buy': 'Acquista',
-    'dashboardTransactions.crypto.filters.types.sell': 'Vendi',
-    'dashboardTransactions.crypto.filters.types.send': 'Invia',
-    'dashboardTransactions.crypto.filters.types.receive': 'Ricevi',
-    'dashboardTransactions.crypto.filters.types.swap': 'Scambia',
-
-    'dashboardTransactions.crypto.filters.symbols.all': 'Tutte le monete',
-    'dashboardTransactions.crypto.filters.symbols.BTC': 'Bitcoin',
-    'dashboardTransactions.crypto.filters.symbols.ETH': 'Ethereum',
-    'dashboardTransactions.crypto.filters.symbols.SOL': 'Solana',
-    'dashboardTransactions.crypto.filters.symbols.DOGE': 'Dogecoin',
-    'dashboardTransactions.crypto.filters.symbols.USDT': 'Tether',
-    'dashboardTransactions.crypto.filters.symbols.USDC': 'USD Coin',
-
-    'dashboardTransactions.crypto.details.type': 'Tipo',
-    'dashboardTransactions.crypto.details.asset': 'Asset',
-    'dashboardTransactions.crypto.details.amount': 'Importo',
-    'dashboardTransactions.crypto.details.pricePerUnit': 'Prezzo per unità',
-    'dashboardTransactions.crypto.details.totalValue': 'Valore totale',
-    'dashboardTransactions.crypto.details.fee': 'Commissione',
-    'dashboardTransactions.crypto.details.txHash': 'Hash Tx',
-    'dashboardTransactions.crypto.details.swap': 'Scambio',
-    'dashboardTransactions.crypto.details.to': 'a',
   },
 
   el: {
@@ -412,7 +231,6 @@ registerTranslations({
     'dashboardTransactions.subtitle': 'Δείτε και αναζητήστε το ιστορικό των συναλλαγών σας',
 
     'dashboardTransactions.tabs.banking': 'Τραπεζικά',
-    'dashboardTransactions.tabs.crypto': 'Crypto',
 
     'dashboardTransactions.fiat.searchPlaceholder': 'Αναζήτηση συναλλαγών...',
     'dashboardTransactions.fiat.count': 'συναλλαγές',
@@ -435,39 +253,5 @@ registerTranslations({
     'dashboardTransactions.fiat.filters.categories.subscription': 'Συνδρομή',
     'dashboardTransactions.fiat.filters.categories.bills': 'Λογαριασμοί',
     'dashboardTransactions.fiat.filters.categories.withdrawal': 'Ανάληψη',
-
-    'dashboardTransactions.crypto.searchPlaceholder': 'Αναζήτηση crypto συναλλαγών...',
-    'dashboardTransactions.crypto.count': 'συναλλαγές',
-    'dashboardTransactions.crypto.empty': 'Καμία crypto συναλλαγή δεν ταιριάζει με τα φίλτρα σας',
-    'dashboardTransactions.crypto.transactionsCard': 'Συναλλαγές',
-
-    'dashboardTransactions.crypto.status.completed': 'Ολοκληρώθηκε',
-    'dashboardTransactions.crypto.status.pending': 'Σε εκκρεμότητα',
-    'dashboardTransactions.crypto.status.failed': 'Απέτυχε',
-
-    'dashboardTransactions.crypto.filters.types.all': 'Όλοι οι τύποι',
-    'dashboardTransactions.crypto.filters.types.buy': 'Αγορά',
-    'dashboardTransactions.crypto.filters.types.sell': 'Πώληση',
-    'dashboardTransactions.crypto.filters.types.send': 'Αποστολή',
-    'dashboardTransactions.crypto.filters.types.receive': 'Λήψη',
-    'dashboardTransactions.crypto.filters.types.swap': 'Ανταλλαγή',
-
-    'dashboardTransactions.crypto.filters.symbols.all': 'Όλα τα νομίσματα',
-    'dashboardTransactions.crypto.filters.symbols.BTC': 'Bitcoin',
-    'dashboardTransactions.crypto.filters.symbols.ETH': 'Ethereum',
-    'dashboardTransactions.crypto.filters.symbols.SOL': 'Solana',
-    'dashboardTransactions.crypto.filters.symbols.DOGE': 'Dogecoin',
-    'dashboardTransactions.crypto.filters.symbols.USDT': 'Tether',
-    'dashboardTransactions.crypto.filters.symbols.USDC': 'USD Coin',
-
-    'dashboardTransactions.crypto.details.type': 'Τύπος',
-    'dashboardTransactions.crypto.details.asset': 'Περιουσιακό στοιχείο',
-    'dashboardTransactions.crypto.details.amount': 'Ποσό',
-    'dashboardTransactions.crypto.details.pricePerUnit': 'Τιμή ανά μονάδα',
-    'dashboardTransactions.crypto.details.totalValue': 'Συνολική αξία',
-    'dashboardTransactions.crypto.details.fee': 'Χρέωση',
-    'dashboardTransactions.crypto.details.txHash': 'Hash Tx',
-    'dashboardTransactions.crypto.details.swap': 'Ανταλλαγή',
-    'dashboardTransactions.crypto.details.to': 'σε',
   },
 });

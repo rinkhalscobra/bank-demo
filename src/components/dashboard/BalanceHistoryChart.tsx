@@ -1,7 +1,7 @@
-import { useMemo, useState } from 'react';
 import { TrendingUp } from 'lucide-react';
+import { useMemo,useState } from 'react';
+import { useLanguage,type Language } from '../../contexts/LanguageContext';
 import type { AssetSeries } from '../../hooks/useBalanceHistory';
-import { useLanguage, type Language } from '../../contexts/LanguageContext';
 import '../../i18n/balancehistorychart/translations';
 
 interface Props {
@@ -13,11 +13,6 @@ const ASSET_COLORS: Record<string, string> = {
   EUR: '#0d7a58',
   CAD: '#1e8c69',
   CHF: '#b91c1c',
-  BTC: '#2f9e7a',
-  ETH: '#41b18b',
-  SOL: '#56c39c',
-  USDC: '#6ed2ac',
-  USDT: '#86dfbc',
 };
 
 const CURRENCY_LOCALE_MAP: Record<Language, string> = {
@@ -138,8 +133,8 @@ export default function BalanceHistoryChart({ assetSeries }: Props) {
   const { language, t } = useLanguage();
 
   const fiatAssets = assetSeries.filter((a) => a.assetType === 'fiat');
-  const cryptoAssets = assetSeries.filter((a) => a.assetType === 'crypto');
-  const allSymbols = [...fiatAssets, ...cryptoAssets];
+
+  const allSymbols = fiatAssets;
 
   const [selectedSymbol, setSelectedSymbol] = useState<string>(
     allSymbols.length > 0 ? allSymbols[0].symbol : ''
@@ -264,29 +259,7 @@ export default function BalanceHistoryChart({ assetSeries }: Props) {
             </div>
           )}
 
-          {cryptoAssets.length > 0 && (
-            <div className="flex gap-0.5 rounded-lg bg-[#AA151B]/[0.05] p-0.5">
-              {cryptoAssets.map((a) => (
-                <button
-                  key={a.symbol}
-                  onClick={() => setSelectedSymbol(a.symbol)}
-                  className={`px-3 py-1.5 text-xs font-medium rounded-md transition-all duration-200 ${
-                    selectedSymbol === a.symbol
-                      ? 'bg-white text-[#AA151B] shadow-sm'
-                      : 'text-[#AA151B]/70 hover:text-[#AA151B]'
-                  }`}
-                >
-                  <span className="flex items-center gap-1.5">
-                    <span
-                      className="w-2 h-2 rounded-full"
-                      style={{ backgroundColor: getStrokeColor(a.symbol) }}
-                    />
-                    {a.symbol}
-                  </span>
-                </button>
-              ))}
-            </div>
-          )}
+
         </div>
       </div>
 

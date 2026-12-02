@@ -1,46 +1,42 @@
-import { WorkspacePage, WorkspaceHeader, WorkspacePanel, WorkspaceTabs, WorkspaceEmpty } from '../../components/dashboard/workspace/Workspace';
-import { useState, type ReactNode } from 'react';
 import {
-  ArrowRightLeft,
-  Building2,
-  Clock,
-  CheckCircle2,
-  RefreshCw,
-  XCircle,
-  Download,
-  Send,
-  Wallet,
-  X,
+ArrowRightLeft,
+Building2,
+CheckCircle2,
+Clock,
+Download,
+RefreshCw,
+X,
+XCircle
 } from 'lucide-react';
-import { useFiatBalances, type FiatBalance } from '../../hooks/useFiatBalances';
-import { useCryptoWallets, useCryptoTransfers, type CryptoTransfer } from '../../hooks/useCryptoWallets';
-import { useCryptoBalances } from '../../hooks/useCryptoBalances';
-import { useTransfers, type BankTransfer } from '../../hooks/useTransfers';
-import InternalTransferPanel from '../../components/transfers/InternalTransferPanel';
+import { useState,type ReactNode } from 'react';
+import { WorkspaceEmpty,WorkspaceHeader,WorkspacePage,WorkspacePanel } from '../../components/dashboard/workspace/Workspace';
+import { useFiatBalances,type FiatBalance } from '../../hooks/useFiatBalances';
+
+
 import ExternalTransferPanel from '../../components/transfers/ExternalTransferPanel';
-import InternalCryptoTransferPanel from '../../components/transfers/InternalCryptoTransferPanel';
-import ExternalCryptoTransferPanel from '../../components/transfers/ExternalCryptoTransferPanel';
-import {
-  getBrandFileSlug,
-  useBranding,
-  type BrandingSettings,
-} from '../../contexts/BrandingContext';
-import { createBankTransferInvoicePdf } from '../../lib/pdfInvoice';
-import {
-  createTransferVerificationUrl,
-  formatPublicTransferId,
-} from '../../lib/transferVerification';
+import InternalTransferPanel from '../../components/transfers/InternalTransferPanel';
+import { useTransfers,type BankTransfer } from '../../hooks/useTransfers';
+
+
 import { useAuth } from '../../contexts/AuthContext';
-import { useLanguage } from '../../contexts/LanguageContext';
 import {
-  getBalanceStatusClasses,
-  isBalanceAvailable,
+getBrandFileSlug,
+useBranding,
+type BrandingSettings,
+} from '../../contexts/BrandingContext';
+import { useLanguage } from '../../contexts/LanguageContext';
+import '../../i18n/dashboard-transfers/translations';
+import {
+getBalanceStatusClasses
 } from '../../lib/balanceStatus';
 import {
-  getLocalizedBalanceRestrictionMessage,
-  getLocalizedBalanceStatusLabel,
+getLocalizedBalanceStatusLabel
 } from '../../lib/balanceStatusI18n';
-import '../../i18n/dashboard-transfers/translations';
+import { createBankTransferInvoicePdf } from '../../lib/pdfInvoice';
+import {
+createTransferVerificationUrl,
+formatPublicTransferId,
+} from '../../lib/transferVerification';
 
 type Translate = (key: string) => string;
 
@@ -52,15 +48,9 @@ function formatCurrency(amount: number, currency: string, locale: string) {
   }).format(amount);
 }
 
-function formatCryptoAmount(amount: number, symbol: string) {
-  const decimals = amount < 0.001 ? 8 : amount < 1 ? 6 : amount < 100 ? 4 : 2;
-  return `${amount.toFixed(decimals)} ${symbol}`;
-}
 
-function shortenAddress(addr: string) {
-  if (!addr || addr.length < 16) return addr;
-  return `${addr.slice(0, 10)}...${addr.slice(-6)}`;
-}
+
+
 
 function formatDayMonthYear(dateStr: string) {
   const date = new Date(dateStr);
@@ -107,25 +97,7 @@ function getLocalizedBankDescription(transfer: BankTransfer, t: Translate) {
   return transfer.description;
 }
 
-function getLocalizedCryptoNote(transfer: CryptoTransfer, t: Translate) {
-  const internalDefault = `Convert ${transfer.symbol} to ${transfer.target_symbol}`;
-  const sendDefault = `Send ${transfer.symbol} to external wallet`;
-  const receiveDefault = `Receive ${transfer.symbol} from external wallet`;
 
-  if (transfer.transfer_type === 'internal' && (!transfer.note || transfer.note === internalDefault)) {
-    return interpolate(t('dashboardTransfers.defaults.internalCrypto'), {
-      source: transfer.symbol,
-      target: transfer.target_symbol || '-',
-    });
-  }
-  if (transfer.direction === 'send' && (!transfer.note || transfer.note === sendDefault)) {
-    return interpolate(t('dashboardTransfers.defaults.sendCrypto'), { asset: transfer.symbol });
-  }
-  if (transfer.direction === 'receive' && (!transfer.note || transfer.note === receiveDefault)) {
-    return interpolate(t('dashboardTransfers.defaults.receiveCrypto'), { asset: transfer.symbol });
-  }
-  return transfer.note;
-}
 
 function formatTransferInvoiceDate(value: string, locale: string) {
   const date = new Date(value);
@@ -196,38 +168,16 @@ function downloadTransferInvoice(
   URL.revokeObjectURL(url);
 }
 
-type MainTab = 'banking' | 'crypto';
+
 type SubTab = 'internal' | 'external';
 
 export default function DashboardTransfers() {
   const { t } = useLanguage();
   const { branding } = useBranding();
-  const [mainTab, setMainTab] = useState<MainTab>('banking');
-  const bankingTab: SubTab = 'external';
-  const cryptoTab: SubTab = 'external';
-
-  const formatDate = formatDayMonthYear;
-
-  return (
-    <WorkspacePage className="workspace-transfers">
-      <WorkspaceHeader title={t('dashboardTransfers.title')} description={t('dashboardTransfers.subtitle')} icon={ArrowRightLeft} actions={<WorkspaceTabs value={mainTab} onChange={setMainTab} label={t('dashboardTransfers.title')} items={[{value:'banking',label:t('dashboardTransfers.tabs.banking'),icon:Building2},{value:'crypto',label:t('dashboardTransfers.tabs.crypto'),icon:Wallet}]} />} />
-      {mainTab === 'banking' && (
-        <BankingTransferView
-          t={t}
-          branding={branding}
-          formatDate={formatDate}
-          bankingTab={bankingTab}
-        />
-      )}
-      {mainTab === 'crypto' && (
-        <CryptoTransferView
-          t={t}
-          formatDate={formatDate}
-          cryptoTab={cryptoTab}
-        />
-      )}
-    </WorkspacePage>
-  );
+  return <WorkspacePage className="workspace-transfers">
+    <WorkspaceHeader title={t('dashboardTransfers.title')} description={t('dashboardTransfers.subtitle')} icon={ArrowRightLeft} />
+    <BankingTransferView t={t} branding={branding} formatDate={formatDayMonthYear} bankingTab="external" />
+  </WorkspacePage>;
 }
 
 function BankingTransferView({
@@ -305,84 +255,7 @@ function BankingTransferView({
   );
 }
 
-function CryptoTransferView({
-  t,
-  formatDate,
-  cryptoTab,
-}: {
-  t: (key: string) => string;
-  formatDate: (dateStr: string) => string;
-  cryptoTab: SubTab;
-}) {
-  const { wallets, loading: walletsLoading, refetch: refetchWallets } = useCryptoWallets();
-  const { cryptoBalances, loading: balancesLoading, refetch: refetchBalances } = useCryptoBalances();
-  const {
-    transfers,
-    loading: transfersLoading,
-    submitting,
-    createInternalCryptoTransfer,
-    createExternalCryptoTransfer,
-    createReceiveCryptoTransfer,
-    refetch: refetchTransfers,
-  } = useCryptoTransfers();
 
-  const handleSuccess = () => {
-    refetchWallets();
-    refetchBalances();
-    refetchTransfers();
-  };
-
-  if (walletsLoading || balancesLoading) {
-    return (
-      <div className="flex items-center justify-center h-64">
-        <div className="h-8 w-8 rounded-full border-2 border-[#AA151B]/20 border-t-[#AA151B] animate-spin" />
-      </div>
-    );
-  }
-
-  const filteredTransfers = transfers.filter((t) =>
-    cryptoTab === 'internal' ? t.transfer_type === 'internal' : t.transfer_type === 'external'
-  );
-
-  return (
-    <div className="workspace-stack">
-      <CryptoBalancesSidebar t={t} wallets={wallets} balances={cryptoBalances} />
-      <div className="workspace-transfer-layout">
-        <div className="workspace-panel workspace-embedded-panel">{cryptoTab === 'internal' && (
-            <InternalCryptoTransferPanel
-              wallets={wallets}
-              balances={cryptoBalances}
-              submitting={submitting}
-              onSubmit={createInternalCryptoTransfer}
-              onSuccess={handleSuccess}
-            />
-          )}
-{cryptoTab === 'external' && (
-            <ExternalCryptoTransferPanel
-              wallets={wallets}
-              balances={cryptoBalances}
-              submitting={submitting}
-              onSend={createExternalCryptoTransfer}
-              onReceive={createReceiveCryptoTransfer}
-              onSuccess={handleSuccess}
-            />
-          )}</div>
-        <aside className="workspace-transfer-context">
-          <WorkspacePanel title={t(cryptoTab === 'internal' ? 'dashboardTransfers.crypto.info.internalTitle' : 'dashboardTransfers.crypto.info.externalTitle')}>
-            <ol className="workspace-transfer-guide">{[1,2,3].map((step) => <li key={step}><span>{step.toString().padStart(2,'0')}</span><p>{t(`dashboardTransfers.crypto.info.${cryptoTab === 'internal' ? 'internal' : 'external'}${step}`)}</p></li>)}</ol>
-          </WorkspacePanel>
-        </aside>
-      </div>
-      <CryptoTransferHistory
-            t={t}
-            formatDate={formatDate}
-            transfers={filteredTransfers}
-            loading={transfersLoading}
-            type={cryptoTab}
-          />
-    </div>
-  );
-}
 
 function BankTransferHistory({
   t,
@@ -422,77 +295,9 @@ function BankTransferHistory({
   );
 }
 
-function CryptoTransferHistory({
-  t,
-  formatDate,
-  transfers,
-  loading,
-  type,
-}: {
-  t: (key: string) => string;
-  formatDate: (dateStr: string) => string;
-  transfers: CryptoTransfer[];
-  loading: boolean;
-  type: SubTab;
-}) {
-  const [selectedTransfer, setSelectedTransfer] = useState<CryptoTransfer | null>(null);
 
-  if (loading) {
-    return (
-      <div className="rounded-2xl border border-[#AA151B]/14 bg-white p-6 shadow-[0_24px_60px_-48px_rgba(170,21,27,0.45)]">
-        <h3 className="font-semibold text-neutral-900 mb-4">
-          {type === 'internal'
-            ? t('dashboardTransfers.history.internalCrypto')
-            : t('dashboardTransfers.history.externalCrypto')}
-        </h3>
-        <div className="flex items-center justify-center py-8">
-          <div className="h-6 w-6 rounded-full border-2 border-[#AA151B]/20 border-t-[#AA151B] animate-spin" />
-        </div>
-      </div>
-    );
-  }
 
-  return (
-    <>
-      <WorkspacePanel title={t(type === 'internal' ? 'dashboardTransfers.history.internalCrypto' : 'dashboardTransfers.history.externalCrypto')} action={<span className="workspace-badge">{transfers.length}</span>} bodyClassName="workspace-panel-body--flush">
-        {transfers.length ? <div className="workspace-scroll"><table className="workspace-table"><thead><tr><th>{t('dashboardTransfers.details.description')}</th><th>{t('dashboardTransfers.details.created')}</th><th>{t('dashboardTransfers.details.status')}</th><th className="text-right">{t('dashboardTransfers.details.amount')}</th></tr></thead><tbody>{transfers.slice(0,10).map((transfer) => <tr key={transfer.id}>
-          <td><button type="button" className="workspace-row-button" onClick={() => setSelectedTransfer(transfer)}>{transfer.transfer_type === 'internal' ? `${transfer.symbol} ${t('dashboardTransfers.common.to')} ${transfer.target_symbol}` : transfer.direction === 'receive' ? `${t('dashboardTransfers.crypto.receive')} ${transfer.symbol}` : `${t('dashboardTransfers.crypto.send')} ${transfer.symbol}`}</button><small>{shortenAddress(transfer.direction === 'receive' ? transfer.sender_address : transfer.recipient_address)}</small></td>
-          <td>{formatDate(transfer.created_at)}</td><td><StatusBadge t={t} status={transfer.status} /></td><td className="workspace-money">{formatCryptoAmount(transfer.amount,transfer.symbol)}</td>
-        </tr>)}</tbody></table></div> : <WorkspaceEmpty icon={Send} title={t(type === 'internal' ? 'dashboardTransfers.history.noInternalCrypto' : 'dashboardTransfers.history.noExternalCrypto')} />}
-      </WorkspacePanel>
-      {selectedTransfer && (
-        <CryptoTransferDetailModal
-          t={t}
-          formatDate={formatDate}
-          transfer={selectedTransfer}
-          onClose={() => setSelectedTransfer(null)}
-        />
-      )}
-    </>
-  );
-}
 
-function CryptoBalancesSidebar({
-  t,
-  wallets,
-  balances,
-}: {
-  t: (key: string) => string;
-  wallets: { symbol: string; name: string }[];
-  balances: { symbol: string; balance: number; status?: string }[];
-}) {
-  const restrictedCount = balances.filter((balance) => !isBalanceAvailable(balance.status)).length;
-
-  return (
-    <WorkspacePanel title={t('dashboardTransfers.cryptoBalances.title')} icon={Wallet}>
-      <dl className="workspace-account-strip">{wallets.map((wallet) => {
-        const balance = balances.find((entry) => entry.symbol === wallet.symbol);
-        return <div key={wallet.symbol}><dt>{wallet.symbol}{balance && <span className={`workspace-badge ${getBalanceStatusClasses(balance.status)}`}>{getLocalizedBalanceStatusLabel(t,balance.status)}</span>}</dt><dd>{formatCryptoAmount(Number(balance?.balance || 0),wallet.symbol)}</dd></div>;
-      })}</dl>
-      {restrictedCount > 0 && <p className="mt-4 text-xs text-slate-500">{getLocalizedBalanceRestrictionMessage(t,'transfers')}</p>}
-    </WorkspacePanel>
-  );
-}
 
 function FiatBalancesSidebar({
   t,
@@ -669,73 +474,7 @@ function BankTransferDetailModal({
   );
 }
 
-function CryptoTransferDetailModal({
-  t,
-  formatDate,
-  transfer,
-  onClose,
-}: {
-  t: (key: string) => string;
-  formatDate: (dateStr: string) => string;
-  transfer: CryptoTransfer;
-  onClose: () => void;
-}) {
-  const isInternal = transfer.transfer_type === 'internal';
-  const title = isInternal
-    ? `${transfer.symbol} ${t('dashboardTransfers.common.to')} ${transfer.target_symbol || '-'}`
-    : transfer.direction === 'receive'
-    ? `${t('dashboardTransfers.crypto.receive')} ${transfer.symbol}`
-    : `${t('dashboardTransfers.crypto.send')} ${transfer.symbol}`;
 
-  return (
-    <TransferDetailShell
-      t={t}
-      title={title}
-      subtitle={interpolate(
-        t(isInternal
-          ? 'dashboardTransfers.details.internalCryptoSubtitle'
-          : 'dashboardTransfers.details.externalCryptoSubtitle'),
-        { date: formatDate(transfer.created_at) }
-      )}
-      onClose={onClose}
-    >
-      <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-[#AA151B]/10 bg-white px-4 py-3">
-        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#AA151B]/10 text-[#AA151B]">
-          {isInternal ? <ArrowRightLeft className="h-5 w-5" /> : <Send className="h-5 w-5" />}
-        </div>
-        <div className="min-w-0 flex-1">
-          <p className="text-sm font-semibold text-neutral-950">{formatCryptoAmount(transfer.amount, transfer.symbol)}</p>
-          <p className="text-xs text-neutral-500">{transfer.id}</p>
-        </div>
-        <StatusBadge t={t} status={transfer.status} />
-      </div>
-
-      <div className="grid gap-3 sm:grid-cols-2">
-        <DetailRow label={t('dashboardTransfers.details.created')} value={formatDate(transfer.created_at)} />
-        <DetailRow label={t('dashboardTransfers.details.transferType')} value={isInternal ? t('dashboardTransfers.details.internal') : t('dashboardTransfers.details.external')} />
-        <DetailRow label={t('dashboardTransfers.details.direction')} value={transfer.direction === 'receive' ? t('dashboardTransfers.details.receive') : t('dashboardTransfers.details.send')} />
-        <DetailRow label={t('dashboardTransfers.details.amount')} value={formatCryptoAmount(transfer.amount, transfer.symbol)} />
-        <DetailRow label={t('dashboardTransfers.details.asset')} value={transfer.symbol} />
-        {isInternal ? (
-          <DetailRow label={t('dashboardTransfers.details.targetAsset')} value={transfer.target_symbol} />
-        ) : transfer.direction === 'receive' ? (
-          <>
-            <DetailRow label={t('dashboardTransfers.details.senderAddress')} value={transfer.sender_address} mono />
-            <DetailRow label={t('dashboardTransfers.details.receivingAddress')} value={transfer.recipient_address} mono />
-          </>
-        ) : (
-          <>
-            <DetailRow label={t('dashboardTransfers.details.recipientAddress')} value={transfer.recipient_address} mono />
-            <DetailRow label={t('dashboardTransfers.details.senderAddress')} value={transfer.sender_address} mono />
-          </>
-        )}
-        <DetailRow label={t('dashboardTransfers.details.networkFee')} value={formatCryptoAmount(Number(transfer.fee || 0), transfer.symbol)} />
-        <DetailRow label={t('dashboardTransfers.details.transactionHash')} value={transfer.tx_hash} mono />
-        <DetailRow label={t('dashboardTransfers.details.note')} value={getLocalizedCryptoNote(transfer, t)} />
-      </div>
-    </TransferDetailShell>
-  );
-}
 
 function toTitleCase(value: string) {
   return value.replace(/_/g, ' ').replace(/\b\w/g, (char) => char.toUpperCase());

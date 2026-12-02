@@ -1,13 +1,13 @@
-import { useMemo, useState } from 'react';
-import { DollarSign, Search, Wallet, X } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
+import { DollarSign,Search,Wallet,X } from 'lucide-react';
+import { useMemo,useState } from 'react';
 import { useLanguage } from '../../../contexts/LanguageContext';
-import { getBalanceStatusClasses, isBalanceAvailable, normalizeBalanceStatus } from '../../../lib/balanceStatus';
-import { getLocalizedBalanceCardTitle, getLocalizedBalanceStatusLabel } from '../../../lib/balanceStatusI18n';
+import { getBalanceStatusClasses,isBalanceAvailable,normalizeBalanceStatus } from '../../../lib/balanceStatus';
+import { getLocalizedBalanceCardTitle,getLocalizedBalanceStatusLabel } from '../../../lib/balanceStatusI18n';
 
 export type OverviewAsset = {
   id: string;
-  kind: 'fiat' | 'crypto';
+  kind: 'fiat';
   code: string;
   name: string;
   amount: string;
@@ -18,15 +18,13 @@ export type OverviewAsset = {
 
 export default function OverviewAssetLedger({ assets, showBalances }: { assets: OverviewAsset[]; showBalances: boolean }) {
   const { t } = useLanguage();
-  const [filter, setFilter] = useState<'all' | 'fiat' | 'crypto'>('all');
   const [query, setQuery] = useState('');
   const filtered = useMemo(() => {
     const term = query.trim().toLocaleLowerCase();
     return assets.filter((asset) => (
-      (filter === 'all' || asset.kind === filter)
-      && (!term || `${asset.code} ${asset.name}`.toLocaleLowerCase().includes(term))
+      (!term || `${asset.code} ${asset.name}`.toLocaleLowerCase().includes(term))
     ));
-  }, [assets, filter, query]);
+  }, [assets, query]);
 
   return (
     <section className="overview-panel overview-ledger" aria-labelledby="overview-assets-title">
@@ -48,15 +46,6 @@ export default function OverviewAssetLedger({ assets, showBalances }: { assets: 
           {query && <button type="button" onClick={() => setQuery('')} aria-label={t('dashboardOverview.layout.clearSearch')}><X size={14} /></button>}
         </label>
       </header>
-
-      <div className="overview-asset-tabs" role="group" aria-label={t('dashboardOverview.layout.accounts')}>
-        {(['all', 'fiat', 'crypto'] as const).map((kind) => (
-          <button key={kind} type="button" aria-pressed={filter === kind} onClick={() => setFilter(kind)}>
-            {kind === 'all' ? t('dashboardOverview.layout.all') : t(`dashboardOverview.sections.${kind === 'fiat' ? 'fiatCurrencies' : 'cryptoAssets'}`)}
-            <span>{kind === 'all' ? assets.length : assets.filter((asset) => asset.kind === kind).length}</span>
-          </button>
-        ))}
-      </div>
 
       <table className="overview-asset-table">
         <thead>
@@ -83,7 +72,6 @@ export default function OverviewAssetLedger({ assets, showBalances }: { assets: 
                 <td><span className={`overview-status ${getBalanceStatusClasses(asset.status)}`}><i aria-hidden="true" />{getLocalizedBalanceStatusLabel(t, asset.status)}</span></td>
                 <td className="overview-asset-amount">
                   <strong>{showBalances ? asset.amount : '••••'}</strong>
-                  {asset.kind === 'crypto' && <small>{asset.code}</small>}
                   {!available && <small className={`overview-restriction overview-restriction--${normalizeBalanceStatus(asset.status)}`}>{getLocalizedBalanceCardTitle(t, asset.status)}</small>}
                 </td>
               </tr>

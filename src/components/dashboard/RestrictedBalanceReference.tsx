@@ -1,11 +1,11 @@
 import type { FiatBalance } from '../../hooks/useFiatBalances';
-import type { CryptoBalance } from '../../hooks/useCryptoBalances';
-import { getBalanceStatusClasses, isBalanceAvailable } from '../../lib/balanceStatus';
+
+import { useLanguage,type Language } from '../../contexts/LanguageContext';
+import { getBalanceStatusClasses,isBalanceAvailable } from '../../lib/balanceStatus';
 import {
-  getLocalizedBalanceCardTitle,
-  getLocalizedBalanceStatusLabel,
+getLocalizedBalanceCardTitle,
+getLocalizedBalanceStatusLabel,
 } from '../../lib/balanceStatusI18n';
-import { useLanguage, type Language } from '../../contexts/LanguageContext';
 
 type Translate = (key: string) => string;
 
@@ -26,21 +26,14 @@ function formatFiat(amount: number, currency: string, locale: string) {
   }
 }
 
-function formatCrypto(amount: number, symbol: string, locale: string) {
-  return `${amount.toLocaleString(locale, {
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 8,
-  })} ${symbol}`;
-}
+
 
 export default function RestrictedBalanceReference({
   t,
   fiatBalances,
-  cryptoBalances,
 }: {
   t: Translate;
   fiatBalances: FiatBalance[];
-  cryptoBalances: CryptoBalance[];
 }) {
   const { language } = useLanguage();
   const locale = LOCALE_MAP[language];
@@ -53,15 +46,6 @@ export default function RestrictedBalanceReference({
         name: balance.name || balance.currency,
         status: balance.status,
         amount: formatFiat(Number(balance.balance), balance.currency, locale),
-      })),
-    ...cryptoBalances
-      .filter((balance) => !isBalanceAvailable(balance.status))
-      .map((balance) => ({
-        id: `crypto-${balance.id}`,
-        code: balance.symbol,
-        name: balance.name || balance.symbol,
-        status: balance.status,
-        amount: formatCrypto(Number(balance.balance), balance.symbol, locale),
       })),
   ];
 

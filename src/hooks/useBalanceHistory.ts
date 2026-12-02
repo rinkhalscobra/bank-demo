@@ -1,11 +1,11 @@
-import { useCallback, useEffect, useState } from 'react';
-import { supabase } from '../lib/supabase';
+import { useCallback,useEffect,useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
+import { supabase } from '../lib/supabase';
 
 export interface BalanceSnapshot {
   id: string;
   user_id: string;
-  asset_type: 'fiat' | 'crypto';
+  asset_type: 'fiat';
   symbol: string;
   balance: number;
   balance_usd: number;
@@ -21,7 +21,7 @@ export interface AssetTimePoint {
 
 export interface AssetSeries {
   symbol: string;
-  assetType: 'fiat' | 'crypto';
+  assetType: 'fiat';
   points: AssetTimePoint[];
 }
 
@@ -29,7 +29,6 @@ export interface DailyTotal {
   date: string;
   totalUsd: number;
   fiatUsd: number;
-  cryptoUsd: number;
 }
 
 export function useBalanceHistory() {
@@ -52,6 +51,7 @@ export function useBalanceHistory() {
       .from('balance_snapshots')
       .select('*')
       .eq('user_id', user.id)
+      .eq('asset_type', 'fiat')
       .order('created_at', { ascending: true });
 
     const rows = (data as BalanceSnapshot[]) || [];
@@ -59,7 +59,7 @@ export function useBalanceHistory() {
 
     const tsGroups = new Map<string, BalanceSnapshot[]>();
     const allAssetKeys = new Set<string>();
-    const assetMeta = new Map<string, 'fiat' | 'crypto'>();
+    const assetMeta = new Map<string, 'fiat'>();
 
     for (const s of rows) {
       if (!tsGroups.has(s.created_at)) tsGroups.set(s.created_at, []);
@@ -69,7 +69,7 @@ export function useBalanceHistory() {
     }
 
     const sortedTimestamps = [...tsGroups.keys()].sort();
-    const latestByAsset = new Map<string, { balance: number; balanceUsd: number; type: 'fiat' | 'crypto' }>();
+    const latestByAsset = new Map<string, { balance: number; balanceUsd: number; type: 'fiat' }>();
     const totals: DailyTotal[] = [];
     const assetPointsMap = new Map<string, AssetTimePoint[]>();
 
@@ -89,7 +89,7 @@ export function useBalanceHistory() {
       }
 
       let fiatUsd = 0;
-      let cryptoUsd = 0;
+
 
       for (const sym of allAssetKeys) {
         const val = latestByAsset.get(sym);
@@ -102,10 +102,10 @@ export function useBalanceHistory() {
         });
 
         if (val.type === 'fiat') fiatUsd += val.balanceUsd;
-        else cryptoUsd += val.balanceUsd;
+
       }
 
-      totals.push({ date: ts, totalUsd: fiatUsd + cryptoUsd, fiatUsd, cryptoUsd });
+      totals.push({ date: ts, totalUsd: fiatUsd, fiatUsd });
     }
 
     const series: AssetSeries[] = [];

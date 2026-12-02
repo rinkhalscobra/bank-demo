@@ -8,11 +8,11 @@ const corsHeaders = {
 };
 
 const DEFAULT_FIAT_CURRENCIES = ["USD", "EUR", "CAD", "CHF"];
-const DEFAULT_CRYPTO_SYMBOLS = ["BTC", "ETH", "SOL", "USDT", "USDC"];
+
 const MAX_FIAT_CURRENCIES = 165;
-const MAX_CRYPTO_SYMBOLS = 50;
+
 const FRANKFURTER_BASE_URL = "https://api.frankfurter.dev/v2";
-const COINGECKO_BASE_URL = "https://api.coingecko.com/api/v3";
+
 
 type FiatResult = {
   rates: Record<string, Record<string, number>>;
@@ -22,10 +22,7 @@ type FiatResult = {
   rateDate: string | null;
 };
 
-type CryptoResult = {
-  prices: Record<string, { usd: number; usd_24h_change: number }>;
-  unsupported: string[];
-};
+
 
 let currencyCatalogCache: {
   expiresAt: number;
@@ -144,41 +141,7 @@ async function loadFiatRates(requestedCodes: string[]): Promise<FiatResult> {
   };
 }
 
-async function loadCryptoPrices(requestedSymbols: string[]): Promise<CryptoResult> {
-  const validSymbols = requestedSymbols.filter((symbol) => /^[A-Z0-9]{2,15}$/.test(symbol));
-  const invalidSymbols = requestedSymbols.filter((symbol) => !validSymbols.includes(symbol));
 
-  if (validSymbols.length === 0) {
-    return { prices: {}, unsupported: invalidSymbols };
-  }
-
-  const query = new URLSearchParams({
-    symbols: validSymbols.map((symbol) => symbol.toLowerCase()).join(","),
-    vs_currencies: "usd",
-    include_24hr_change: "true",
-  });
-  const data = await fetchJson(`${COINGECKO_BASE_URL}/simple/price?${query}`);
-  const prices: Record<string, { usd: number; usd_24h_change: number }> = {};
-
-  for (const symbol of validSymbols) {
-    const quote = data?.[symbol.toLowerCase()];
-    const usd = Number(quote?.usd);
-    if (usd > 0) {
-      prices[symbol] = {
-        usd,
-        usd_24h_change: Number(quote?.usd_24h_change) || 0,
-      };
-    }
-  }
-
-  return {
-    prices,
-    unsupported: [
-      ...invalidSymbols,
-      ...validSymbols.filter((symbol) => !prices[symbol]),
-    ],
-  };
-}
 
 Deno.serve(async (req: Request) => {
   if (req.method === "OPTIONS") {
@@ -193,53 +156,16 @@ Deno.serve(async (req: Request) => {
       DEFAULT_FIAT_CURRENCIES,
       MAX_FIAT_CURRENCIES,
     );
-    const includeCrypto = url.searchParams.get("include_crypto") !== "false";
-    const cryptoSymbols = includeCrypto
-      ? parseCodes(url, "cryptos", DEFAULT_CRYPTO_SYMBOLS, MAX_CRYPTO_SYMBOLS)
-      : [];
-
-    const [fiatResult, cryptoResult] = await Promise.allSettled([
-      loadFiatRates(fiatCurrencies),
-      includeCrypto
-        ? loadCryptoPrices(cryptoSymbols)
-        : Promise.resolve({ prices: {}, unsupported: [] } as CryptoResult),
-    ]);
-
-    const fiat = fiatResult.status === "fulfilled"
-      ? fiatResult.value
-      : {
-          rates: {},
-          currencyNames: {},
-          supported: [],
-          unsupported: fiatCurrencies,
-          rateDate: null,
-        };
-    const crypto = cryptoResult.status === "fulfilled"
-      ? cryptoResult.value
-      : { prices: {}, unsupported: cryptoSymbols };
-    const fiatError = fiatResult.status === "rejected"
-      ? fiatResult.reason instanceof Error ? fiatResult.reason.message : "Fiat rate provider unavailable"
-      : null;
-    const cryptoError = cryptoResult.status === "rejected"
-      ? cryptoResult.reason instanceof Error ? cryptoResult.reason.message : "Crypto price provider unavailable"
-      : null;
-
-    if (fiatError && (!includeCrypto || cryptoError)) {
-      throw new Error(fiatError);
-    }
+    const fiat = await loadFiatRates(fiatCurrencies);
 
     return new Response(
       JSON.stringify({
         rates: fiat.rates,
-        crypto: crypto.prices,
         fetched_at: new Date().toISOString(),
         fiat_rate_date: fiat.rateDate,
         supported_fiat_currencies: fiat.supported,
         unsupported_fiat_currencies: fiat.unsupported,
-        unsupported_crypto_symbols: crypto.unsupported,
         fiat_currency_names: fiat.currencyNames,
-        fiat_error: fiatError,
-        crypto_error: cryptoError,
       }),
       {
         headers: { ...corsHeaders, "Content-Type": "application/json" },

@@ -1,45 +1,45 @@
-import { Link } from 'react-router-dom';
 import {
-  ArrowUpRight,
-  ArrowDownLeft,
-  Send,
-  Copy,
-  Eye,
-  EyeOff,
-  Receipt,
-  DollarSign,
-  Euro,
-  CreditCard,
-  Zap,
-  FileText,
-  PauseCircle,
-  Clock,
-  CheckCircle,
-  Check,
-  ArrowRight,
-  Landmark,
+ArrowDownLeft,
+ArrowRight,
+ArrowUpRight,
+Check,
+CheckCircle,
+Clock,
+Copy,
+CreditCard,
+DollarSign,
+Euro,
+Eye,
+EyeOff,
+FileText,
+Landmark,
+PauseCircle,
+Receipt,
+Send,
+Zap,
 } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useMemo,useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useTransactions } from '../../hooks/useBankingData';
-import { useCryptoTransactions } from '../../hooks/useCryptoTransactions';
+
 import { useTransfers } from '../../hooks/useTransfers';
-import { useCryptoTransfers } from '../../hooks/useCryptoWallets';
+
 import { useFiatBalances } from '../../hooks/useFiatBalances';
-import { useCryptoBalances } from '../../hooks/useCryptoBalances';
+
+import '../../components/dashboard/overview/overview.css';
+import OverviewAssetLedger,{ type OverviewAsset } from '../../components/dashboard/overview/OverviewAssetLedger';
 import { useAuth } from '../../contexts/AuthContext';
-import { useTaxSummary } from '../../hooks/useTaxSummary';
 import { useLanguage } from '../../contexts/LanguageContext';
+import { useTaxSummary } from '../../hooks/useTaxSummary';
+import '../../i18n/dashboardOverview/layoutTranslations';
+import '../../i18n/dashboardOverview/translations';
 import {
-  isBalanceAvailable,
+isBalanceAvailable,
 } from '../../lib/balanceStatus';
 import {
-  getLocalizedRestrictedBalanceCountMessage,
+getLocalizedRestrictedBalanceCountMessage,
 } from '../../lib/balanceStatusI18n';
-import '../../i18n/dashboardOverview/translations';
 import { formatTaxCurrency } from '../../lib/taxCurrency';
-import OverviewAssetLedger, { type OverviewAsset } from '../../components/dashboard/overview/OverviewAssetLedger';
-import '../../i18n/dashboardOverview/layoutTranslations';
-import '../../components/dashboard/overview/overview.css';
 
 const CURRENCY_CONFIG: Record<string, { symbol: string; locale: string }> = {
   USD: { symbol: 'USD', locale: 'en-US' },
@@ -55,20 +55,9 @@ const CURRENCY_ICONS: Record<string, typeof DollarSign> = {
   CHF: DollarSign,
 };
 
-const CRYPTO_LOGOS: Record<string, string> = {
-  BTC: 'https://assets.coingecko.com/coins/images/1/standard/bitcoin.png',
-  ETH: 'https://assets.coingecko.com/coins/images/279/standard/ethereum.png',
-  SOL: 'https://assets.coingecko.com/coins/images/4128/standard/solana.png',
-  USDC: 'https://assets.coingecko.com/coins/images/6319/standard/usdc.png',
-  USDT: 'https://assets.coingecko.com/coins/images/325/standard/Tether.png',
-  DOGE: 'https://assets.coingecko.com/coins/images/5/standard/dogecoin.png',
-};
 
-const CRYPTO_SORT_ORDER: Record<string, number> = {
-  BTC: 0,
-  ETH: 1,
-  USDT: 2,
-};
+
+
 
 function formatCurrency(amount: number, currency = 'USD', locale?: string) {
   const config = CURRENCY_CONFIG[currency];
@@ -83,11 +72,7 @@ function formatCurrency(amount: number, currency = 'USD', locale?: string) {
   }
 }
 
-function toSentenceCase(value: string) {
-  return value
-    .replace(/_/g, ' ')
-    .replace(/\b\w/g, (char) => char.toUpperCase());
-}
+
 
 const TRANSACTION_STATUSES = new Set(['completed', 'pending', 'processing', 'approved', 'failed', 'rejected', 'cancelled']);
 
@@ -127,10 +112,7 @@ export default function DashboardOverview() {
   const { user, profile } = useAuth();
   const { fiatBalances, loading: fiatLoading } = useFiatBalances();
   const { transactions, loading: txLoading } = useTransactions();
-  const { transactions: cryptoTransactions, loading: cryptoTxLoading } = useCryptoTransactions();
   const { transfers: bankTransfers, loading: bankTransfersLoading } = useTransfers();
-  const { transfers: cryptoTransfers, loading: cryptoTransfersLoading } = useCryptoTransfers();
-  const { cryptoBalances, loading: cryptoLoading } = useCryptoBalances();
   const { summary: taxSummary, currency: taxCurrency, loading: taxLoading } = useTaxSummary();
   const { t, language } = useLanguage();
   const [showBalances, setShowBalances] = useState(true);
@@ -158,19 +140,6 @@ export default function DashboardOverview() {
       inflow: isBankingInflow(transaction.type),
     }));
 
-    const cryptoTransactionRows: RecentActivity[] = cryptoTransactions.map((transaction) => ({
-      id: `crypto-transaction:${transaction.id}`,
-      createdAt: transaction.created_at,
-      description: transaction.description
-        || transaction.comment
-        || `${toSentenceCase(transaction.type)} ${transaction.symbol}`,
-      reference: transaction.tx_hash
-        || `${transaction.amount.toLocaleString(currentLocale, { maximumFractionDigits: 8 })} ${transaction.symbol}`,
-      status: transaction.status,
-      typeLabel: t('dashboardOverview.activity.cryptoTransaction'),
-      inflow: transaction.type === 'buy' || transaction.type === 'receive',
-    }));
-
     const bankTransferRows: RecentActivity[] = bankTransfers.map((transfer) => {
       const destination = transfer.transfer_type === 'internal'
         ? transfer.target_currency || transfer.currency
@@ -190,33 +159,9 @@ export default function DashboardOverview() {
       };
     });
 
-    const cryptoTransferRows: RecentActivity[] = cryptoTransfers.map((transfer) => {
-      const isIncoming = transfer.direction === 'receive';
-      const destination = transfer.transfer_type === 'internal'
-        ? transfer.target_symbol
-        : isIncoming
-        ? transfer.sender_address
-        : transfer.recipient_address;
-      const directionLabel = isIncoming
-        ? t('dashboardOverview.activity.cryptoReceived')
-        : t('dashboardOverview.activity.cryptoSent');
-
-      return {
-        id: `crypto-transfer:${transfer.id}`,
-        createdAt: transfer.created_at,
-        description: transfer.note || `${directionLabel} ${transfer.symbol}`,
-        reference: `${transfer.amount.toLocaleString(currentLocale, { maximumFractionDigits: 8 })} ${transfer.symbol}${destination ? ` · ${destination}` : ''}`,
-        status: transfer.status,
-        typeLabel: t('dashboardOverview.activity.cryptoTransfer'),
-        inflow: isIncoming,
-      };
-    });
-
     return [
       ...bankingTransactionRows,
-      ...cryptoTransactionRows,
       ...bankTransferRows,
-      ...cryptoTransferRows,
     ]
       .sort((left, right) => {
         const leftTime = new Date(left.createdAt).getTime();
@@ -224,7 +169,7 @@ export default function DashboardOverview() {
         return (Number.isFinite(rightTime) ? rightTime : 0) - (Number.isFinite(leftTime) ? leftTime : 0);
       })
       .slice(0, 8);
-  }, [bankTransfers, cryptoTransactions, cryptoTransfers, currentLocale, t, transactions]);
+  }, [bankTransfers, currentLocale, t, transactions]);
 
   const getFiatAssetName = (currency: string, customName: string) => {
     if (customName.trim()) return customName.trim();
@@ -259,8 +204,7 @@ export default function DashboardOverview() {
   const completedTransactions = transactions.filter((tx) => tx.status === 'completed').length;
   const pendingTransactions = transactions.filter((tx) => tx.status === 'pending').length;
   const restrictedBalanceCount =
-    fiatBalances.filter((balance) => !isBalanceAvailable(balance.status)).length +
-    cryptoBalances.filter((balance) => !isBalanceAvailable(balance.status)).length;
+    fiatBalances.filter((balance) => !isBalanceAvailable(balance.status)).length;
 
   const handleCopyIban = async () => {
     const iban = profile?.account_iban?.trim();
@@ -278,10 +222,7 @@ export default function DashboardOverview() {
   if (
     fiatLoading
     || txLoading
-    || cryptoTxLoading
     || bankTransfersLoading
-    || cryptoTransfersLoading
-    || cryptoLoading
     || taxLoading
   ) {
     return (
@@ -298,13 +239,6 @@ export default function DashboardOverview() {
       amount: formatCurrency(balance.balance, balance.currency, currentLocale),
       status: balance.status, icon: CURRENCY_ICONS[balance.currency] || DollarSign,
     })),
-    ...[...cryptoBalances]
-      .sort((a, b) => (CRYPTO_SORT_ORDER[a.symbol] ?? 99) - (CRYPTO_SORT_ORDER[b.symbol] ?? 99))
-      .map((balance) => ({
-        id: `crypto:${balance.id}`, kind: 'crypto' as const, code: balance.symbol, name: balance.name,
-        amount: balance.balance.toLocaleString(currentLocale, { minimumFractionDigits: 2, maximumFractionDigits: 4 }),
-        status: balance.status, logo: CRYPTO_LOGOS[balance.symbol],
-      })),
   ];
   const actions = [
     { to: '/dashboard/transfers', icon: Send, key: 'transferMoney' },

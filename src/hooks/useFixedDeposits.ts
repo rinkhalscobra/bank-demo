@@ -11,6 +11,9 @@ export interface CryptoDeposit {
   amount: number;
   status: 'pending' | 'approved' | 'completed' | 'failed';
   wallet_id?: string | null;
+  fiat_currency?: string;
+  fiat_amount?: number | null;
+  credited_at?: string | null;
   wallet_address?: string;
   network?: string;
   payment_uri?: string;
@@ -40,6 +43,7 @@ export function useAddFund() {
 
   const addFund = async (params: { walletId: string; symbol: string; amount: number }) => {
     if (!user) return { error: 'Not authenticated' };
+    if (!Number.isFinite(params.amount) || params.amount <= 0) return { error: 'Invalid payment amount' };
 
     const { data: wallet, error: walletError } = await supabase
       .from('crypto_wallets')

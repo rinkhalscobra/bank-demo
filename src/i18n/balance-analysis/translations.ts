@@ -8,7 +8,6 @@ registerTranslations({
 
     'balanceAnalysis.filters.all': 'All',
     'balanceAnalysis.filters.fiat': 'Fiat',
-    'balanceAnalysis.filters.crypto': 'Crypto',
 
     'balanceAnalysis.viewModes.donut': 'Donut Chart',
     'balanceAnalysis.viewModes.wave': 'Wave Graph',
@@ -17,10 +16,8 @@ registerTranslations({
 
     'balanceAnalysis.summary.totalUsd': 'Total (USD)',
     'balanceAnalysis.summary.totalFiat': 'Total Fiat',
-    'balanceAnalysis.summary.totalCrypto': 'Total Crypto',
     'balanceAnalysis.summary.totalHoldings': 'Total Holdings',
     'balanceAnalysis.summary.fiat': 'Fiat',
-    'balanceAnalysis.summary.crypto': 'Crypto',
 
     'balanceAnalysis.currencies.usd': 'US Dollar',
     'balanceAnalysis.currencies.eur': 'Euro',
@@ -33,7 +30,6 @@ registerTranslations({
 
     'balanceAnalysis.filters.all': 'Tous',
     'balanceAnalysis.filters.fiat': 'Fiat',
-    'balanceAnalysis.filters.crypto': 'Crypto',
 
     'balanceAnalysis.viewModes.donut': 'Graphique en anneau',
     'balanceAnalysis.viewModes.wave': 'Graphique ondulé',
@@ -42,10 +38,8 @@ registerTranslations({
 
     'balanceAnalysis.summary.totalUsd': 'Total (USD)',
     'balanceAnalysis.summary.totalFiat': 'Total Fiat',
-    'balanceAnalysis.summary.totalCrypto': 'Total Crypto',
     'balanceAnalysis.summary.totalHoldings': 'Total des avoirs',
     'balanceAnalysis.summary.fiat': 'Fiat',
-    'balanceAnalysis.summary.crypto': 'Crypto',
 
     'balanceAnalysis.currencies.usd': 'Dollar américain',
     'balanceAnalysis.currencies.eur': 'Euro',
@@ -58,7 +52,6 @@ registerTranslations({
 
     'balanceAnalysis.filters.all': 'Alle',
     'balanceAnalysis.filters.fiat': 'Fiat',
-    'balanceAnalysis.filters.crypto': 'Krypto',
 
     'balanceAnalysis.viewModes.donut': 'Ringdiagramm',
     'balanceAnalysis.viewModes.wave': 'Wellendiagramm',
@@ -67,10 +60,8 @@ registerTranslations({
 
     'balanceAnalysis.summary.totalUsd': 'Gesamt (USD)',
     'balanceAnalysis.summary.totalFiat': 'Fiat gesamt',
-    'balanceAnalysis.summary.totalCrypto': 'Krypto gesamt',
     'balanceAnalysis.summary.totalHoldings': 'Gesamtvermögen',
     'balanceAnalysis.summary.fiat': 'Fiat',
-    'balanceAnalysis.summary.crypto': 'Krypto',
 
     'balanceAnalysis.currencies.usd': 'US-Dollar',
     'balanceAnalysis.currencies.eur': 'Euro',
@@ -83,7 +74,6 @@ registerTranslations({
 
     'balanceAnalysis.filters.all': 'Todo',
     'balanceAnalysis.filters.fiat': 'Fiat',
-    'balanceAnalysis.filters.crypto': 'Cripto',
 
     'balanceAnalysis.viewModes.donut': 'Gráfico de dona',
     'balanceAnalysis.viewModes.wave': 'Gráfico de onda',
@@ -92,10 +82,8 @@ registerTranslations({
 
     'balanceAnalysis.summary.totalUsd': 'Total (USD)',
     'balanceAnalysis.summary.totalFiat': 'Total Fiat',
-    'balanceAnalysis.summary.totalCrypto': 'Total Cripto',
     'balanceAnalysis.summary.totalHoldings': 'Total de activos',
     'balanceAnalysis.summary.fiat': 'Fiat',
-    'balanceAnalysis.summary.crypto': 'Cripto',
 
     'balanceAnalysis.currencies.usd': 'Dólar estadounidense',
     'balanceAnalysis.currencies.eur': 'Euro',
@@ -108,7 +96,6 @@ registerTranslations({
 
     'balanceAnalysis.filters.all': 'Tutto',
     'balanceAnalysis.filters.fiat': 'Fiat',
-    'balanceAnalysis.filters.crypto': 'Crypto',
 
     'balanceAnalysis.viewModes.donut': 'Grafico ad anello',
     'balanceAnalysis.viewModes.wave': 'Grafico a onda',
@@ -117,10 +104,8 @@ registerTranslations({
 
     'balanceAnalysis.summary.totalUsd': 'Totale (USD)',
     'balanceAnalysis.summary.totalFiat': 'Totale Fiat',
-    'balanceAnalysis.summary.totalCrypto': 'Totale Crypto',
     'balanceAnalysis.summary.totalHoldings': 'Totale disponibilità',
     'balanceAnalysis.summary.fiat': 'Fiat',
-    'balanceAnalysis.summary.crypto': 'Crypto',
 
     'balanceAnalysis.currencies.usd': 'Dollaro USA',
     'balanceAnalysis.currencies.eur': 'Euro',
@@ -133,7 +118,6 @@ registerTranslations({
 
     'balanceAnalysis.filters.all': 'Όλα',
     'balanceAnalysis.filters.fiat': 'Fiat',
-    'balanceAnalysis.filters.crypto': 'Crypto',
 
     'balanceAnalysis.viewModes.donut': 'Διάγραμμα δακτυλίου',
     'balanceAnalysis.viewModes.wave': 'Κυματοειδές γράφημα',
@@ -142,10 +126,8 @@ registerTranslations({
 
     'balanceAnalysis.summary.totalUsd': 'Σύνολο (USD)',
     'balanceAnalysis.summary.totalFiat': 'Σύνολο Fiat',
-    'balanceAnalysis.summary.totalCrypto': 'Σύνολο Crypto',
     'balanceAnalysis.summary.totalHoldings': 'Συνολικά διαθέσιμα',
     'balanceAnalysis.summary.fiat': 'Fiat',
-    'balanceAnalysis.summary.crypto': 'Crypto',
 
     'balanceAnalysis.currencies.usd': 'Δολάριο ΗΠΑ',
     'balanceAnalysis.currencies.eur': 'Ευρώ',
@@ -158,7 +140,6 @@ registerTranslations({
 
     'balanceAnalysis.filters.all': 'Wszystkie',
     'balanceAnalysis.filters.fiat': 'Waluty tradycyjne',
-    'balanceAnalysis.filters.crypto': 'Kryptowaluty',
 
     'balanceAnalysis.viewModes.donut': 'Wykres pierścieniowy',
     'balanceAnalysis.viewModes.wave': 'Wykres liniowy',
@@ -167,10 +148,8 @@ registerTranslations({
 
     'balanceAnalysis.summary.totalUsd': 'Łącznie (USD)',
     'balanceAnalysis.summary.totalFiat': 'Łącznie w walutach tradycyjnych',
-    'balanceAnalysis.summary.totalCrypto': 'Łącznie w kryptowalutach',
     'balanceAnalysis.summary.totalHoldings': 'Łączna wartość aktywów',
     'balanceAnalysis.summary.fiat': 'Waluty tradycyjne',
-    'balanceAnalysis.summary.crypto': 'Kryptowaluty',
 
     'balanceAnalysis.currencies.usd': 'Dolar amerykański',
     'balanceAnalysis.currencies.eur': 'Euro',

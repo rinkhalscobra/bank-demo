@@ -1,11 +1,12 @@
-import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useState, type ReactNode } from 'react';
-import { supabase } from '../lib/supabase';
+import { createContext,useCallback,useContext,useEffect,useLayoutEffect,useMemo,useState,type ReactNode } from 'react';
 import { updateSiteMetadata } from '../lib/siteMetadata';
+import { supabase } from '../lib/supabase';
 
 const BRANDING_ROW_ID = 'default';
 const BRANDING_CACHE_KEY = 'site-branding:settings';
 const BRANDING_REMOTE_DISABLED_KEY = 'site-branding:remote-disabled';
 const LEGACY_BRAND_WORD = 'BetaShares';
+const LEGACY_BRAND_NAME = /^(?:VTB(?:\s+Capital)?|BetaShares|Bankera|Banking)$/i;
 const FALLBACK_LOGO_MAX_WIDTH = 1600;
 const FALLBACK_LOGO_MAX_HEIGHT = 600;
 const FALLBACK_LOGO_QUALITY = 0.88;
@@ -21,7 +22,7 @@ export const SITE_PALETTES = [
   { id: 'royal', name: 'Royal', primary: '#5543A5', dark: '#392D78', accent: '#D9B95B', surface: '#F8F7FC', description: 'Indigo and champagne' },
   { id: 'slate', name: 'Slate', primary: '#3D596D', dark: '#273D4C', accent: '#D08B54', surface: '#F7F9FA', description: 'Blue gray and copper' },
   { id: 'cobalt', name: 'Cobalt', primary: '#2457A7', dark: '#142D54', accent: '#B8D7FA', surface: '#F4F8FE', description: 'Crisp blue and soft sky' },
-  { id: 'lagoon', name: 'Lagoon', primary: '#126C63', dark: '#0B3935', accent: '#A3DDCE', surface: '#F3FAF8', description: 'Deep teal and fresh mint' },
+  { id: 'lagoon', name: 'Lagoon', primary: '#006A4D', dark: '#003D2D', accent: '#A3DDCE', surface: '#F3FAF6', description: 'Lloyds green and fresh mint' },
   { id: 'plum', name: 'Plum', primary: '#75406D', dark: '#3B2038', accent: '#D9B6E2', surface: '#FBF7FC', description: 'Rich plum and soft lilac' },
   { id: 'graphite', name: 'Graphite', primary: '#3F4652', dark: '#20252D', accent: '#C5CBD4', surface: '#F5F6F8', description: 'Charcoal and brushed silver' },
   { id: 'terracotta', name: 'Terracotta', primary: '#934A32', dark: '#4E281E', accent: '#EFC0A4', surface: '#FCF7F3', description: 'Warm clay and pale apricot' },
@@ -131,10 +132,10 @@ type BrandingContextType = {
 };
 
 export const DEFAULT_BRANDING: BrandingSettings = {
-  brandName: 'Banking',
-  brandKeyword: 'Banking',
-  navbarLogoUrl: '/logo.png',
-  footerLogoUrl: '/logo.png',
+  brandName: 'LLOYDS Bank',
+  brandKeyword: 'LLOYDS Bank',
+  navbarLogoUrl: '/lloyds-bank.svg',
+  footerLogoUrl: '/lloyds-bank.svg',
   logoSize: 64,
   faviconIcoUrl: '/favicon.ico',
   favicon16Url: '/favicon-16x16.png',
@@ -161,12 +162,12 @@ function cleanText(value: unknown, fallback: string) {
 }
 
 function cleanOptionalText(value: unknown) {
-  return typeof value === 'string' ? value.trim() : '';
+  return typeof value === 'string' ? applyBrandingToText(value.trim()) : '';
 }
 
 function cleanBrandText(value: unknown, fallback: string) {
   const text = cleanText(value, fallback);
-  return text.toLowerCase() === LEGACY_BRAND_WORD.toLowerCase() ? fallback : text;
+  return LEGACY_BRAND_NAME.test(text) ? fallback : text;
 }
 
 function cleanLogoSize(value: unknown, fallback: number) {
@@ -190,6 +191,24 @@ function cleanHttpUrl(value: unknown, fallback: string) {
 }
 
 function normalizeBranding(value: Partial<BrandingSettings> | BrandingRow | null | undefined): BrandingSettings {
+  const savedName = 'brandName' in (value || {}) ? (value as Partial<BrandingSettings>).brandName : (value as BrandingRow | null | undefined)?.brand_name;
+  // Old database rows and browser caches must adopt the new name and artwork together.
+  const legacyBrand = typeof savedName === 'string' && LEGACY_BRAND_NAME.test(savedName.trim());
+  const source = { ...value };
+  if (legacyBrand) {
+    Object.assign(source, {
+      brandKeyword: DEFAULT_BRANDING.brandKeyword,
+      navbarLogoUrl: DEFAULT_BRANDING.navbarLogoUrl,
+      footerLogoUrl: DEFAULT_BRANDING.footerLogoUrl,
+      faviconIcoUrl: DEFAULT_BRANDING.faviconIcoUrl,
+      favicon16Url: DEFAULT_BRANDING.favicon16Url,
+      favicon32Url: DEFAULT_BRANDING.favicon32Url,
+      appleTouchIconUrl: DEFAULT_BRANDING.appleTouchIconUrl,
+      favicon192Url: DEFAULT_BRANDING.favicon192Url,
+      favicon512Url: DEFAULT_BRANDING.favicon512Url,
+    });
+  }
+  value = source;
   return {
     brandName: cleanBrandText('brandName' in (value || {}) ? (value as Partial<BrandingSettings>).brandName : (value as BrandingRow | null | undefined)?.brand_name, DEFAULT_BRANDING.brandName),
     brandKeyword: cleanBrandText('brandKeyword' in (value || {}) ? (value as Partial<BrandingSettings>).brandKeyword : (value as BrandingRow | null | undefined)?.brand_keyword, DEFAULT_BRANDING.brandKeyword),
@@ -255,17 +274,11 @@ function setRemoteBrandingDisabled(disabled: boolean) {
   }
 }
 
-function matchReplacementCase(match: string, replacement: string) {
-  if (match === match.toUpperCase()) return replacement.toUpperCase();
-  if (match === match.toLowerCase()) return replacement.toLowerCase();
-  return replacement;
-}
-
 export function applyBrandingToText(value: string, branding: BrandingSettings = DEFAULT_BRANDING) {
   const replacement = branding.brandKeyword.trim() || DEFAULT_BRANDING.brandKeyword;
   if (!value || replacement === LEGACY_BRAND_WORD) return value;
 
-  return value.replace(/\bBetaShares\b/gi, (match) => matchReplacementCase(match, replacement));
+  return value.replace(/\b(?:LLOYDS Bank|BetaShares|Bankera|VTB(?:\s+Capital)?)\b/gi, () => replacement);
 }
 
 export function getBrandReferencePrefix(branding: BrandingSettings) {

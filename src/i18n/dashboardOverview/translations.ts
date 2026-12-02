@@ -20,7 +20,6 @@ registerTranslations({
     'dashboardOverview.actions.balances': 'Balances',
 
     'dashboardOverview.sections.fiatCurrencies': 'Fiat Currencies',
-    'dashboardOverview.sections.cryptoAssets': 'Crypto Assets',
 
     'dashboardOverview.currencies.usd': 'US Dollar',
     'dashboardOverview.currencies.eur': 'Euro',
@@ -67,12 +66,8 @@ registerTranslations({
     'dashboardOverview.activity.viewTransactions': 'View transactions',
     'dashboardOverview.activity.viewTransfers': 'View transfers',
     'dashboardOverview.activity.bankTransaction': 'Bank transaction',
-    'dashboardOverview.activity.cryptoTransaction': 'Crypto transaction',
     'dashboardOverview.activity.bankTransfer': 'Bank transfer',
-    'dashboardOverview.activity.cryptoTransfer': 'Crypto transfer',
     'dashboardOverview.activity.transferTo': 'Transfer to',
-    'dashboardOverview.activity.cryptoReceived': 'Received',
-    'dashboardOverview.activity.cryptoSent': 'Sent',
 
     'dashboardOverview.quickActions.title': 'Quick Actions',
     'dashboardOverview.quickActions.transferMoney': 'Transfer Money',
@@ -108,7 +103,6 @@ registerTranslations({
     'dashboardOverview.actions.balances': 'les soldes',
 
     'dashboardOverview.sections.fiatCurrencies': 'Devises fiduciaires',
-    'dashboardOverview.sections.cryptoAssets': 'Actifs crypto',
 
     'dashboardOverview.currencies.usd': 'Dollar américain',
     'dashboardOverview.currencies.eur': 'Euro',
@@ -155,12 +149,8 @@ registerTranslations({
     'dashboardOverview.activity.viewTransactions': 'Voir les transactions',
     'dashboardOverview.activity.viewTransfers': 'Voir les virements',
     'dashboardOverview.activity.bankTransaction': 'Transaction bancaire',
-    'dashboardOverview.activity.cryptoTransaction': 'Transaction crypto',
     'dashboardOverview.activity.bankTransfer': 'Virement bancaire',
-    'dashboardOverview.activity.cryptoTransfer': 'Transfert crypto',
     'dashboardOverview.activity.transferTo': 'Transfert vers',
-    'dashboardOverview.activity.cryptoReceived': 'Reçu',
-    'dashboardOverview.activity.cryptoSent': 'Envoyé',
 
     'dashboardOverview.quickActions.title': 'Actions rapides',
     'dashboardOverview.quickActions.transferMoney': 'Transférer de l’argent',
@@ -196,7 +186,6 @@ registerTranslations({
     'dashboardOverview.actions.balances': 'Kontostände',
 
     'dashboardOverview.sections.fiatCurrencies': 'Fiat-Währungen',
-    'dashboardOverview.sections.cryptoAssets': 'Krypto-Assets',
 
     'dashboardOverview.currencies.usd': 'US-Dollar',
     'dashboardOverview.currencies.eur': 'Euro',
@@ -243,12 +232,8 @@ registerTranslations({
     'dashboardOverview.activity.viewTransactions': 'Transaktionen anzeigen',
     'dashboardOverview.activity.viewTransfers': 'Überweisungen anzeigen',
     'dashboardOverview.activity.bankTransaction': 'Banktransaktion',
-    'dashboardOverview.activity.cryptoTransaction': 'Kryptotransaktion',
     'dashboardOverview.activity.bankTransfer': 'Banküberweisung',
-    'dashboardOverview.activity.cryptoTransfer': 'Kryptoüberweisung',
     'dashboardOverview.activity.transferTo': 'Überweisung an',
-    'dashboardOverview.activity.cryptoReceived': 'Empfangen',
-    'dashboardOverview.activity.cryptoSent': 'Gesendet',
 
     'dashboardOverview.quickActions.title': 'Schnellaktionen',
     'dashboardOverview.quickActions.transferMoney': 'Geld überweisen',
@@ -284,7 +269,6 @@ registerTranslations({
     'dashboardOverview.actions.balances': 'saldos',
 
     'dashboardOverview.sections.fiatCurrencies': 'Monedas fiduciarias',
-    'dashboardOverview.sections.cryptoAssets': 'Activos cripto',
 
     'dashboardOverview.currencies.usd': 'Dólar estadounidense',
     'dashboardOverview.currencies.eur': 'Euro',
@@ -331,12 +315,8 @@ registerTranslations({
     'dashboardOverview.activity.viewTransactions': 'Ver transacciones',
     'dashboardOverview.activity.viewTransfers': 'Ver transferencias',
     'dashboardOverview.activity.bankTransaction': 'Transacción bancaria',
-    'dashboardOverview.activity.cryptoTransaction': 'Transacción cripto',
     'dashboardOverview.activity.bankTransfer': 'Transferencia bancaria',
-    'dashboardOverview.activity.cryptoTransfer': 'Transferencia cripto',
     'dashboardOverview.activity.transferTo': 'Transferencia a',
-    'dashboardOverview.activity.cryptoReceived': 'Recibido',
-    'dashboardOverview.activity.cryptoSent': 'Enviado',
 
     'dashboardOverview.quickActions.title': 'Acciones rápidas',
     'dashboardOverview.quickActions.transferMoney': 'Transferir dinero',
@@ -372,7 +352,6 @@ registerTranslations({
     'dashboardOverview.actions.balances': 'saldi',
 
     'dashboardOverview.sections.fiatCurrencies': 'Valute fiat',
-    'dashboardOverview.sections.cryptoAssets': 'Asset crypto',
 
     'dashboardOverview.currencies.usd': 'Dollaro USA',
     'dashboardOverview.currencies.eur': 'Euro',
@@ -419,12 +398,8 @@ registerTranslations({
     'dashboardOverview.activity.viewTransactions': 'Vedi transazioni',
     'dashboardOverview.activity.viewTransfers': 'Vedi trasferimenti',
     'dashboardOverview.activity.bankTransaction': 'Transazione bancaria',
-    'dashboardOverview.activity.cryptoTransaction': 'Transazione crypto',
     'dashboardOverview.activity.bankTransfer': 'Trasferimento bancario',
-    'dashboardOverview.activity.cryptoTransfer': 'Trasferimento crypto',
     'dashboardOverview.activity.transferTo': 'Trasferimento a',
-    'dashboardOverview.activity.cryptoReceived': 'Ricevuto',
-    'dashboardOverview.activity.cryptoSent': 'Inviato',
 
     'dashboardOverview.quickActions.title': 'Azioni rapide',
     'dashboardOverview.quickActions.transferMoney': 'Trasferisci denaro',
@@ -460,7 +435,6 @@ registerTranslations({
     'dashboardOverview.actions.balances': 'υπολοίπων',
 
     'dashboardOverview.sections.fiatCurrencies': 'Παραδοσιακά νομίσματα',
-    'dashboardOverview.sections.cryptoAssets': 'Κρυπτονομίσματα',
 
     'dashboardOverview.currencies.usd': 'Δολάριο ΗΠΑ',
     'dashboardOverview.currencies.eur': 'Ευρώ',
@@ -507,12 +481,8 @@ registerTranslations({
     'dashboardOverview.activity.viewTransactions': 'Προβολή συναλλαγών',
     'dashboardOverview.activity.viewTransfers': 'Προβολή μεταφορών',
     'dashboardOverview.activity.bankTransaction': 'Τραπεζική συναλλαγή',
-    'dashboardOverview.activity.cryptoTransaction': 'Συναλλαγή κρυπτονομίσματος',
     'dashboardOverview.activity.bankTransfer': 'Τραπεζική μεταφορά',
-    'dashboardOverview.activity.cryptoTransfer': 'Μεταφορά κρυπτονομίσματος',
     'dashboardOverview.activity.transferTo': 'Μεταφορά προς',
-    'dashboardOverview.activity.cryptoReceived': 'Ελήφθη',
-    'dashboardOverview.activity.cryptoSent': 'Απεστάλη',
 
     'dashboardOverview.quickActions.title': 'Γρήγορες ενέργειες',
     'dashboardOverview.quickActions.transferMoney': 'Μεταφορά χρημάτων',
@@ -548,7 +518,6 @@ registerTranslations({
     'dashboardOverview.actions.balances': 'salda',
 
     'dashboardOverview.sections.fiatCurrencies': 'Waluty tradycyjne',
-    'dashboardOverview.sections.cryptoAssets': 'Kryptoaktywa',
 
     'dashboardOverview.currencies.usd': 'Dolar amerykański',
     'dashboardOverview.currencies.eur': 'Euro',
@@ -595,12 +564,8 @@ registerTranslations({
     'dashboardOverview.activity.viewTransactions': 'Zobacz transakcje',
     'dashboardOverview.activity.viewTransfers': 'Zobacz przelewy',
     'dashboardOverview.activity.bankTransaction': 'Transakcja bankowa',
-    'dashboardOverview.activity.cryptoTransaction': 'Transakcja kryptowalutowa',
     'dashboardOverview.activity.bankTransfer': 'Przelew bankowy',
-    'dashboardOverview.activity.cryptoTransfer': 'Przelew kryptowalutowy',
     'dashboardOverview.activity.transferTo': 'Przelew do',
-    'dashboardOverview.activity.cryptoReceived': 'Otrzymano',
-    'dashboardOverview.activity.cryptoSent': 'Wysłano',
 
     'dashboardOverview.quickActions.title': 'Szybkie działania',
     'dashboardOverview.quickActions.transferMoney': 'Przelej pieniądze',

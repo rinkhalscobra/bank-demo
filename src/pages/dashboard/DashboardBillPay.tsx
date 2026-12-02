@@ -1,19 +1,18 @@
-import { WorkspacePage, WorkspaceHeader, WorkspacePanel, WorkspaceMetrics, WorkspaceStat, WorkspaceEmpty } from '../../components/dashboard/workspace/Workspace';
-import { useState } from 'react';
 import {
-  Zap,
-  CheckCircle,
-  AlertCircle,
-  Clock,
-  Landmark,
-  Bitcoin,
-  Receipt,
-  XCircle,
+AlertCircle,
+CheckCircle,
+Clock,
+Landmark,
+Receipt,
+XCircle,
+Zap
 } from 'lucide-react';
+import { useState } from 'react';
+import { WorkspaceEmpty,WorkspaceHeader,WorkspaceMetrics,WorkspacePage,WorkspacePanel,WorkspaceStat } from '../../components/dashboard/workspace/Workspace';
 import { useBillPayments } from '../../hooks/useBillPayments';
-import { useCryptoWallets, CryptoWallet } from '../../hooks/useCryptoWallets';
+
 import BankPaymentPanel from '../../components/billpay/BankPaymentPanel';
-import CryptoPaymentPanel from '../../components/billpay/CryptoPaymentPanel';
+
 import { useLanguage } from '../../contexts/LanguageContext';
 import '../../i18n/dashboard-billpay/translations';
 
@@ -42,17 +41,15 @@ type SubmissionResult =
 export default function DashboardBillPay() {
   const { t, language } = useLanguage();
   const { payments, loading, payBill } = useBillPayments();
-  const { wallets, loading: walletsLoading } = useCryptoWallets();
 
   const [showForm, setShowForm] = useState(false);
-  const [paymentMethod, setPaymentMethod] = useState<'bank' | 'crypto'>('crypto');
+  const paymentMethod = 'bank';
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState<SubmissionResult | null>(null);
 
   const [billerName, setBillerName] = useState('');
   const [amount, setAmount] = useState('');
 
-  const [selectedWallet, setSelectedWallet] = useState<CryptoWallet | null>(null);
 
   const [bankName, setBankName] = useState('');
   const [bankAccountNumber, setBankAccountNumber] = useState('');
@@ -83,12 +80,10 @@ export default function DashboardBillPay() {
   const resetForm = () => {
     setBillerName('');
     setAmount('');
-    setSelectedWallet(null);
     setBankName('');
     setBankAccountNumber('');
     setBankIban('');
     setBankSwiftCode('');
-    setPaymentMethod('crypto');
   };
 
   const parsedAmount = parseFloat(amount);
@@ -98,9 +93,7 @@ export default function DashboardBillPay() {
     billerName.trim().length > 0 &&
     isAmountValid &&
     !submitting &&
-    (paymentMethod === 'bank'
-      ? bankName.trim().length > 0 && bankAccountNumber.trim().length > 0 && bankIban.trim().length > 0
-      : selectedWallet !== null);
+    (bankName.trim().length > 0 && bankAccountNumber.trim().length > 0 && bankIban.trim().length > 0);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -114,8 +107,6 @@ export default function DashboardBillPay() {
       amount: parsedAmount,
       isRecurring: false,
       paymentMethod,
-      cryptoSymbol: paymentMethod === 'crypto' ? selectedWallet?.symbol : undefined,
-      cryptoWalletAddress: paymentMethod === 'crypto' ? selectedWallet?.wallet_address : undefined,
       bankName: paymentMethod === 'bank' ? bankName : undefined,
       bankAccountNumber: paymentMethod === 'bank' ? bankAccountNumber : undefined,
       bankIban: paymentMethod === 'bank' ? bankIban.replace(/\s/g, '').toUpperCase() : undefined,
@@ -250,14 +241,7 @@ export default function DashboardBillPay() {
             </div>
 
 <div className="border-t border-[#AA151B]/10 pt-5">
-              {paymentMethod === 'crypto' ? (
-                <CryptoPaymentPanel
-                  wallets={wallets}
-                  walletsLoading={walletsLoading}
-                  selectedWallet={selectedWallet}
-                  onSelectWallet={setSelectedWallet}
-                />
-              ) : (
+              {true && (
                 <BankPaymentPanel
                   bankName={bankName}
                   bankAccountNumber={bankAccountNumber}
@@ -304,15 +288,14 @@ export default function DashboardBillPay() {
         <aside className="workspace-stack">
           <WorkspacePanel title={t('dashboardBillPay.fields.paymentMethod')}>
             <div className="workspace-selector-list">
-              <button type="button" aria-pressed={paymentMethod === 'crypto'} onClick={() => {setPaymentMethod('crypto');setShowForm(true);}}><Bitcoin size={23} /><span><strong>{t('dashboardBillPay.methods.crypto.title')}</strong><small>{t('dashboardBillPay.methods.crypto.subtitle')}</small></span></button>
-              <button type="button" aria-pressed={paymentMethod === 'bank'} onClick={() => {setPaymentMethod('bank');setShowForm(true);}}><Landmark size={23} /><span><strong>{t('dashboardBillPay.methods.bank.title')}</strong><small>{t('dashboardBillPay.methods.bank.subtitle')}</small></span></button>
+              <button type="button" aria-pressed={paymentMethod === 'bank'} onClick={() => {setShowForm(true);}}><Landmark size={23} /><span><strong>{t('dashboardBillPay.methods.bank.title')}</strong><small>{t('dashboardBillPay.methods.bank.subtitle')}</small></span></button>
             </div>
           </WorkspacePanel>
           {showForm && <WorkspacePanel title={t('dashboardWorkspace.summary')}>
             <dl className="workspace-definition">
               <div><dt>{t('dashboardBillPay.fields.billerName')}</dt><dd>{billerName || '—'}</dd></div>
               <div><dt>{t('dashboardBillPay.fields.amountUsd')}</dt><dd>{formatCurrency(Math.max(0,Number(amount) || 0), language)}</dd></div>
-              <div><dt>{t('dashboardBillPay.fields.paymentMethod')}</dt><dd>{t(paymentMethod === 'crypto' ? 'dashboardBillPay.methods.crypto.title' : 'dashboardBillPay.methods.bank.title')}</dd></div>
+              <div><dt>{t('dashboardBillPay.fields.paymentMethod')}</dt><dd>{t('dashboardBillPay.methods.bank.title')}</dd></div>
             </dl>
           </WorkspacePanel>}
         </aside>
@@ -369,15 +352,14 @@ function PaymentHistory({
     amount: number;
     status: string;
     payment_method: string;
-    crypto_symbol: string;
     created_at: string;
   }[];
 }) {
   return (
     <WorkspacePanel title={t('dashboardBillPay.history.title')} icon={Receipt} bodyClassName="workspace-panel-body--flush" action={<span className="workspace-badge">{payments.length}</span>}>
       {payments.length ? <div className="workspace-scroll"><table className="workspace-table"><thead><tr><th>{t('dashboardBillPay.fields.billerName')}</th><th>{t('dashboardBillPay.fields.paymentMethod')}</th><th>{t('dashboardWorkspace.status')}</th><th className="text-right">{t('dashboardBillPay.fields.amountUsd')}</th></tr></thead><tbody>{payments.map((payment) => <tr key={payment.id}>
-        <td><strong>{payment.biller_name || t(payment.payment_method === 'crypto' ? 'dashboardBillPay.history.cryptoPayment' : 'dashboardBillPay.history.bankPayment')}</strong><small>{formatDate(payment.created_at)}</small></td>
-        <td><span className="workspace-badge">{payment.payment_method === 'crypto' ? payment.crypto_symbol : t('dashboardBillPay.methods.bank.short')}</span></td>
+        <td><strong>{payment.biller_name || t('dashboardBillPay.history.bankPayment')}</strong><small>{formatDate(payment.created_at)}</small></td>
+        <td><span className="workspace-badge">{t('dashboardBillPay.methods.bank.short')}</span></td>
         <td><StatusBadge t={t} status={payment.status} /></td><td className="workspace-money">{payment.amount > 0 ? formatAmount(payment.amount) : '—'}</td>
       </tr>)}</tbody></table></div> : <WorkspaceEmpty icon={Receipt} title={t('dashboardBillPay.history.emptyTitle')} description={t('dashboardBillPay.history.emptySubtitle')} />}
     </WorkspacePanel>

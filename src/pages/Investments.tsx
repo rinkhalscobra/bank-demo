@@ -152,7 +152,7 @@ export default function Investments() {
             <p className="text-xl text-surface-600">{t('inv.vehicles.subtitle')}</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {(['stocks', 'bonds', 'mutual', 'etfs', 'alts', 'digital'] as const).map((v) => (
+            {(['stocks', 'bonds', 'mutual', 'etfs', 'alts'] as const).map((v) => (
               <div key={v} className="rounded-2xl border border-[#AA151B]/12 border-l-4 border-l-[#AA151B] bg-white p-8 shadow-soft transition-all duration-300 hover:border-[#AA151B]/25 hover:shadow-soft-lg">
                 <h4 className="text-xl font-display font-semibold text-surface-900 mb-3">{t(`inv.vehicles.${v}.title`)}</h4>
                 <p className="text-surface-500 text-sm leading-relaxed">

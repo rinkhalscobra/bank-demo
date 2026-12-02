@@ -10,7 +10,6 @@ registerTranslations({
     'dashboardTransfers.subtitle': 'Send and receive funds',
 
     'dashboardTransfers.tabs.banking': 'Bank Transfer',
-    'dashboardTransfers.tabs.crypto': 'Crypto Transfer',
 
     'dashboardTransfers.common.to': 'to',
     'dashboardTransfers.common.from': 'from',
@@ -28,9 +27,6 @@ registerTranslations({
     'dashboardTransfers.errors.generic': 'Unable to submit the transfer. Please try again later.',
     'dashboardTransfers.defaults.internalBank': 'Transfer {source} to {target}',
     'dashboardTransfers.defaults.externalBank': 'Transfer to {recipient}',
-    'dashboardTransfers.defaults.internalCrypto': 'Convert {source} to {target}',
-    'dashboardTransfers.defaults.sendCrypto': 'Send {asset} to external wallet',
-    'dashboardTransfers.defaults.receiveCrypto': 'Receive {asset} from external wallet',
 
     'dashboardTransfers.banking.internalTransfer': 'Internal Transfer',
     'dashboardTransfers.banking.externalTransfer': 'External Bank Transfer',
@@ -44,31 +40,11 @@ registerTranslations({
     'dashboardTransfers.banking.info.external2': 'Processing time: 1-3 business days',
     'dashboardTransfers.banking.info.external3': 'SWIFT code required for international transfers',
 
-    'dashboardTransfers.crypto.internalTransfer': 'Internal Transfer',
-    'dashboardTransfers.crypto.externalTransfer': 'External Crypto Transfer',
-    'dashboardTransfers.crypto.send': 'Send',
-    'dashboardTransfers.crypto.receive': 'Receive',
-
-    'dashboardTransfers.crypto.info.internalTitle': 'Internal Crypto Info',
-    'dashboardTransfers.crypto.info.externalTitle': 'External Crypto Info',
-    'dashboardTransfers.crypto.info.internal1': 'Convert between your crypto balances',
-    'dashboardTransfers.crypto.info.internal2': 'Transfers are subject to pending review',
-    'dashboardTransfers.crypto.info.internal3': 'No network fees for internal conversions',
-    'dashboardTransfers.crypto.info.external1': 'Double check the recipient address before sending',
-    'dashboardTransfers.crypto.info.external2': 'Transfers are subject to review and processing',
-    'dashboardTransfers.crypto.info.external3': 'Only send on the correct network to avoid loss',
-
     'dashboardTransfers.history.internalBanking': 'Internal Transfer History',
     'dashboardTransfers.history.externalBanking': 'External Transfer History',
-    'dashboardTransfers.history.internalCrypto': 'Internal Crypto Transfers',
-    'dashboardTransfers.history.externalCrypto': 'External Crypto Transfers',
     'dashboardTransfers.history.noInternalBanking': 'No internal transfers yet',
     'dashboardTransfers.history.noExternalBanking': 'No external transfers yet',
-    'dashboardTransfers.history.noInternalCrypto': 'No internal crypto transfers yet',
-    'dashboardTransfers.history.noExternalCrypto': 'No external crypto transfers yet',
     'dashboardTransfers.history.externalTransfer': 'External Transfer',
-
-    'dashboardTransfers.cryptoBalances.title': 'Crypto Balances',
     'dashboardTransfers.fiatBalances.title': 'Account Balances',
     'dashboardTransfers.details.heading': 'Transfer details',
     'dashboardTransfers.details.close': 'Close transfer details',
@@ -77,8 +53,6 @@ registerTranslations({
     'dashboardTransfers.details.invoiceUnavailable': 'Invoice available when transfer is completed',
     'dashboardTransfers.details.internalBankSubtitle': 'Internal bank transfer — {date}',
     'dashboardTransfers.details.externalBankSubtitle': 'External bank transfer — {date}',
-    'dashboardTransfers.details.internalCryptoSubtitle': 'Internal crypto transfer — {date}',
-    'dashboardTransfers.details.externalCryptoSubtitle': 'External crypto transfer — {date}',
     'dashboardTransfers.details.created': 'Created',
     'dashboardTransfers.details.transferDate': 'Transfer Date',
     'dashboardTransfers.details.transferType': 'Transfer Type',
@@ -112,7 +86,6 @@ registerTranslations({
     'dashboardTransfers.invoice.sectionTitle': 'Transfer Details',
     'dashboardTransfers.invoice.subtitle': 'Professional transfer confirmation generated for customer records.',
     'dashboardTransfers.invoice.defaultNote': 'Official transfer confirmation generated for customer records.',
-    'dashboardTransfers.invoice.cryptoDefaultNote': 'Official crypto transfer confirmation generated for customer records.',
     'dashboardTransfers.invoice.date': 'Date',
     'dashboardTransfers.invoice.invoiceNumber': 'Invoice No.',
     'dashboardTransfers.invoice.reference': 'Reference',
@@ -130,7 +103,6 @@ registerTranslations({
     'dashboardTransfers.subtitle': 'Envoyez et recevez des fonds',
 
     'dashboardTransfers.tabs.banking': 'Banque',
-    'dashboardTransfers.tabs.crypto': 'Crypto',
 
     'dashboardTransfers.common.to': 'vers',
     'dashboardTransfers.common.from': 'depuis',
@@ -153,31 +125,11 @@ registerTranslations({
     'dashboardTransfers.banking.info.external2': 'Délai de traitement : 1 à 3 jours ouvrés',
     'dashboardTransfers.banking.info.external3': 'Code SWIFT requis pour les virements internationaux',
 
-    'dashboardTransfers.crypto.internalTransfer': 'Virement interne',
-    'dashboardTransfers.crypto.externalTransfer': 'Transfert crypto externe',
-    'dashboardTransfers.crypto.send': 'Envoyer',
-    'dashboardTransfers.crypto.receive': 'Recevoir',
-
-    'dashboardTransfers.crypto.info.internalTitle': 'Infos crypto internes',
-    'dashboardTransfers.crypto.info.externalTitle': 'Infos crypto externes',
-    'dashboardTransfers.crypto.info.internal1': 'Convertissez entre vos soldes crypto',
-    'dashboardTransfers.crypto.info.internal2': 'Les transferts sont soumis à une vérification en attente',
-    'dashboardTransfers.crypto.info.internal3': 'Aucun frais réseau pour les conversions internes',
-    'dashboardTransfers.crypto.info.external1': 'Vérifiez bien l’adresse du destinataire avant l’envoi',
-    'dashboardTransfers.crypto.info.external2': 'Les transferts sont soumis à examen et traitement',
-    'dashboardTransfers.crypto.info.external3': 'Envoyez uniquement sur le bon réseau pour éviter toute perte',
-
     'dashboardTransfers.history.internalBanking': 'Historique des virements internes',
     'dashboardTransfers.history.externalBanking': 'Historique des virements externes',
-    'dashboardTransfers.history.internalCrypto': 'Transferts crypto internes',
-    'dashboardTransfers.history.externalCrypto': 'Transferts crypto externes',
     'dashboardTransfers.history.noInternalBanking': 'Aucun virement interne pour le moment',
     'dashboardTransfers.history.noExternalBanking': 'Aucun virement externe pour le moment',
-    'dashboardTransfers.history.noInternalCrypto': 'Aucun transfert crypto interne pour le moment',
-    'dashboardTransfers.history.noExternalCrypto': 'Aucun transfert crypto externe pour le moment',
     'dashboardTransfers.history.externalTransfer': 'Virement externe',
-
-    'dashboardTransfers.cryptoBalances.title': 'Soldes crypto',
   },
 
   de: {
@@ -185,7 +137,6 @@ registerTranslations({
     'dashboardTransfers.subtitle': 'Senden und empfangen Sie Gelder',
 
     'dashboardTransfers.tabs.banking': 'Banking',
-    'dashboardTransfers.tabs.crypto': 'Krypto',
 
     'dashboardTransfers.common.to': 'zu',
     'dashboardTransfers.common.from': 'von',
@@ -208,31 +159,11 @@ registerTranslations({
     'dashboardTransfers.banking.info.external2': 'Bearbeitungszeit: 1–3 Werktage',
     'dashboardTransfers.banking.info.external3': 'SWIFT-Code für internationale Überweisungen erforderlich',
 
-    'dashboardTransfers.crypto.internalTransfer': 'Interne Überweisung',
-    'dashboardTransfers.crypto.externalTransfer': 'Externer Krypto-Transfer',
-    'dashboardTransfers.crypto.send': 'Senden',
-    'dashboardTransfers.crypto.receive': 'Empfangen',
-
-    'dashboardTransfers.crypto.info.internalTitle': 'Interne Krypto-Infos',
-    'dashboardTransfers.crypto.info.externalTitle': 'Externe Krypto-Infos',
-    'dashboardTransfers.crypto.info.internal1': 'Konvertieren Sie zwischen Ihren Krypto-Salden',
-    'dashboardTransfers.crypto.info.internal2': 'Transfers unterliegen einer ausstehenden Prüfung',
-    'dashboardTransfers.crypto.info.internal3': 'Keine Netzwerkgebühren für interne Konvertierungen',
-    'dashboardTransfers.crypto.info.external1': 'Prüfen Sie die Empfängeradresse vor dem Senden sorgfältig',
-    'dashboardTransfers.crypto.info.external2': 'Transfers unterliegen Prüfung und Verarbeitung',
-    'dashboardTransfers.crypto.info.external3': 'Nur über das richtige Netzwerk senden, um Verluste zu vermeiden',
-
     'dashboardTransfers.history.internalBanking': 'Verlauf interner Überweisungen',
     'dashboardTransfers.history.externalBanking': 'Verlauf externer Überweisungen',
-    'dashboardTransfers.history.internalCrypto': 'Interne Krypto-Transfers',
-    'dashboardTransfers.history.externalCrypto': 'Externe Krypto-Transfers',
     'dashboardTransfers.history.noInternalBanking': 'Noch keine internen Überweisungen',
     'dashboardTransfers.history.noExternalBanking': 'Noch keine externen Überweisungen',
-    'dashboardTransfers.history.noInternalCrypto': 'Noch keine internen Krypto-Transfers',
-    'dashboardTransfers.history.noExternalCrypto': 'Noch keine externen Krypto-Transfers',
     'dashboardTransfers.history.externalTransfer': 'Externe Überweisung',
-
-    'dashboardTransfers.cryptoBalances.title': 'Krypto-Salden',
   },
 
   es: {
@@ -240,7 +171,6 @@ registerTranslations({
     'dashboardTransfers.subtitle': 'Envía y recibe fondos',
 
     'dashboardTransfers.tabs.banking': 'Banca',
-    'dashboardTransfers.tabs.crypto': 'Cripto',
 
     'dashboardTransfers.common.to': 'a',
     'dashboardTransfers.common.from': 'de',
@@ -263,31 +193,11 @@ registerTranslations({
     'dashboardTransfers.banking.info.external2': 'Tiempo de procesamiento: 1-3 días hábiles',
     'dashboardTransfers.banking.info.external3': 'Se requiere código SWIFT para transferencias internacionales',
 
-    'dashboardTransfers.crypto.internalTransfer': 'Transferencia interna',
-    'dashboardTransfers.crypto.externalTransfer': 'Transferencia cripto externa',
-    'dashboardTransfers.crypto.send': 'Enviar',
-    'dashboardTransfers.crypto.receive': 'Recibir',
-
-    'dashboardTransfers.crypto.info.internalTitle': 'Información crypto interna',
-    'dashboardTransfers.crypto.info.externalTitle': 'Información crypto externa',
-    'dashboardTransfers.crypto.info.internal1': 'Convierte entre tus saldos cripto',
-    'dashboardTransfers.crypto.info.internal2': 'Las transferencias están sujetas a revisión pendiente',
-    'dashboardTransfers.crypto.info.internal3': 'Sin comisiones de red para conversiones internas',
-    'dashboardTransfers.crypto.info.external1': 'Verifica dos veces la dirección del destinatario antes de enviar',
-    'dashboardTransfers.crypto.info.external2': 'Las transferencias están sujetas a revisión y procesamiento',
-    'dashboardTransfers.crypto.info.external3': 'Envía solo por la red correcta para evitar pérdidas',
-
     'dashboardTransfers.history.internalBanking': 'Historial de transferencias internas',
     'dashboardTransfers.history.externalBanking': 'Historial de transferencias externas',
-    'dashboardTransfers.history.internalCrypto': 'Transferencias cripto internas',
-    'dashboardTransfers.history.externalCrypto': 'Transferencias cripto externas',
     'dashboardTransfers.history.noInternalBanking': 'Aún no hay transferencias internas',
     'dashboardTransfers.history.noExternalBanking': 'Aún no hay transferencias externas',
-    'dashboardTransfers.history.noInternalCrypto': 'Aún no hay transferencias cripto internas',
-    'dashboardTransfers.history.noExternalCrypto': 'Aún no hay transferencias cripto externas',
     'dashboardTransfers.history.externalTransfer': 'Transferencia externa',
-
-    'dashboardTransfers.cryptoBalances.title': 'Saldos cripto',
   },
 
   it: {
@@ -295,7 +205,6 @@ registerTranslations({
     'dashboardTransfers.subtitle': 'Invia e ricevi fondi',
 
     'dashboardTransfers.tabs.banking': 'Bancario',
-    'dashboardTransfers.tabs.crypto': 'Crypto',
 
     'dashboardTransfers.common.to': 'a',
     'dashboardTransfers.common.from': 'da',
@@ -318,31 +227,11 @@ registerTranslations({
     'dashboardTransfers.banking.info.external2': 'Tempo di elaborazione: 1-3 giorni lavorativi',
     'dashboardTransfers.banking.info.external3': 'Codice SWIFT richiesto per trasferimenti internazionali',
 
-    'dashboardTransfers.crypto.internalTransfer': 'Trasferimento interno',
-    'dashboardTransfers.crypto.externalTransfer': 'Trasferimento crypto esterno',
-    'dashboardTransfers.crypto.send': 'Invia',
-    'dashboardTransfers.crypto.receive': 'Ricevi',
-
-    'dashboardTransfers.crypto.info.internalTitle': 'Info crypto interne',
-    'dashboardTransfers.crypto.info.externalTitle': 'Info crypto esterne',
-    'dashboardTransfers.crypto.info.internal1': 'Converti tra i tuoi saldi crypto',
-    'dashboardTransfers.crypto.info.internal2': 'I trasferimenti sono soggetti a revisione in sospeso',
-    'dashboardTransfers.crypto.info.internal3': 'Nessuna commissione di rete per conversioni interne',
-    'dashboardTransfers.crypto.info.external1': 'Controlla attentamente l’indirizzo del destinatario prima di inviare',
-    'dashboardTransfers.crypto.info.external2': 'I trasferimenti sono soggetti a revisione ed elaborazione',
-    'dashboardTransfers.crypto.info.external3': 'Invia solo sulla rete corretta per evitare perdite',
-
     'dashboardTransfers.history.internalBanking': 'Cronologia trasferimenti interni',
     'dashboardTransfers.history.externalBanking': 'Cronologia trasferimenti esterni',
-    'dashboardTransfers.history.internalCrypto': 'Trasferimenti crypto interni',
-    'dashboardTransfers.history.externalCrypto': 'Trasferimenti crypto esterni',
     'dashboardTransfers.history.noInternalBanking': 'Nessun trasferimento interno ancora',
     'dashboardTransfers.history.noExternalBanking': 'Nessun trasferimento esterno ancora',
-    'dashboardTransfers.history.noInternalCrypto': 'Nessun trasferimento crypto interno ancora',
-    'dashboardTransfers.history.noExternalCrypto': 'Nessun trasferimento crypto esterno ancora',
     'dashboardTransfers.history.externalTransfer': 'Trasferimento esterno',
-
-    'dashboardTransfers.cryptoBalances.title': 'Saldi crypto',
   },
 
   el: {
@@ -350,7 +239,6 @@ registerTranslations({
     'dashboardTransfers.subtitle': 'Στείλτε και λάβετε χρήματα',
 
     'dashboardTransfers.tabs.banking': 'Τραπεζικά',
-    'dashboardTransfers.tabs.crypto': 'Crypto',
 
     'dashboardTransfers.common.to': 'σε',
     'dashboardTransfers.common.from': 'από',
@@ -373,30 +261,10 @@ registerTranslations({
     'dashboardTransfers.banking.info.external2': 'Χρόνος επεξεργασίας: 1-3 εργάσιμες ημέρες',
     'dashboardTransfers.banking.info.external3': 'Απαιτείται κωδικός SWIFT για διεθνείς μεταφορές',
 
-    'dashboardTransfers.crypto.internalTransfer': 'Εσωτερική μεταφορά',
-    'dashboardTransfers.crypto.externalTransfer': 'Εξωτερική crypto μεταφορά',
-    'dashboardTransfers.crypto.send': 'Αποστολή',
-    'dashboardTransfers.crypto.receive': 'Λήψη',
-
-    'dashboardTransfers.crypto.info.internalTitle': 'Πληροφορίες εσωτερικής crypto μεταφοράς',
-    'dashboardTransfers.crypto.info.externalTitle': 'Πληροφορίες εξωτερικής crypto μεταφοράς',
-    'dashboardTransfers.crypto.info.internal1': 'Μετατρέψτε μεταξύ των crypto υπολοίπων σας',
-    'dashboardTransfers.crypto.info.internal2': 'Οι μεταφορές υπόκεινται σε εκκρεμή έλεγχο',
-    'dashboardTransfers.crypto.info.internal3': 'Χωρίς χρεώσεις δικτύου για εσωτερικές μετατροπές',
-    'dashboardTransfers.crypto.info.external1': 'Ελέγξτε δύο φορές τη διεύθυνση παραλήπτη πριν την αποστολή',
-    'dashboardTransfers.crypto.info.external2': 'Οι μεταφορές υπόκεινται σε έλεγχο και επεξεργασία',
-    'dashboardTransfers.crypto.info.external3': 'Στείλτε μόνο στο σωστό δίκτυο για να αποφύγετε απώλεια',
-
     'dashboardTransfers.history.internalBanking': 'Ιστορικό εσωτερικών μεταφορών',
     'dashboardTransfers.history.externalBanking': 'Ιστορικό εξωτερικών μεταφορών',
-    'dashboardTransfers.history.internalCrypto': 'Εσωτερικές crypto μεταφορές',
-    'dashboardTransfers.history.externalCrypto': 'Εξωτερικές crypto μεταφορές',
     'dashboardTransfers.history.noInternalBanking': 'Δεν υπάρχουν εσωτερικές μεταφορές ακόμη',
     'dashboardTransfers.history.noExternalBanking': 'Δεν υπάρχουν εξωτερικές μεταφορές ακόμη',
-    'dashboardTransfers.history.noInternalCrypto': 'Δεν υπάρχουν εσωτερικές crypto μεταφορές ακόμη',
-    'dashboardTransfers.history.noExternalCrypto': 'Δεν υπάρχουν εξωτερικές crypto μεταφορές ακόμη',
     'dashboardTransfers.history.externalTransfer': 'Εξωτερική μεταφορά',
-
-    'dashboardTransfers.cryptoBalances.title': 'Crypto υπόλοιπα',
   },
 });

@@ -1,4 +1,4 @@
-import { useMemo, useState, type CSSProperties } from 'react';
+import { useMemo,useState,type CSSProperties } from 'react';
 import { DEFAULT_BRANDING } from '../../contexts/BrandingContext';
 
 type BrandLogoProps = {
@@ -17,6 +17,8 @@ function normalizeLogoSrc(value: string) {
   const src = value.trim();
 
   if (!src) return getPublicAssetUrl(DEFAULT_BRANDING.navbarLogoUrl);
+  // Version the supplied artwork so existing tabs replace the previous wordmark.
+  if (src === '/lloyds-bank.svg') return `${getPublicAssetUrl(src)}?v=white-20261202`;
   if (/^(data:|blob:|https?:\/\/|\/\/)/i.test(src)) return src;
 
   return getPublicAssetUrl(src);

@@ -50,10 +50,8 @@ export const it = {
   'inv.vehicles.etfs.desc': 'Fondi negoziati in borsa a basso costo e fiscalmente efficienti che offrono ampia esposizione al mercato, targeting settoriale e strategie di investimento tematiche con piena liquidita intragiornaliera.',
   'inv.vehicles.alts.title': 'Investimenti alternativi',
   'inv.vehicles.alts.desc': 'Private equity, fondi di investimento immobiliare, materie prime e strategie di hedge fund per investitori qualificati che cercano rendimenti non correlati e diversificazione del portafoglio.',
-  'inv.vehicles.digital.title': 'Asset digitali',
-  'inv.vehicles.digital.desc': 'Custodia regolamentata di criptovalute e veicoli di investimento basati su blockchain, inclusi Bitcoin, Ethereum e fondi diversificati di asset digitali con sicurezza di livello istituzionale.',
 
-  'inv.why.badge': 'Perche BetaShares',
+  'inv.why.badge': 'Perche LLOYDS Bank',
   'inv.why.title': 'Perche investire con noi?',
   'inv.why.fiduciary.title': 'Impegno fiduciario',
   'inv.why.fiduciary.desc': 'Siamo legalmente obbligati ad agire nel tuo miglior interesse. Ogni raccomandazione, ogni ribilanciamento e ogni strategia e progettata con i tuoi obiettivi -- non i nostri -- al centro.',
@@ -66,9 +64,9 @@ export const it = {
   'inv.why.cta1': 'Apri conto',
   'inv.why.cta2': 'Contatta consulente',
 
-  'inv.disclaimer1': 'I prodotti e servizi di investimento sono offerti tramite BetaShares Gestione Patrimoniale. I prodotti di investimento non sono assicurati dalla FDIC, non sono garantiti dalla banca e possono perdere valore.',
+  'inv.disclaimer1': 'I prodotti e servizi di investimento sono offerti tramite LLOYDS Bank Gestione Patrimoniale. I prodotti di investimento non sono assicurati dalla FDIC, non sono garantiti dalla banca e possono perdere valore.',
   'inv.disclaimer2': 'Le performance passate non sono indicative dei risultati futuri. Ogni investimento comporta rischi, inclusa la potenziale perdita del capitale. Si prega di consultare un consulente finanziario qualificato prima di prendere decisioni di investimento.',
-  'inv.disclaimer3': 'BetaShares Gestione Patrimoniale e un consulente di investimento registrato. Titoli offerti tramite BetaShares Securities, membro FINRA/SIPC.',
+  'inv.disclaimer3': 'LLOYDS Bank Gestione Patrimoniale e un consulente di investimento registrato. Titoli offerti tramite LLOYDS Bank Securities, membro FINRA/SIPC.',
 
   'inv.philosophy.badge': 'Il nostro approccio',
   'inv.philosophy.title': 'Una filosofia basata sulla convinzione',
@@ -136,7 +134,7 @@ export const it = {
   'inv.testimonials.t2.text': 'Quando ho ricevuto un significativo pagamento in azioni, avevo bisogno di una pianificazione fiscale sofisticata e di diversificazione. Il team di consulenza patrimoniale ha creato una strategia pluriennale che ha ridotto il mio carico fiscale di oltre il 40% costruendo un portafoglio diversificato tra le classi di asset.',
   'inv.testimonials.t3.name': 'Margaret Okonkwo',
   'inv.testimonials.t3.role': 'Imprenditrice',
-  'inv.testimonials.t3.text': 'Come imprenditrice, le mie finanze personali e aziendali sono profondamente intrecciate. BetaShares ha compreso quella complessita e ha costruito una strategia patrimoniale integrata che affronta entrambe. La loro comunicazione proattiva durante i ribassi di mercato e stata inestimabile.',
+  'inv.testimonials.t3.text': 'Come imprenditrice, le mie finanze personali e aziendali sono profondamente intrecciate. LLOYDS Bank ha compreso quella complessita e ha costruito una strategia patrimoniale integrata che affronta entrambe. La loro comunicazione proattiva durante i ribassi di mercato e stata inestimabile.',
 
   'inv.faq.badge': 'Domande frequenti',
   'inv.faq.title': 'FAQ sugli investimenti',

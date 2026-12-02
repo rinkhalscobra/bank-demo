@@ -1,13 +1,13 @@
-const DEFAULT_NAME = 'Banking';
+const DEFAULT_NAME = 'LLOYDS Bank';
 const DEFAULT_TITLE = 'Secure Digital Banking';
 const DESCRIPTION = 'Secure digital banking, payments, transfers, cards, and account management';
 
 /** Keep every browser, search and sharing label aligned with saved CRM branding. */
 export function updateSiteMetadata(brandName: string) {
   const name = brandName.trim() || DEFAULT_NAME;
-  const title = name === DEFAULT_NAME ? DEFAULT_TITLE : `${name} | ${DEFAULT_TITLE}`;
-  const description = name === DEFAULT_NAME ? `${DESCRIPTION}.` : `${DESCRIPTION} with ${name}.`;
-  document.title = name === DEFAULT_NAME ? DEFAULT_TITLE : name;
+  const title = `${name} | ${DEFAULT_TITLE}`;
+  const description = `${DESCRIPTION} with ${name}.`;
+  document.title = name;
 
   const fields: [string, string, string][] = [
     ['name', 'application-name', name],

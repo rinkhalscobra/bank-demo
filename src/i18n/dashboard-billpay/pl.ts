@@ -13,9 +13,6 @@ export const pl = {
 
   'dashboardBillPay.placeholders.billerName': 'np. Zakład energetyczny',
   'dashboardBillPay.placeholders.amount': '0,00',
-
-  'dashboardBillPay.methods.crypto.title': 'Płatność kryptowalutą',
-  'dashboardBillPay.methods.crypto.subtitle': 'Zapłać kryptowalutą',
   'dashboardBillPay.methods.bank.title': 'Płatność bankowa',
   'dashboardBillPay.methods.bank.subtitle': 'Zapłać z konta bankowego',
   'dashboardBillPay.methods.bank.short': 'Bank',
@@ -44,7 +41,6 @@ export const pl = {
   'dashboardBillPay.history.title': 'Historia płatności',
   'dashboardBillPay.history.emptyTitle': 'Brak zleceń płatności',
   'dashboardBillPay.history.emptySubtitle': 'Wyślij swoje pierwsze zlecenie płatności powyżej',
-  'dashboardBillPay.history.cryptoPayment': 'Płatność kryptowalutą',
   'dashboardBillPay.history.bankPayment': 'Płatność bankowa',
 
   'dashboardBillPay.bank.bankName': 'Nazwa banku',
@@ -52,15 +48,4 @@ export const pl = {
   'dashboardBillPay.bank.iban': 'IBAN',
   'dashboardBillPay.bank.swiftBic': 'Kod SWIFT / BIC',
   'dashboardBillPay.bank.ibanPlaceholder': 'np. PL61 1090 1014 0000 0712 1981 2874',
-
-  'dashboardBillPay.crypto.noWallets': 'Nie znaleziono portfeli kryptowalutowych. Skontaktuj się z pomocą techniczną.',
-  'dashboardBillPay.crypto.select': 'Wybierz kryptowalutę',
-  'dashboardBillPay.crypto.chooseWallet': 'Wybierz portfel...',
-  'dashboardBillPay.crypto.walletAddress': 'Adres portfela',
-  'dashboardBillPay.crypto.copied': 'Skopiowano',
-  'dashboardBillPay.crypto.copyAddress': 'Kopiuj adres',
-  'dashboardBillPay.crypto.network': 'Sieć:',
-  'dashboardBillPay.crypto.sendOnly': 'Wyślij wyłącznie',
-  'dashboardBillPay.crypto.toAddress': 'na ten adres.',
-  'dashboardBillPay.crypto.assetWarning': 'Wysłanie innych aktywów może spowodować ich bezpowrotną utratę.',
 };

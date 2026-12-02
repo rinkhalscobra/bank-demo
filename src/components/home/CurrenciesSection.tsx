@@ -1,6 +1,6 @@
 import { useLanguage } from '../../contexts/LanguageContext';
 
-const CRYPTO_CDN = 'https://cdn.jsdelivr.net/gh/madenix/Crypto-logo-cdn@main/Logos';
+
 
 const fiatCurrencies = [
   { key: 'usd', flag: 'https://flagcdn.com/w80/us.png', flagKey: 'us', code: 'USD' },
@@ -8,11 +8,7 @@ const fiatCurrencies = [
   { key: 'cad', flag: 'https://flagcdn.com/w80/ca.png', flagKey: 'ca', code: 'CAD' },
 ];
 
-const cryptoCurrencies = [
-  { key: 'bitcoin', code: 'BTC', logo: `${CRYPTO_CDN}/BTC.svg` },
-  { key: 'ethereum', code: 'ETH', logo: `${CRYPTO_CDN}/ETH.svg` },
-  { key: 'tether', code: 'USDT', logo: `${CRYPTO_CDN}/USDT.svg` },
-];
+
 
 export default function CurrenciesSection() {
   const { t } = useLanguage();
@@ -34,7 +30,7 @@ export default function CurrenciesSection() {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-10">
+        <div className="grid gap-10">
           <div>
             <div className="flex items-center gap-3 mb-5">
               <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/60">{t('home.currencies.fiat')}</span>
@@ -58,29 +54,7 @@ export default function CurrenciesSection() {
             </div>
           </div>
 
-          <div>
-            <div className="flex items-center gap-3 mb-5">
-              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/60">{t('home.currencies.crypto')}</span>
-              <div className="flex-1 h-px bg-white/15" />
-            </div>
-            <div className="space-y-3">
-              {cryptoCurrencies.map((c) => (
-                <div
-                  key={c.code}
-                  className="group flex items-center gap-5 rounded-xl border border-white/15 bg-white/10 p-5 transition-all duration-300 hover:border-white/30 hover:bg-white/15"
-                >
-                  <div className="w-8 h-8 rounded-lg overflow-hidden flex-shrink-0 bg-white/90 p-1.5 flex items-center justify-center">
-                    <img src={c.logo} alt={t(`home.currencies.${c.key}`)} className="w-full h-full object-contain" />
-                  </div>
-                  <div className="flex-1">
-                    <div className="font-medium text-white text-sm">{t(`home.currencies.${c.key}`)}</div>
-                  </div>
-                  <span className="text-xs font-mono text-white/55 tracking-wider">{c.code}</span>
-                </div>
-              ))}
-            </div>
-            <p className="mt-5 text-xs tracking-wide text-white/70">{t('home.currencies.more')}</p>
-          </div>
+
         </div>
       </div>
     </section>

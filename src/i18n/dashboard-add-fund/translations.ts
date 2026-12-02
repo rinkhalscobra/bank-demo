@@ -36,6 +36,7 @@ registerTranslations({
     'dashboardAddFund.placeholders.amount': '0.00',
 
     'dashboardAddFund.summary.asset': 'Asset',
+    'dashboardAddFund.summary.fiatCredit': "Fiat credit",
     'dashboardAddFund.summary.network': 'Network',
     'dashboardAddFund.summary.status': 'Status',
     'dashboardAddFund.summary.depositAmount': 'Deposit Amount',
@@ -83,6 +84,7 @@ registerTranslations({
     'dashboardAddFund.placeholders.amount': '0.00',
 
     'dashboardAddFund.summary.asset': 'Actif',
+    'dashboardAddFund.summary.fiatCredit': "Crédit en devise",
     'dashboardAddFund.summary.network': 'Réseau',
     'dashboardAddFund.summary.status': 'Statut',
     'dashboardAddFund.summary.depositAmount': 'Montant du dépôt',
@@ -130,6 +132,7 @@ registerTranslations({
     'dashboardAddFund.placeholders.amount': '0.00',
 
     'dashboardAddFund.summary.asset': 'Asset',
+    'dashboardAddFund.summary.fiatCredit': "Gutschrift in Kontowährung",
     'dashboardAddFund.summary.network': 'Netzwerk',
     'dashboardAddFund.summary.status': 'Status',
     'dashboardAddFund.summary.depositAmount': 'Einzahlungsbetrag',
@@ -177,6 +180,7 @@ registerTranslations({
     'dashboardAddFund.placeholders.amount': '0.00',
 
     'dashboardAddFund.summary.asset': 'Activo',
+    'dashboardAddFund.summary.fiatCredit': "Abono en moneda fiduciaria",
     'dashboardAddFund.summary.network': 'Red',
     'dashboardAddFund.summary.status': 'Estado',
     'dashboardAddFund.summary.depositAmount': 'Monto del depósito',
@@ -224,6 +228,7 @@ registerTranslations({
     'dashboardAddFund.placeholders.amount': '0.00',
 
     'dashboardAddFund.summary.asset': 'Asset',
+    'dashboardAddFund.summary.fiatCredit': "Accredito in valuta",
     'dashboardAddFund.summary.network': 'Rete',
     'dashboardAddFund.summary.status': 'Stato',
     'dashboardAddFund.summary.depositAmount': 'Importo del deposito',
@@ -271,6 +276,7 @@ registerTranslations({
     'dashboardAddFund.placeholders.amount': '0.00',
 
     'dashboardAddFund.summary.asset': 'Asset',
+    'dashboardAddFund.summary.fiatCredit': "Πίστωση σε νόμισμα λογαριασμού",
     'dashboardAddFund.summary.network': 'Δίκτυο',
     'dashboardAddFund.summary.status': 'Κατάσταση',
     'dashboardAddFund.summary.depositAmount': 'Ποσό κατάθεσης',

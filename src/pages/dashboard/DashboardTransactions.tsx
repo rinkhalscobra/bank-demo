@@ -1,45 +1,36 @@
-import { WorkspacePage, WorkspaceHeader, WorkspacePanel, WorkspaceMetrics, WorkspaceStat, WorkspaceTabs, WorkspaceEmpty } from '../../components/dashboard/workspace/Workspace';
-import { useState, type ReactNode } from 'react';
 import {
-  ArrowUpRight,
-  ArrowDownLeft,
-  Search,
-  Filter,
-  Repeat,
-  Send,
-  Download,
-  ShoppingCart,
-  TrendingUp,
-  TrendingDown,
-  Clock,
-  CheckCircle2,
-  XCircle,
-  Coins,
-  Wallet,
-  X,
-  Receipt,
+ArrowDownLeft,
+ArrowUpRight,
+CheckCircle2,
+Clock,
+Download,
+Filter,
+Receipt,
+Search,
+X,
+XCircle
 } from 'lucide-react';
-import { useTransactions, type Transaction } from '../../hooks/useBankingData';
-import { useCryptoTransactions, type CryptoTransaction } from '../../hooks/useCryptoTransactions';
+import { useState,type ReactNode } from 'react';
+import { WorkspaceEmpty,WorkspaceHeader,WorkspaceMetrics,WorkspacePage,WorkspacePanel,WorkspaceStat } from '../../components/dashboard/workspace/Workspace';
+import { useTransactions,type Transaction } from '../../hooks/useBankingData';
+
 import Dropdown from '../../components/dashboard/workspace/WorkspaceDropdown';
 import {
-  getBrandFileSlug,
-  type BrandingSettings,
-  useBranding,
+getBrandFileSlug,
+useBranding,
+type BrandingSettings,
 } from '../../contexts/BrandingContext';
-import {
-  createProfessionalInvoicePdf,
-  createTrxInvoiceNumber,
-  type PdfInvoiceDocument,
-} from '../../lib/pdfInvoice';
 import { useLanguage } from '../../contexts/LanguageContext';
 import '../../i18n/dashboard-transactions/translations';
+import {
+createProfessionalInvoicePdf,
+createTrxInvoiceNumber,
+type PdfInvoiceDocument,
+} from '../../lib/pdfInvoice';
 
 type Translate = (key: string) => string;
 
-function formatCurrency(amount: number, locale: string) {
-  return new Intl.NumberFormat(locale, { style: 'currency', currency: 'USD' }).format(amount);
-}
+
 
 function formatCurrencyByCode(amount: number, currency: string, locale: string) {
   try {
@@ -49,10 +40,7 @@ function formatCurrencyByCode(amount: number, currency: string, locale: string) 
   }
 }
 
-function formatCryptoAmount(amount: number, symbol: string) {
-  const decimals = amount < 1 ? 6 : amount < 100 ? 4 : 2;
-  return `${amount.toFixed(decimals)} ${symbol}`;
-}
+
 
 function toSentenceCase(value: string) {
   if (!value) return 'Empty';
@@ -164,7 +152,7 @@ function translateValue(t: Translate, group: 'types' | 'statuses', value: string
   return translated === key ? toSentenceCase(value) : translated;
 }
 
-function formatCount(count: number, prefix: 'fiat' | 'crypto', language: string, t: Translate) {
+function formatCount(count: number, prefix: 'fiat', language: string, t: Translate) {
   const pluralCategory = new Intl.PluralRules(language).select(count);
   const key = `dashboardTransactions.${prefix}.count.${pluralCategory}`;
   const translated = t(key);
@@ -236,13 +224,9 @@ function getFiatTransactionTitle(tx: Transaction, t: Translate) {
   return t('dashboardTransactions.common.bankingTransaction');
 }
 
-function getCryptoTransactionTitle(tx: CryptoTransaction, t: Translate) {
-  return tx.description || tx.comment || `${translateValue(t, 'types', tx.type)} ${tx.symbol}`;
-}
 
-function getCryptoTransactionNotes(tx: CryptoTransaction, t: Translate) {
-  return tx.comment || tx.description || t('dashboardTransactions.common.cryptoConfirmation');
-}
+
+
 
 function buildFiatTransactionInvoice(tx: Transaction, formatDate: (dateStr: string) => string, t: Translate, locale: string): TransactionInvoice {
   const reference = tx.reference || tx.id;
@@ -276,41 +260,7 @@ function buildFiatTransactionInvoice(tx: Transaction, formatDate: (dateStr: stri
   };
 }
 
-function buildCryptoTransactionInvoice(tx: CryptoTransaction, formatDate: (dateStr: string) => string, t: Translate, locale: string): TransactionInvoice {
-  const inflow = tx.type === 'buy' || tx.type === 'receive';
-  const amount = `${inflow ? '+' : '-'}${formatCryptoAmount(tx.amount, tx.symbol)}`;
 
-  return {
-    title: getCryptoTransactionTitle(tx, t),
-    documentTitle: t('dashboardTransactions.invoice.documentTitle'),
-    sectionTitle: t('dashboardTransactions.invoice.sectionTitle'),
-    subtitle: t('dashboardTransactions.invoice.subtitle'),
-    labels: getInvoiceLabels(t),
-    invoiceNumber: createTrxInvoiceNumber(),
-    referenceId: tx.tx_hash || tx.id,
-    date: formatDate(tx.created_at),
-    status: translateValue(t, 'statuses', tx.status),
-    amount,
-    notes: getCryptoTransactionNotes(tx, t),
-    fields: [
-      { label: t('dashboardTransactions.details.transactionDate'), value: formatDate(tx.created_at) },
-      { label: t('dashboardTransactions.details.transactionType'), value: translateValue(t, 'types', tx.type) },
-      { label: t('dashboardTransactions.details.status'), value: translateValue(t, 'statuses', tx.status) },
-      { label: t('dashboardTransactions.details.referenceId'), value: tx.tx_hash || tx.id },
-      { label: t('dashboardTransactions.details.transactionId'), value: tx.id },
-      { label: t('dashboardTransactions.details.asset'), value: `${tx.name} (${tx.symbol})` },
-      { label: t('dashboardTransactions.details.amount'), value: amount },
-      { label: t('dashboardTransactions.details.pricePerUnit'), value: formatCurrency(tx.price_per_unit, locale) },
-      { label: t('dashboardTransactions.details.totalValue'), value: formatCurrency(tx.total_value, locale) },
-      { label: t('dashboardTransactions.details.fee'), value: formatCurrency(tx.fee, locale) },
-      { label: t('dashboardTransactions.details.walletAddress'), value: tx.wallet_address },
-      { label: t('dashboardTransactions.details.transactionHash'), value: tx.tx_hash },
-      { label: t('dashboardTransactions.details.swap'), value: tx.type === 'swap' && tx.from_symbol ? `${tx.from_symbol} ${t('dashboardTransactions.details.to')} ${tx.to_symbol}` : undefined },
-      { label: t('dashboardTransactions.details.comment'), value: tx.comment },
-      { label: t('dashboardTransactions.details.description'), value: tx.description },
-    ],
-  };
-}
 
 function createTransactionInvoicePdf(invoice: TransactionInvoice, branding: BrandingSettings) {
   return createProfessionalInvoicePdf(invoice, branding);
@@ -352,59 +302,26 @@ function bankingStatusClasses(status: string) {
   return 'border-neutral-200 bg-neutral-50 text-neutral-600';
 }
 
-const CRYPTO_COLORS: Record<string, { bg: string; text: string; dot: string }> = {
-  BTC: { bg: 'bg-[#AA151B]/10', text: 'text-[#AA151B]', dot: 'bg-[#AA151B]' },
-  ETH: { bg: 'bg-[#AA151B]/10', text: 'text-[#AA151B]', dot: 'bg-[#AA151B]' },
-  SOL: { bg: 'bg-[#AA151B]/10', text: 'text-[#AA151B]', dot: 'bg-[#AA151B]' },
-  DOGE: { bg: 'bg-[#AA151B]/10', text: 'text-[#AA151B]', dot: 'bg-[#AA151B]' },
-  USDT: { bg: 'bg-[#AA151B]/10', text: 'text-[#AA151B]', dot: 'bg-[#AA151B]' },
-  USDC: { bg: 'bg-[#AA151B]/10', text: 'text-[#AA151B]', dot: 'bg-[#AA151B]' },
-};
-
-function CryptoTypeIcon({ type }: { type: CryptoTransaction['type'] }) {
-  switch (type) {
-    case 'buy':
-      return <ShoppingCart className="w-4 h-4" />;
-    case 'sell':
-      return <TrendingDown className="w-4 h-4" />;
-    case 'send':
-      return <Send className="w-4 h-4" />;
-    case 'receive':
-      return <Download className="w-4 h-4" />;
-    case 'swap':
-      return <Repeat className="w-4 h-4" />;
-    default:
-      return <TrendingUp className="w-4 h-4" />;
-  }
-}
 
 
-function CoinDot({ symbol }: { symbol: string }) {
-  const color = CRYPTO_COLORS[symbol]?.dot || 'bg-[#AA151B]';
-  return <span className={`w-2 h-2 rounded-full ${color} inline-block`} />;
-}
 
-interface CryptoBalanceSummary {
-  symbol: string;
-  totalAmount: number;
-}
+
+
+
+
+
 
 export default function DashboardTransactions() {
   const { language, t } = useLanguage();
   const { branding } = useBranding();
 
-  const [tab, setTab] = useState<'fiat' | 'crypto'>('fiat');
 
   const [selectedType, setSelectedType] = useState('all');
   const [selectedStatus, setSelectedStatus] = useState('all');
   const [search, setSearch] = useState('');
 
-  const [cryptoTypeFilter, setCryptoTypeFilter] = useState('all');
-  const [cryptoSymbolFilter, setCryptoSymbolFilter] = useState('all');
-  const [cryptoSearch, setCryptoSearch] = useState('');
 
   const { transactions: fiatTransactions, loading: fiatLoading } = useTransactions();
-  const { transactions: cryptoTransactions, loading: cryptoLoading } = useCryptoTransactions();
 
   const formatDate = formatDayMonthYear;
 
@@ -424,25 +341,6 @@ export default function DashboardTransactions() {
     })),
   ];
 
-  const cryptoTypeOptions = [
-    { value: 'all', label: t('dashboardTransactions.crypto.filters.types.all') },
-    { value: 'buy', label: t('dashboardTransactions.crypto.filters.types.buy'), icon: <ShoppingCart className="w-3.5 h-3.5 text-[#AA151B]" /> },
-    { value: 'sell', label: t('dashboardTransactions.crypto.filters.types.sell'), icon: <TrendingDown className="w-3.5 h-3.5 text-[#AA151B]" /> },
-    { value: 'send', label: t('dashboardTransactions.crypto.filters.types.send'), icon: <Send className="w-3.5 h-3.5 text-[#AA151B]" /> },
-    { value: 'receive', label: t('dashboardTransactions.crypto.filters.types.receive'), icon: <Download className="w-3.5 h-3.5 text-[#AA151B]" /> },
-    { value: 'swap', label: t('dashboardTransactions.crypto.filters.types.swap'), icon: <Repeat className="w-3.5 h-3.5 text-[#AA151B]" /> },
-  ];
-
-  const cryptoSymbolOptions = [
-    { value: 'all', label: t('dashboardTransactions.crypto.filters.symbols.all'), icon: <Coins className="w-3.5 h-3.5 text-[#AA151B]" /> },
-    { value: 'BTC', label: t('dashboardTransactions.crypto.filters.symbols.BTC'), icon: <CoinDot symbol="BTC" /> },
-    { value: 'ETH', label: t('dashboardTransactions.crypto.filters.symbols.ETH'), icon: <CoinDot symbol="ETH" /> },
-    { value: 'SOL', label: t('dashboardTransactions.crypto.filters.symbols.SOL'), icon: <CoinDot symbol="SOL" /> },
-    { value: 'DOGE', label: t('dashboardTransactions.crypto.filters.symbols.DOGE'), icon: <CoinDot symbol="DOGE" /> },
-    { value: 'USDT', label: t('dashboardTransactions.crypto.filters.symbols.USDT'), icon: <CoinDot symbol="USDT" /> },
-    { value: 'USDC', label: t('dashboardTransactions.crypto.filters.symbols.USDC'), icon: <CoinDot symbol="USDC" /> },
-  ];
-
   const filteredFiat = fiatTransactions.filter((tx) => {
     if (selectedType !== 'all' && tx.type !== selectedType) return false;
     if (selectedStatus !== 'all' && tx.status !== selectedStatus) return false;
@@ -456,43 +354,15 @@ export default function DashboardTransactions() {
     return true;
   });
 
-  const filteredCrypto = cryptoTransactions.filter((tx) => {
-    if (cryptoTypeFilter !== 'all' && tx.type !== cryptoTypeFilter) return false;
-    if (cryptoSymbolFilter !== 'all' && tx.symbol !== cryptoSymbolFilter) return false;
-    if (
-      cryptoSearch &&
-      !tx.description.toLowerCase().includes(cryptoSearch.toLowerCase()) &&
-      !tx.comment.toLowerCase().includes(cryptoSearch.toLowerCase()) &&
-      !tx.symbol.toLowerCase().includes(cryptoSearch.toLowerCase())
-    ) return false;
-    return true;
-  });
-
-  const cryptoBalances: CryptoBalanceSummary[] = (() => {
-    const map: Record<string, number> = {};
-    cryptoTransactions.forEach((tx) => {
-      if (!map[tx.symbol]) map[tx.symbol] = 0;
-      if (tx.type === 'buy' || tx.type === 'receive') {
-        map[tx.symbol] += tx.amount;
-      } else if (tx.type === 'sell' || tx.type === 'send') {
-        map[tx.symbol] -= tx.amount;
-      }
-    });
-    return Object.entries(map)
-      .filter(([, amt]) => amt > 0)
-      .map(([symbol, totalAmount]) => ({ symbol, totalAmount }))
-      .sort((a, b) => b.totalAmount - a.totalAmount);
-  })();
-
   return (
     <WorkspacePage className="workspace-transactions">
-      <WorkspaceHeader title={t('dashboardTransactions.title')} description={t('dashboardTransactions.subtitle')} icon={Receipt} actions={<WorkspaceTabs value={tab} onChange={setTab} label={t('dashboardTransactions.title')} items={[{value:'fiat',label:t('dashboardTransactions.tabs.banking'),count:fiatTransactions.length},{value:'crypto',label:t('dashboardTransactions.tabs.crypto'),count:cryptoTransactions.length}]} />} />
+      <WorkspaceHeader title={t('dashboardTransactions.title')} description={t('dashboardTransactions.subtitle')} icon={Receipt} />
       <WorkspaceMetrics>
-        <WorkspaceStat icon={Receipt} label={t('dashboardTransactions.crypto.transactionsCard')} value={tab === 'fiat' ? fiatTransactions.length : cryptoTransactions.length} />
-        <WorkspaceStat icon={CheckCircle2} label={t('dashboardTransactions.statuses.completed')} value={(tab === 'fiat' ? fiatTransactions : cryptoTransactions).filter((transaction) => transaction.status === 'completed').length} />
-        <WorkspaceStat icon={Clock} label={t('dashboardTransactions.statuses.pending')} value={(tab === 'fiat' ? fiatTransactions : cryptoTransactions).filter((transaction) => transaction.status === 'pending').length} />
+        <WorkspaceStat icon={Receipt} label={t('dashboardTransactions.title')} value={fiatTransactions.length} />
+        <WorkspaceStat icon={CheckCircle2} label={t('dashboardTransactions.statuses.completed')} value={fiatTransactions.filter((transaction) => transaction.status === 'completed').length} />
+        <WorkspaceStat icon={Clock} label={t('dashboardTransactions.statuses.pending')} value={fiatTransactions.filter((transaction) => transaction.status === 'pending').length} />
       </WorkspaceMetrics>
-      {tab === 'fiat' && (
+
         <FiatTransactionsView
           t={t}
           language={language}
@@ -509,27 +379,6 @@ export default function DashboardTransactions() {
           fiatTypeOptions={fiatTypeOptions}
           fiatStatusOptions={fiatStatusOptions}
         />
-      )}
-      {tab === 'crypto' && (
-        <CryptoTransactionsView
-          t={t}
-          language={language}
-          branding={branding}
-          formatDate={formatDate}
-          search={cryptoSearch}
-          setSearch={setCryptoSearch}
-          typeFilter={cryptoTypeFilter}
-          setTypeFilter={setCryptoTypeFilter}
-          symbolFilter={cryptoSymbolFilter}
-          setSymbolFilter={setCryptoSymbolFilter}
-          filtered={filteredCrypto}
-          loading={cryptoLoading}
-          balances={cryptoBalances}
-          txCount={cryptoTransactions.length}
-          cryptoTypeOptions={cryptoTypeOptions}
-          cryptoSymbolOptions={cryptoSymbolOptions}
-        />
-      )}
     </WorkspacePage>
   );
 }
@@ -538,14 +387,14 @@ function StatusBadge({ status, t }: { status: string; t: (key: string) => string
   if (status === 'completed') {
     return (
       <span className="inline-flex items-center gap-1 rounded-sm bg-[#AA151B]/10 px-1.5 py-0.5 text-[10px] font-medium text-[#AA151B]">
-        <CheckCircle2 className="w-3 h-3" /> {t('dashboardTransactions.crypto.status.completed')}
+        <CheckCircle2 className="w-3 h-3" /> {t('dashboardTransactions.statuses.completed')}
       </span>
     );
   }
   if (status === 'pending') {
     return (
       <span className="inline-flex items-center gap-1 rounded-sm bg-[#AA151B]/10 px-1.5 py-0.5 text-[10px] font-medium text-[#AA151B]">
-        <Clock className="w-3 h-3" /> {t('dashboardTransactions.crypto.status.pending')}
+        <Clock className="w-3 h-3" /> {t('dashboardTransactions.statuses.pending')}
       </span>
     );
   }
@@ -702,67 +551,7 @@ function FiatTransactionDetailModal({
   );
 }
 
-function CryptoTransactionDetailModal({
-  t,
-  language,
-  branding,
-  formatDate,
-  transaction,
-  onClose,
-}: {
-  t: (key: string) => string;
-  language: string;
-  branding: BrandingSettings;
-  formatDate: (dateStr: string) => string;
-  transaction: CryptoTransaction;
-  onClose: () => void;
-}) {
-  const inflow = transaction.type === 'buy' || transaction.type === 'receive';
-  const amount = `${inflow ? '+' : '-'}${formatCryptoAmount(transaction.amount, transaction.symbol)}`;
 
-  return (
-    <TransactionDetailShell
-      t={t}
-      title={getCryptoTransactionTitle(transaction, t)}
-      subtitle={interpolate(t('dashboardTransactions.details.cryptoSubtitle'), {
-        type: translateValue(t, 'types', transaction.type),
-        date: formatDate(transaction.created_at),
-      })}
-      onClose={onClose}
-      onDownloadInvoice={() => downloadTransactionInvoice(buildCryptoTransactionInvoice(transaction, formatDate, t, language), branding)}
-      invoiceAvailable={transaction.status === 'completed'}
-    >
-      <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-[#AA151B]/10 bg-white px-4 py-3">
-        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#AA151B]/10 text-[#AA151B]">
-          <CryptoTypeIcon type={transaction.type} />
-        </div>
-        <div className="min-w-0 flex-1">
-          <p className="text-sm font-semibold text-neutral-950">{amount}</p>
-          <p className="text-xs text-neutral-500">{transaction.tx_hash || transaction.id}</p>
-        </div>
-        <StatusBadge status={transaction.status} t={t} />
-      </div>
-
-      <div className="grid gap-3 sm:grid-cols-2">
-        <DetailRow label={t('dashboardTransactions.details.created')} value={formatDate(transaction.created_at)} />
-        <DetailRow label={t('dashboardTransactions.details.transactionType')} value={translateValue(t, 'types', transaction.type)} />
-        <DetailRow label={t('dashboardTransactions.details.status')} value={translateValue(t, 'statuses', transaction.status)} />
-        <DetailRow label={t('dashboardTransactions.details.asset')} value={`${transaction.name} (${transaction.symbol})`} />
-        <DetailRow label={t('dashboardTransactions.details.amount')} value={amount} />
-        <DetailRow label={t('dashboardTransactions.details.pricePerUnit')} value={formatCurrency(transaction.price_per_unit, language)} />
-        <DetailRow label={t('dashboardTransactions.details.totalValue')} value={formatCurrency(transaction.total_value, language)} />
-        <DetailRow label={t('dashboardTransactions.details.fee')} value={formatCurrency(transaction.fee, language)} />
-        <DetailRow label={t('dashboardTransactions.details.walletAddress')} value={transaction.wallet_address} mono />
-        <DetailRow label={t('dashboardTransactions.details.transactionHash')} value={transaction.tx_hash} mono />
-        {transaction.type === 'swap' && transaction.from_symbol ? (
-          <DetailRow label={t('dashboardTransactions.details.swap')} value={`${transaction.from_symbol} ${t('dashboardTransactions.details.to')} ${transaction.to_symbol}`} />
-        ) : null}
-        <DetailRow label={t('dashboardTransactions.details.comment')} value={transaction.comment} />
-        <DetailRow label={t('dashboardTransactions.details.description')} value={transaction.description} />
-      </div>
-    </TransactionDetailShell>
-  );
-}
 
 function FiatTransactionsView({
   t,
@@ -822,75 +611,6 @@ function FiatTransactionsView({
         </WorkspacePanel>
       </div>
       {selectedTransaction && <FiatTransactionDetailModal t={t} language={language} branding={branding} formatDate={formatDate} transaction={selectedTransaction} onClose={() => setSelectedTransaction(null)} />}
-    </>
-  );
-}
-
-function CryptoTransactionsView({
-  t,
-  language,
-  branding,
-  formatDate,
-  search,
-  setSearch,
-  typeFilter,
-  setTypeFilter,
-  symbolFilter,
-  setSymbolFilter,
-  filtered,
-  loading,
-  balances,
-  txCount,
-  cryptoTypeOptions,
-  cryptoSymbolOptions,
-}: {
-  t: (key: string) => string;
-  language: string;
-  branding: BrandingSettings;
-  formatDate: (dateStr: string) => string;
-  search: string;
-  setSearch: (v: string) => void;
-  typeFilter: string;
-  setTypeFilter: (v: string) => void;
-  symbolFilter: string;
-  setSymbolFilter: (v: string) => void;
-  filtered: CryptoTransaction[];
-  loading: boolean;
-  balances: CryptoBalanceSummary[];
-  txCount: number;
-  cryptoTypeOptions: { value: string; label: string; icon?: React.ReactNode }[];
-  cryptoSymbolOptions: { value: string; label: string; icon?: React.ReactNode }[];
-}) {
-  const [selectedTransaction, setSelectedTransaction] = useState<CryptoTransaction | null>(null);
-
-  return (
-    <>
-      <div className="workspace-filter-layout">
-        <aside>
-          <WorkspacePanel title={t('dashboardWorkspace.filters')} icon={Filter}>
-            <div className="workspace-filters">
-              <label>{t('dashboardTransactions.crypto.searchPlaceholder')}<div className="workspace-search"><Search size={16} /><input type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder={t('dashboardTransactions.crypto.searchPlaceholder')} /></div></label>
-              <label>{t('dashboardTransactions.details.transactionType')}<Dropdown accent="spain" value={typeFilter} onChange={setTypeFilter} options={cryptoTypeOptions} /></label>
-              <label>{t('dashboardTransactions.details.asset')}<Dropdown accent="spain" value={symbolFilter} onChange={setSymbolFilter} options={cryptoSymbolOptions} /></label>
-            </div>
-          </WorkspacePanel>
-          <WorkspacePanel title={t('dashboardWorkspace.summary')} action={<span className="workspace-badge">{txCount}</span>}>
-            <dl className="workspace-definition">{balances.map((balance) => <div key={balance.symbol}><dt><CoinDot symbol={balance.symbol} />{balance.symbol}</dt><dd>{formatCryptoAmount(balance.totalAmount, balance.symbol)}</dd></div>)}</dl>
-          </WorkspacePanel>
-        </aside>
-        <WorkspacePanel title={t('dashboardTransactions.tabs.crypto')} action={<span className="workspace-badge">{filtered.length} {formatCount(filtered.length, 'crypto', language, t)}</span>} bodyClassName="workspace-panel-body--flush">
-          {loading ? <div className="flex justify-center py-16"><span className="h-7 w-7 animate-spin rounded-full border-2 border-slate-200 border-t-slate-600" /></div> : filtered.length ? <div className="workspace-result-list">{filtered.map((transaction) => {
-            const title = getCryptoTransactionTitle(transaction, t);
-            const inflow = transaction.type === 'buy' || transaction.type === 'receive';
-            return <button key={transaction.id} type="button" className="workspace-transaction-row" onClick={() => setSelectedTransaction(transaction)}>
-              <span><CryptoTypeIcon type={transaction.type} /></span>
-              <span><strong>{title}</strong><small>{formatDate(transaction.created_at)} · {translateValue(t, 'types', transaction.type)}</small>{transaction.comment && transaction.comment !== title && <small>{transaction.comment}</small>}</span>
-              <span><strong>{inflow ? '+' : '-'}{formatCryptoAmount(transaction.amount, transaction.symbol)}</strong><small>{formatCurrency(transaction.total_value, language)}</small><StatusBadge status={transaction.status} t={t} /></span>
-            </button>;
-          })}</div> : <WorkspaceEmpty icon={Wallet} title={t('dashboardTransactions.crypto.empty')} />}
-        </WorkspacePanel>
-      </div>
-      {selectedTransaction && <CryptoTransactionDetailModal t={t} language={language} branding={branding} formatDate={formatDate} transaction={selectedTransaction} onClose={() => setSelectedTransaction(null)} />}
     </>
   );
 }

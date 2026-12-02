@@ -50,10 +50,8 @@ export const de = {
   'inv.vehicles.etfs.desc': 'Kostengünstige, steuereffiziente borsengehandelte Fonds mit breiter Marktabdeckung, Sektorausrichtung und thematischen Anlagestrategien bei voller Intraday-Liquiditat.',
   'inv.vehicles.alts.title': 'Alternative Anlagen',
   'inv.vehicles.alts.desc': 'Private Equity, Immobilienfonds, Rohstoffe und Hedgefonds-Strategien fur qualifizierte Anleger, die unkorrelierte Renditen und Portfoliodiversifikation suchen.',
-  'inv.vehicles.digital.title': 'Digitale Vermogenswerte',
-  'inv.vehicles.digital.desc': 'Regulierte Kryptowahrungsverwahrung und Blockchain-basierte Anlagevehikel, einschliesslich Bitcoin, Ethereum und diversifizierte Fonds fur digitale Vermogenswerte mit institutioneller Sicherheit.',
 
-  'inv.why.badge': 'Warum BetaShares',
+  'inv.why.badge': 'Warum LLOYDS Bank',
   'inv.why.title': 'Warum bei uns investieren?',
   'inv.why.fiduciary.title': 'Treuhänderische Verpflichtung',
   'inv.why.fiduciary.desc': 'Wir sind gesetzlich verpflichtet, in Ihrem besten Interesse zu handeln. Jede Empfehlung, jede Neugewichtung und jede Strategie ist mit Ihren Zielen -- nicht unseren -- im Mittelpunkt gestaltet.',
@@ -66,9 +64,9 @@ export const de = {
   'inv.why.cta1': 'Konto eroffnen',
   'inv.why.cta2': 'Berater kontaktieren',
 
-  'inv.disclaimer1': 'Anlageprodukte und -dienstleistungen werden uber BetaShares Vermogensverwaltung angeboten. Anlageprodukte sind nicht FDIC-versichert, nicht bankgarantiert und konnen an Wert verlieren.',
+  'inv.disclaimer1': 'Anlageprodukte und -dienstleistungen werden uber LLOYDS Bank Vermogensverwaltung angeboten. Anlageprodukte sind nicht FDIC-versichert, nicht bankgarantiert und konnen an Wert verlieren.',
   'inv.disclaimer2': 'Die Wertentwicklung der Vergangenheit ist kein Indikator fur zukunftige Ergebnisse. Jede Anlage birgt Risiken, einschliesslich des moglichen Verlusts des Kapitals. Bitte konsultieren Sie einen qualifizierten Finanzberater, bevor Sie Anlageentscheidungen treffen.',
-  'inv.disclaimer3': 'BetaShares Vermogensverwaltung ist ein registrierter Anlageberater. Wertpapiere werden uber BetaShares Securities angeboten, Mitglied FINRA/SIPC.',
+  'inv.disclaimer3': 'LLOYDS Bank Vermogensverwaltung ist ein registrierter Anlageberater. Wertpapiere werden uber LLOYDS Bank Securities angeboten, Mitglied FINRA/SIPC.',
 
   'inv.philosophy.badge': 'Unser Ansatz',
   'inv.philosophy.title': 'Eine Philosophie basierend auf Uberzeugung',
@@ -136,7 +134,7 @@ export const de = {
   'inv.testimonials.t2.text': 'Als ich eine erhebliche Aktienausschuttung erhielt, brauchte ich eine ausgefeilte Steuerplanung und Diversifikation. Das Vermogensberatungsteam erstellte eine mehrjahrige Strategie, die meine Steuerlast um uber 40 % reduzierte und gleichzeitig ein diversifiziertes Portfolio aufbaute.',
   'inv.testimonials.t3.name': 'Margaret Okonkwo',
   'inv.testimonials.t3.role': 'Unternehmerin',
-  'inv.testimonials.t3.text': 'Als Unternehmerin sind meine personlichen und geschäftlichen Finanzen eng miteinander verflochten. BetaShares verstand diese Komplexitat und entwickelte eine integrierte Vermogensstrategie, die beides berucksichtigt. Ihre proaktive Kommunikation wahrend Marktabschwungen war von unschatzbarem Wert.',
+  'inv.testimonials.t3.text': 'Als Unternehmerin sind meine personlichen und geschäftlichen Finanzen eng miteinander verflochten. LLOYDS Bank verstand diese Komplexitat und entwickelte eine integrierte Vermogensstrategie, die beides berucksichtigt. Ihre proaktive Kommunikation wahrend Marktabschwungen war von unschatzbarem Wert.',
 
   'inv.faq.badge': 'Häufige Fragen',
   'inv.faq.title': 'Anlage-FAQ',

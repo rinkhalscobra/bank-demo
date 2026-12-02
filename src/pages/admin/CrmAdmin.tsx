@@ -98,18 +98,18 @@ type AdminRow = {
   [key: string]: unknown;
 };
 
-type TransactionSourceTable = 'transactions' | 'crypto_transactions';
-type TransferSourceTable = 'bank_transfers' | 'crypto_transfers';
+type TransactionSourceTable = 'transactions';
+type TransferSourceTable = 'bank_transfers';
 type ActivitySourceTable = TransactionSourceTable | TransferSourceTable;
-type BalanceSourceTable = 'fiat_balances' | 'crypto_balances';
+type BalanceSourceTable = 'fiat_balances';
 type WalletSourceTable = 'crypto_wallets' | 'tax_wallet_addresses';
-type ExchangeHistorySourceTable = 'currency_exchanges' | 'crypto_transactions';
+type ExchangeHistorySourceTable = 'currency_exchanges';
 
 type TransactionRow = AdminRow & {
   __source_table: TransactionSourceTable;
   __source_id: string;
   __source_label: string;
-  __transaction_kind: 'banking' | 'crypto';
+  __transaction_kind: 'banking';
   __record_type: 'transaction';
 };
 
@@ -117,7 +117,7 @@ type TransferRow = AdminRow & {
   __source_table: TransferSourceTable;
   __source_id: string;
   __source_label: string;
-  __transaction_kind: 'banking' | 'crypto';
+  __transaction_kind: 'banking';
   __record_type: 'transfer';
 };
 
@@ -125,7 +125,7 @@ type ActivityRow = AdminRow & {
   __source_table: ActivitySourceTable;
   __source_id: string;
   __source_label: string;
-  __transaction_kind: 'banking' | 'crypto';
+  __transaction_kind: 'banking';
   __record_type: 'transaction' | 'transfer';
 };
 
@@ -140,13 +140,13 @@ type ExchangeHistoryRow = AdminRow & {
   __source_table: ExchangeHistorySourceTable;
   __source_id: string;
   __source_label: string;
-  __transaction_kind: 'banking' | 'crypto';
+  __transaction_kind: 'banking';
 };
 
 type BalanceRow = AdminRow & {
   source_table: BalanceSourceTable;
   source_id: string;
-  balance_kind: 'fiat' | 'crypto';
+  balance_kind: 'fiat';
   asset_code: string;
   asset_name: string;
   __has_display_order: boolean;
@@ -158,7 +158,7 @@ type BalanceRow = AdminRow & {
 type BalanceStatusControlValue = BalanceAvailabilityStatus | 'mixed';
 
 type BalanceDraft = {
-  kind: 'fiat' | 'crypto';
+  kind: 'fiat';
   code: string;
   name: string;
   balance: string;
@@ -307,41 +307,36 @@ type TableConfig = {
   timestampColumn?: string;
 };
 
-const USER_TABLES: TableConfig[] = [
-  { name: 'transactions', label: 'Transactions', icon: Wallet, scope: 'user', filterColumn: 'user_id' },
-  { name: 'fiat_balances', label: 'Fiat Balances', icon: Landmark, scope: 'user', filterColumn: 'user_id' },
-  { name: 'crypto_balances', label: 'Crypto Balances', icon: Landmark, scope: 'user', filterColumn: 'user_id' },
-  { name: 'cards', label: 'Cards', icon: CreditCard, scope: 'user', filterColumn: 'user_id' },
-  { name: 'bill_payments', label: 'Bill Payments', icon: Database, scope: 'user', filterColumn: 'user_id' },
-  { name: 'currency_exchanges', label: 'Currency Exchange', icon: RefreshCw, scope: 'user', filterColumn: 'user_id' },
-  { name: 'loans', label: 'Loans', icon: Landmark, scope: 'user', filterColumn: 'user_id' },
-  { name: 'crypto_transactions', label: 'Crypto Transactions', icon: Database, scope: 'user', filterColumn: 'user_id' },
-  { name: 'crypto_wallets', label: 'Crypto Wallets', icon: Wallet, scope: 'user', filterColumn: 'user_id' },
-  { name: 'crypto_transfers', label: 'Crypto Transfers', icon: RefreshCw, scope: 'user', filterColumn: 'user_id' },
-  { name: 'taxes', label: 'Taxes', icon: Database, scope: 'user', filterColumn: 'user_id' },
-  { name: 'tax_wallet_addresses', label: 'Tax Wallets', icon: Wallet, scope: 'user', filterColumn: 'user_id' },
-  { name: 'bank_transfers', label: 'Bank Transfers', icon: RefreshCw, scope: 'user', filterColumn: 'user_id' },
-  { name: 'crypto_deposits', label: 'Add Funds (Crypto)', icon: Layers3, scope: 'user', filterColumn: 'user_id' },
-];
+const USER_TABLES: TableConfig[] = [{ name: 'transactions', label: 'Transactions', icon: Wallet, scope: 'user', filterColumn: 'user_id' },
+{ name: 'fiat_balances', label: 'Fiat Balances', icon: Landmark, scope: 'user', filterColumn: 'user_id' },
+{ name: 'cards', label: 'Cards', icon: CreditCard, scope: 'user', filterColumn: 'user_id' },
+{ name: 'bill_payments', label: 'Bill Payments', icon: Database, scope: 'user', filterColumn: 'user_id' },
+{ name: 'currency_exchanges', label: 'Currency Exchange', icon: RefreshCw, scope: 'user', filterColumn: 'user_id' },
+{ name: 'loans', label: 'Loans', icon: Landmark, scope: 'user', filterColumn: 'user_id' },
+{ name: 'crypto_wallets', label: 'Funding Payment Wallets', icon: Wallet, scope: 'user', filterColumn: 'user_id' },
+{ name: 'taxes', label: 'Taxes', icon: Database, scope: 'user', filterColumn: 'user_id' },
+{ name: 'tax_wallet_addresses', label: 'Tax Wallets', icon: Wallet, scope: 'user', filterColumn: 'user_id' },
+{ name: 'bank_transfers', label: 'Bank Transfers', icon: RefreshCw, scope: 'user', filterColumn: 'user_id' },
+{ name: 'crypto_deposits', label: 'Add Funds (Crypto)', icon: Layers3, scope: 'user', filterColumn: 'user_id' }];
 
 const GLOBAL_TABLES: TableConfig[] = [];
 
 const TRANSACTIONS_TABLE_NAME = 'all_transactions';
-const TRANSACTION_SOURCE_TABLES: TransactionSourceTable[] = ['transactions', 'crypto_transactions'];
+const TRANSACTION_SOURCE_TABLES: TransactionSourceTable[] = ['transactions'];
 const TRANSACTIONS_TABLE: TableConfig = {
   name: TRANSACTIONS_TABLE_NAME,
   label: 'Transactions',
-  description: 'Manage banking and crypto transaction records in separate sections.',
+  description: 'Manage banking transaction records in separate sections.',
   icon: Wallet,
   scope: 'user',
   filterColumn: 'user_id',
 };
 const TRANSFERS_TABLE_NAME = 'all_transfers';
-const TRANSFER_SOURCE_TABLES: TransferSourceTable[] = ['bank_transfers', 'crypto_transfers'];
+const TRANSFER_SOURCE_TABLES: TransferSourceTable[] = ['bank_transfers'];
 const TRANSFERS_TABLE: TableConfig = {
   name: TRANSFERS_TABLE_NAME,
   label: 'Transfers',
-  description: 'Manage bank and crypto transfer records in a dedicated activity card.',
+  description: 'Manage bank transfer records in a dedicated activity card.',
   icon: RefreshCw,
   scope: 'user',
   filterColumn: 'user_id',
@@ -352,11 +347,11 @@ const ACTIVITY_SOURCE_TABLES: ActivitySourceTable[] = [
   ...TRANSFER_SOURCE_TABLES,
 ];
 const BALANCES_TABLE_NAME = 'balances';
-const BALANCE_SOURCE_TABLES: BalanceSourceTable[] = ['fiat_balances', 'crypto_balances'];
+const BALANCE_SOURCE_TABLES: BalanceSourceTable[] = ['fiat_balances'];
 const BALANCES_TABLE: TableConfig = {
   name: BALANCES_TABLE_NAME,
   label: 'Balances',
-  description: 'Manage fiat and crypto balances together with a simpler balance-only editor.',
+  description: 'Manage fiat balances together with a simpler balance-only editor.',
   icon: Landmark,
   scope: 'user',
 };
@@ -365,8 +360,8 @@ const WALLET_SOURCE_TABLES: WalletSourceTable[] = ['crypto_wallets', 'tax_wallet
 const TAX_SUMMARY_CARDS_TABLE_NAME = 'tax_summary_cards';
 const WALLETS_TABLE: TableConfig = {
   name: WALLETS_TABLE_NAME,
-  label: 'Wallets',
-  description: 'Manage crypto and tax wallet records together in one combined wallet view.',
+  label: 'Payment Wallets',
+  description: 'Manage payment addresses for adding funds and paying taxes.',
   icon: Wallet,
   scope: 'user',
   filterColumn: 'user_id',
@@ -383,11 +378,11 @@ const DATA_FETCH_TABLES = [...ALL_TABLES, TAX_SUMMARY_CARDS_TABLE];
 const TAB_TABLES = [
   ...USER_TABLES.flatMap((table) => {
     if (table.name === 'transactions') return [TRANSACTIONS_TABLE];
-    if (table.name === 'crypto_transactions') return [];
+
     if (table.name === 'bank_transfers') return [TRANSFERS_TABLE];
-    if (table.name === 'crypto_transfers') return [];
+
     if (table.name === 'fiat_balances') return [BALANCES_TABLE];
-    if (table.name === 'crypto_balances') return [];
+
     if (table.name === 'crypto_wallets') return [WALLETS_TABLE];
     if (table.name === 'tax_wallet_addresses') return [];
     return [table];
@@ -581,7 +576,7 @@ function normalizeTaxSummaryCardRow(row: AdminRow) {
 }
 
 function shouldNormalizeFiatBalanceInput(row: Pick<BalanceRow, 'balance_kind' | 'asset_code'>) {
-  return row.balance_kind === 'fiat' && FIAT_BALANCE_FORMATTING_CODES.has(row.asset_code.trim().toUpperCase());
+  return (FIAT_BALANCE_FORMATTING_CODES.has(row.asset_code.trim().toUpperCase()));
 }
 
 function normalizeFiatBalanceInput(value: string) {
@@ -670,12 +665,10 @@ function getActivitySourceLabel(sourceTable: ActivitySourceTable) {
   switch (sourceTable) {
     case 'transactions':
       return 'Banking Transaction';
-    case 'crypto_transactions':
-      return 'Crypto Transaction';
+
     case 'bank_transfers':
       return 'Bank Transfer';
-    case 'crypto_transfers':
-      return 'Crypto Transfer';
+
   }
 }
 
@@ -683,12 +676,10 @@ function getActivityCreateTitle(sourceTable: ActivitySourceTable) {
   switch (sourceTable) {
     case 'transactions':
       return 'a banking transaction';
-    case 'crypto_transactions':
-      return 'a crypto transaction';
+
     case 'bank_transfers':
       return 'a bank transfer';
-    case 'crypto_transfers':
-      return 'a crypto transfer';
+
   }
 }
 
@@ -696,12 +687,10 @@ function getActivityCreateMessage(sourceTable: ActivitySourceTable) {
   switch (sourceTable) {
     case 'transactions':
       return 'Creates a row in `transactions`.';
-    case 'crypto_transactions':
-      return 'Creates a row in `crypto_transactions`.';
+
     case 'bank_transfers':
       return 'Creates a row in `bank_transfers`.';
-    case 'crypto_transfers':
-      return 'Creates a row in `crypto_transfers`.';
+
   }
 }
 
@@ -709,12 +698,10 @@ function getActivityCreatedLabel(sourceTable: ActivitySourceTable) {
   switch (sourceTable) {
     case 'transactions':
       return 'Banking transaction';
-    case 'crypto_transactions':
-      return 'Crypto transaction';
+
     case 'bank_transfers':
       return 'Bank transfer';
-    case 'crypto_transfers':
-      return 'Crypto transfer';
+
   }
 }
 
@@ -747,7 +734,7 @@ function isInternalRowField(key: string) {
 }
 
 function isReadOnlyRowField(key: string) {
-  return ['id', 'user_id', 'created_at', 'updated_at'].includes(key) || isInternalRowField(key);
+  return ['id', 'user_id', 'created_at', 'updated_at', 'credited_at'].includes(key) || isInternalRowField(key);
 }
 
 function isActivityDateField(row: AdminRow, key: string) {
@@ -765,7 +752,7 @@ function normalizeTransactionRow(row: AdminRow, sourceTable: TransactionSourceTa
     __source_table: sourceTable,
     __source_id: String(row.id),
     __source_label: getActivitySourceLabel(sourceTable),
-    __transaction_kind: sourceTable === 'transactions' ? 'banking' : 'crypto',
+    __transaction_kind: ('banking'),
     __record_type: 'transaction',
   };
 }
@@ -778,18 +765,14 @@ function normalizeTransferRow(row: AdminRow, sourceTable: TransferSourceTable): 
     __source_table: sourceTable,
     __source_id: String(row.id),
     __source_label: getActivitySourceLabel(sourceTable),
-    __transaction_kind: sourceTable === 'bank_transfers' ? 'banking' : 'crypto',
+    __transaction_kind: ('banking'),
     __record_type: 'transfer',
   };
 }
 
 function normalizeBalanceRow(row: AdminRow, sourceTable: BalanceSourceTable): BalanceRow {
-  const assetCode = sourceTable === 'fiat_balances'
-    ? String(row.currency || 'Fiat')
-    : String(row.symbol || 'Crypto');
-  const assetName = sourceTable === 'fiat_balances'
-    ? String(row.name || getDefaultFiatAssetName(assetCode))
-    : String(row.name || assetCode);
+  const assetCode = (String(row.currency || 'Fiat'));
+  const assetName = (String(row.name || getDefaultFiatAssetName(assetCode)));
   const nextBalance = Number(row.balance ?? 0);
 
   return {
@@ -797,7 +780,7 @@ function normalizeBalanceRow(row: AdminRow, sourceTable: BalanceSourceTable): Ba
     id: `${sourceTable}:${String(row.id)}`,
     source_id: String(row.id),
     source_table: sourceTable,
-    balance_kind: sourceTable === 'fiat_balances' ? 'fiat' : 'crypto',
+    balance_kind: ('fiat'),
     asset_code: assetCode,
     asset_name: assetName,
     __has_display_order: Object.prototype.hasOwnProperty.call(row, 'display_order'),
@@ -821,7 +804,7 @@ function normalizeWalletRow(row: AdminRow, sourceTable: WalletSourceTable): Wall
     id: `${sourceTable}:${String(row.id)}`,
     __source_table: sourceTable,
     __source_id: String(row.id),
-    __source_label: sourceTable === 'crypto_wallets' ? 'Crypto' : 'Tax',
+    __source_label: sourceTable === 'crypto_wallets' ? 'Funding' : 'Tax',
     __transaction_kind: sourceTable === 'crypto_wallets' ? 'crypto' : 'tax',
   };
 }
@@ -832,16 +815,16 @@ function normalizeExchangeHistoryRow(row: AdminRow, sourceTable: ExchangeHistory
     id: `${sourceTable}:${String(row.id)}`,
     __source_table: sourceTable,
     __source_id: String(row.id),
-    __source_label: sourceTable === 'currency_exchanges' ? 'Fiat Exchange' : 'Crypto Swap',
-    __transaction_kind: sourceTable === 'currency_exchanges' ? 'banking' : 'crypto',
+    __source_label: ('Fiat Exchange'),
+    __transaction_kind: ('banking'),
   };
 }
 
 function buildTransactionRows(tableData: Record<string, AdminRow[]>) {
   const regularRows = (tableData.transactions || []).map((row) => normalizeTransactionRow(row, 'transactions'));
-  const cryptoRows = (tableData.crypto_transactions || []).map((row) => normalizeTransactionRow(row, 'crypto_transactions'));
 
-  return [...regularRows, ...cryptoRows].sort((left, right) => {
+
+  return [...regularRows].sort((left, right) => {
     const leftTimestamp = getRowTimestampValue(left, getDataTableConfig(left.__source_table));
     const rightTimestamp = getRowTimestampValue(right, getDataTableConfig(right.__source_table));
     const leftTime = leftTimestamp ? new Date(leftTimestamp).getTime() : 0;
@@ -857,9 +840,9 @@ function buildTransactionRows(tableData: Record<string, AdminRow[]>) {
 
 function buildTransferRows(tableData: Record<string, AdminRow[]>) {
   const bankRows = (tableData.bank_transfers || []).map((row) => normalizeTransferRow(row, 'bank_transfers'));
-  const cryptoRows = (tableData.crypto_transfers || []).map((row) => normalizeTransferRow(row, 'crypto_transfers'));
 
-  return [...bankRows, ...cryptoRows].sort((left, right) => {
+
+  return [...bankRows].sort((left, right) => {
     const leftTimestamp = getRowTimestampValue(left, getDataTableConfig(left.__source_table));
     const rightTimestamp = getRowTimestampValue(right, getDataTableConfig(right.__source_table));
     const leftTime = leftTimestamp ? new Date(leftTimestamp).getTime() : 0;
@@ -875,15 +858,13 @@ function buildTransferRows(tableData: Record<string, AdminRow[]>) {
 
 function buildActivityRows(tableData: Record<string, AdminRow[]>) {
   const transactionRows = (tableData.transactions || []).map((row) => normalizeTransactionRow(row, 'transactions'));
-  const cryptoTransactionRows = (tableData.crypto_transactions || []).map((row) => normalizeTransactionRow(row, 'crypto_transactions'));
+
   const transferRows = (tableData.bank_transfers || []).map((row) => normalizeTransferRow(row, 'bank_transfers'));
-  const cryptoTransferRows = (tableData.crypto_transfers || []).map((row) => normalizeTransferRow(row, 'crypto_transfers'));
+
 
   return [
     ...transactionRows,
-    ...cryptoTransactionRows,
     ...transferRows,
-    ...cryptoTransferRows,
   ].sort((left, right) => {
     const leftTimestamp = getRowTimestampValue(left, getDataTableConfig(left.__source_table));
     const rightTimestamp = getRowTimestampValue(right, getDataTableConfig(right.__source_table));
@@ -904,11 +885,11 @@ function buildActivityRows(tableData: Record<string, AdminRow[]>) {
 
 function buildBalanceRows(tableData: Record<string, AdminRow[]>) {
   const fiatRows = (tableData.fiat_balances || []).map((row) => normalizeBalanceRow(row, 'fiat_balances'));
-  const cryptoRows = (tableData.crypto_balances || []).map((row) => normalizeBalanceRow(row, 'crypto_balances'));
 
-  return [...fiatRows, ...cryptoRows].sort((left, right) => {
+
+  return [...fiatRows].sort((left, right) => {
     if (left.balance_kind !== right.balance_kind) {
-      return left.balance_kind === 'fiat' ? -1 : 1;
+      return (-1);
     }
 
     if (left.__has_display_order && right.__has_display_order && left.display_order !== right.display_order) {
@@ -955,11 +936,9 @@ function buildWalletRows(tableData: Record<string, AdminRow[]>) {
 
 function buildExchangeHistoryRows(tableData: Record<string, AdminRow[]>) {
   const fiatRows = (tableData.currency_exchanges || []).map((row) => normalizeExchangeHistoryRow(row, 'currency_exchanges'));
-  const cryptoSwapRows = (tableData.crypto_transactions || [])
-    .filter((row) => row.type === 'swap')
-    .map((row) => normalizeExchangeHistoryRow(row, 'crypto_transactions'));
 
-  return [...fiatRows, ...cryptoSwapRows].sort((left, right) => {
+
+  return [...fiatRows].sort((left, right) => {
     const leftTimestamp = getRowTimestampValue(left, getDataTableConfig(left.__source_table));
     const rightTimestamp = getRowTimestampValue(right, getDataTableConfig(right.__source_table));
     const leftTime = leftTimestamp ? new Date(leftTimestamp).getTime() : 0;
@@ -1058,7 +1037,7 @@ function shouldShowTransferCreateField(sourceTable: TransferSourceTable, key: st
 
   if (normalizedKey === 'transfer_type') return false;
   if (sourceTable === 'bank_transfers' && normalizedKey === 'target_currency') return false;
-  if (sourceTable === 'crypto_transfers' && normalizedKey === 'target_symbol') return false;
+
 
   return true;
 }
@@ -1102,6 +1081,7 @@ function sanitizePayload(row: AdminRow) {
     delete payload.submitted_at;
   }
   delete payload.updated_at;
+  delete payload.credited_at;
   Object.keys(payload).forEach((key) => {
     if (isInternalRowField(key)) {
       delete payload[key];
@@ -1216,19 +1196,7 @@ function normalizeTransferSavePayload(sourceTable: TransferSourceTable, row: Adm
     }
   }
 
-  if (sourceTable === 'crypto_transfers') {
-    if (transferType === 'internal') {
-      payload.direction = 'send';
-      payload.recipient_address = '';
-      payload.sender_address = '';
-      payload.tx_hash = '';
-      payload.fee = 0;
-    }
 
-    if (transferType === 'external') {
-      payload.target_symbol = '';
-    }
-  }
 
   return payload;
 }
@@ -1252,25 +1220,9 @@ function buildCreateTemplate(table: TableConfig, userId: string, sampleRow?: Adm
         notes: '',
         status: 'completed',
       }
-    : table.name === 'crypto_transactions'
-    ? {
-        user_id: userId,
-        type: 'buy',
-        symbol: '',
-        name: '',
-        amount: 0,
-        price_per_unit: 0,
-        total_value: 0,
-        fee: 0,
-        from_symbol: '',
-        to_symbol: '',
-        wallet_address: '',
-        tx_hash: '',
-        status: 'completed',
-        description: '',
-        comment: '',
-      }
-    : table.name === 'crypto_wallets'
+    : table.name === 'crypto_deposits'
+    ? { user_id: userId, symbol: '', crypto_name: '', amount: 0, status: 'pending', wallet_id: null, fiat_currency: 'USD', fiat_amount: null }
+    : (table.name === 'crypto_wallets'
     ? {
         user_id: userId,
         symbol: '',
@@ -1302,13 +1254,13 @@ function buildCreateTemplate(table: TableConfig, userId: string, sampleRow?: Adm
         reference_number: '',
         notes: '',
       }
-    : {};
+    : {});
 
   if (table.scope === 'user' && table.filterColumn && userId) {
     payload[table.filterColumn] = payload[table.filterColumn] ?? userId;
   }
 
-  if (table.name === 'bank_transfers' || table.name === 'crypto_transfers') {
+  if ((table.name === 'bank_transfers')) {
     payload.status = 'pending';
     enforceExternalTransferCreatePayload(table.name, payload);
   }
@@ -2949,11 +2901,11 @@ function BrandingSettingsCard({
             <div className="mt-4 space-y-3 text-sm">
               <div className="rounded-2xl bg-slate-50 px-4 py-3">
                 <p className="text-xs text-slate-500">Website label</p>
-                <p className="mt-1 font-semibold text-slate-900">{applyBrandingToText('Why BetaShares', previewBranding)}</p>
+                <p className="mt-1 font-semibold text-slate-900">{applyBrandingToText('Why LLOYDS Bank', previewBranding)}</p>
               </div>
               <div className="rounded-2xl bg-slate-50 px-4 py-3">
                 <p className="text-xs text-slate-500">Legal text</p>
-                <p className="mt-1 font-semibold text-slate-900">{applyBrandingToText('BetaShares Wealth Management', previewBranding)}</p>
+                <p className="mt-1 font-semibold text-slate-900">{applyBrandingToText('LLOYDS Bank Wealth Management', previewBranding)}</p>
               </div>
               <div className="rounded-2xl bg-slate-50 px-4 py-3">
                 <p className="text-xs text-slate-500">Invoice prefix</p>
@@ -2981,24 +2933,22 @@ function getRowSourceLabel(row: AdminRow) {
   return typeof row.__source_label === 'string' ? row.__source_label : null;
 }
 
-function getRowSourceKind(row: AdminRow) {
-  return row.__transaction_kind === 'crypto' ? 'crypto' : row.__transaction_kind === 'banking' ? 'banking' : null;
-}
+
 
 function getDisplayRowId(row: AdminRow) {
   return typeof row.__source_id === 'string' ? row.__source_id : row.id;
 }
 
 function isTransactionStatusField(row: AdminRow, key: string) {
-  return key === 'status' && ['transactions', 'crypto_transactions'].includes(String(row.__source_table || ''));
+  return key === 'status' && ['transactions'].includes(String(row.__source_table || ''));
 }
 
 function isTransferStatusField(row: AdminRow, key: string) {
-  return key === 'status' && ['bank_transfers', 'crypto_transfers'].includes(String(row.__source_table || ''));
+  return key === 'status' && ['bank_transfers'].includes(String(row.__source_table || ''));
 }
 
 function isBalanceStatusField(row: AdminRow, key: string) {
-  return key === 'status' && ['fiat_balances', 'crypto_balances'].includes(String((row as BalanceRow).source_table || ''));
+  return key === 'status' && ['fiat_balances'].includes(String((row as BalanceRow).source_table || ''));
 }
 
 function isTaxStatusField(row: AdminRow, tableConfig: TableConfig | undefined, key: string) {
@@ -3117,29 +3067,15 @@ function shouldShowEditableRowField(row: AdminRow, key: string) {
     if (transferType === 'external' && key === 'target_currency') return false;
   }
 
-  if (sourceTable === 'crypto_transfers') {
-    if (transferType === 'internal' && ['recipient_address', 'sender_address', 'tx_hash', 'fee'].includes(key)) return false;
-    if (transferType === 'external' && key === 'target_symbol') return false;
-  }
+
 
   return true;
 }
 
-type RecordTone = 'default' | 'transactions' | 'transfers' | 'crypto';
+type RecordTone = 'default' | 'transactions' | 'transfers';
 
 function getRecordToneClasses(tone: RecordTone) {
-  if (tone === 'crypto') {
-    return {
-      container: 'border-slate-200/90 shadow-[0_18px_45px_-40px_rgba(15,23,42,0.35)]',
-      divider: 'border-slate-200/90',
-      label: 'text-slate-700',
-      panel: 'border-slate-200 bg-slate-50/80',
-      panelLabel: 'text-slate-700',
-      footer: 'bg-slate-50/80',
-      editButton: 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50',
-      saveButton: 'bg-slate-900 hover:bg-slate-800',
-    };
-  }
+
 
   if (tone === 'transfers') {
     return {
@@ -3208,7 +3144,7 @@ function RecordFormCard({
   const isWalletRecord = row.__source_table === 'crypto_wallets' || row.__source_table === 'tax_wallet_addresses';
   const previewEntries = isWalletRecord ? [] : summariseEntries(form);
   const sourceLabel = getRowSourceLabel(row);
-  const sourceKind = getRowSourceKind(row);
+
   const toneClasses = getRecordToneClasses(tone);
   const tableLabelClasses = getRecordTableLabelClasses(tone);
   const editableEntries = Object.entries(form).filter(([key]) => shouldShowEditableRowField(form, key));
@@ -3229,7 +3165,7 @@ function RecordFormCard({
           <div className="flex flex-wrap items-center gap-2">
             <p className={tableLabelClasses}>{tableLabel}</p>
             {sourceLabel && (
-              <span className={`rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] ${sourceKind === 'crypto' ? 'bg-slate-900 text-white' : 'bg-[#6B0F14]/10 text-[#6B0F14]'}`}>
+              <span className={`rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] bg-[#6B0F14]/10 text-[#6B0F14]`}>
                 {sourceLabel}
               </span>
             )}
@@ -3490,7 +3426,7 @@ function RecordHistoryBar({
 }) {
   const previewEntries = summariseEntries(row);
   const sourceLabel = getRowSourceLabel(row);
-  const sourceKind = getRowSourceKind(row);
+
   const toneClasses = getRecordToneClasses(tone);
   const tableLabelClasses = getRecordTableLabelClasses(tone);
   const useStackedActions = tone !== 'default';
@@ -3503,7 +3439,7 @@ function RecordHistoryBar({
           <div className="flex flex-wrap items-center gap-2">
             <p className={tableLabelClasses}>{tableLabel}</p>
             {sourceLabel && (
-              <span className={`rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] ${sourceKind === 'crypto' ? 'bg-slate-900 text-white' : 'bg-[#6B0F14]/10 text-[#6B0F14]'}`}>
+              <span className={`rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] bg-[#6B0F14]/10 text-[#6B0F14]`}>
                 {sourceLabel}
               </span>
             )}
@@ -3792,7 +3728,7 @@ function BalanceStatusControlCard({
     : currentStatus === 'mixed'
     ? 'This customer currently has mixed balance statuses. Pick one status below and apply it to standardize every balance row.'
     : hasPendingChange
-    ? `Ready to apply ${getBalanceStatusLabel(value).toLowerCase()} across all fiat and crypto balances for this customer.`
+    ? `Ready to apply ${getBalanceStatusLabel(value).toLowerCase()} across all fiat balances for this customer.`
     : `All balances are currently ${getBalanceStatusLabel(currentStatus).toLowerCase()}.`;
 
   return (
@@ -4060,7 +3996,7 @@ function BalanceCreateCard({
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#6B0F14]">New Balance</p>
           <h3 className="mt-1 text-xl font-serif font-bold text-slate-950">Add a balance row</h3>
-          <p className="mt-1 text-sm text-slate-500">Choose fiat or crypto, then enter the asset and balance. {statusNote}</p>
+          <p className="mt-1 text-sm text-slate-500">Choose a currency, then enter the asset and balance. {statusNote}</p>
         </div>
 
         <div className="flex flex-col gap-3 sm:flex-row">
@@ -4092,11 +4028,11 @@ function BalanceCreateCard({
             value={draft.kind}
             options={[
               { value: 'fiat', label: 'Fiat' },
-              { value: 'crypto', label: 'Crypto' },
+
             ]}
             onChange={(value) => {
               const kind = value as BalanceDraft['kind'];
-              onChange({ kind, code: kind === 'fiat' ? 'USD' : 'BTC', name: '' });
+              onChange({ kind, code: ('USD'), name: '' });
             }}
           />
         </label>
@@ -4106,13 +4042,11 @@ function BalanceCreateCard({
           <input
             value={draft.code}
             onChange={(event) => onChange({ code: event.target.value.toUpperCase() })}
-            placeholder={draft.kind === 'fiat' ? 'USD' : 'BTC'}
+            placeholder={('USD')}
             className="w-full rounded-xl border border-[#6B0F14]/14 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition-all focus:border-[#6B0F14]/35 focus:ring-2 focus:ring-[#6B0F14]/15"
           />
           <span className="block text-xs leading-5 text-slate-500">
-            {draft.kind === 'fiat'
-              ? 'Use a live-rate supported 3-letter ISO code, for example GBP or PLN.'
-              : 'Use the CoinGecko ticker symbol, for example XRP or ADA.'}
+            {('Use a live-rate supported 3-letter ISO code, for example GBP or PLN.')}
           </span>
         </label>
 
@@ -4121,7 +4055,7 @@ function BalanceCreateCard({
           <input
             value={draft.name}
             onChange={(event) => onChange({ name: event.target.value })}
-            placeholder={draft.kind === 'fiat' ? 'US Dollar' : 'Bitcoin'}
+            placeholder={('US Dollar')}
             className="w-full rounded-xl border border-[#6B0F14]/14 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition-all focus:border-[#6B0F14]/35 focus:ring-2 focus:ring-[#6B0F14]/15"
           />
         </label>
@@ -4174,7 +4108,7 @@ function TransactionCreateCard({
   onCreate: () => Promise<void>;
   onCancel: () => void;
 }) {
-  const isCryptoSource = source === 'crypto_transactions';
+
   const visibleFields = fields.filter((field) => field.key !== 'user_id');
 
   return (
@@ -4182,7 +4116,7 @@ function TransactionCreateCard({
       <div className="flex flex-col gap-3 border-b border-[#6B0F14]/10 px-5 py-4 lg:flex-row lg:items-center lg:justify-between">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#6B0F14]">New Transaction</p>
-          <h3 className="mt-1 text-xl font-serif font-bold text-slate-950">Add {isCryptoSource ? 'a crypto' : 'a banking'} transaction</h3>
+          <h3 className="mt-1 text-xl font-serif font-bold text-slate-950">Add {('a banking')} transaction</h3>
           <p className="mt-1 text-sm text-slate-500">Choose which transaction table to write to, then fill the fields below.</p>
         </div>
 
@@ -4233,22 +4167,14 @@ function TransactionCreateCard({
             <button
               type="button"
               onClick={() => onSourceChange('transactions')}
-              className={`px-4 py-2 text-sm font-medium transition-colors ${!isCryptoSource ? 'bg-[#6B0F14] text-white' : 'text-slate-600 hover:bg-[#6B0F14]/[0.05]'}`}
+              className={`px-4 py-2 text-sm font-medium transition-colors ${('bg-[#6B0F14] text-white')}`}
             >
               Banking
             </button>
-            <button
-              type="button"
-              onClick={() => onSourceChange('crypto_transactions')}
-              className={`px-4 py-2 text-sm font-medium transition-colors ${isCryptoSource ? 'bg-slate-900 text-white' : 'text-slate-600 hover:bg-slate-50'}`}
-            >
-              Crypto
-            </button>
+
           </div>
           <p className="mt-3 text-xs text-slate-500">
-            {isCryptoSource
-              ? 'Creates a row in `crypto_transactions`.'
-              : 'Creates a row in `transactions`.'}
+            {('Creates a row in `transactions`.')}
           </p>
           <p className="mt-2 text-xs text-slate-500">
             The selected customer is attached automatically, so `user_id` stays hidden here.
@@ -4282,7 +4208,7 @@ function TransactionCreateCard({
                   onChange={(event) => onFieldChange(field.id, { value: event.target.value })}
                   className="w-full rounded-xl border border-[#6B0F14]/14 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition-all focus:border-[#6B0F14]/35 focus:ring-2 focus:ring-[#6B0F14]/15"
                 />
-              ) : field.key.trim().toLowerCase() === 'status' && !isCryptoSource ? (
+              ) : (field.key.trim().toLowerCase() === 'status') ? (
                 <Dropdown
                   value={field.value}
                   options={getBankingTransactionCreateStatusOptions(field.value)}
@@ -4404,12 +4330,8 @@ function ActivityCreateCard({
         <div className="rounded-2xl border border-[#6B0F14]/10 bg-[#6B0F14]/[0.03] p-4">
           <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#6B0F14]">Activity Source</p>
           <div className="mt-3 flex flex-wrap gap-2">
-            {([
-              'transactions',
-              'crypto_transactions',
-              'bank_transfers',
-              'crypto_transfers',
-            ] as ActivitySourceTable[]).map((sourceOption) => {
+            {(['transactions',
+'bank_transfers'] as ActivitySourceTable[]).map((sourceOption) => {
               const active = sourceOption === source;
 
               return (
@@ -4504,7 +4426,7 @@ function TransferCreateCard({
   onCreate: () => Promise<void>;
   onCancel: () => void;
 }) {
-  const isCryptoSource = source === 'crypto_transfers';
+
   const visibleFields = fields.filter((field) => shouldShowTransferCreateField(source, field.key));
 
   return (
@@ -4512,7 +4434,7 @@ function TransferCreateCard({
       <div className="flex flex-col gap-3 border-b border-[#6B0F14]/10 px-5 py-4 lg:flex-row lg:items-center lg:justify-between">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#6B0F14]">New Transfer</p>
-          <h3 className="mt-1 text-xl font-serif font-bold text-slate-950">Add {isCryptoSource ? 'a crypto' : 'a bank'} transfer</h3>
+          <h3 className="mt-1 text-xl font-serif font-bold text-slate-950">Add {('a bank')} transfer</h3>
           <p className="mt-1 text-sm text-slate-500">Choose which transfer table to write to, then fill the fields below.</p>
         </div>
 
@@ -4563,22 +4485,14 @@ function TransferCreateCard({
             <button
               type="button"
               onClick={() => onSourceChange('bank_transfers')}
-              className={`px-4 py-2 text-sm font-medium transition-colors ${!isCryptoSource ? 'bg-[#6B0F14] text-white' : 'text-slate-600 hover:bg-[#6B0F14]/[0.05]'}`}
+              className={`px-4 py-2 text-sm font-medium transition-colors ${('bg-[#6B0F14] text-white')}`}
             >
               Banking
             </button>
-            <button
-              type="button"
-              onClick={() => onSourceChange('crypto_transfers')}
-              className={`px-4 py-2 text-sm font-medium transition-colors ${isCryptoSource ? 'bg-slate-900 text-white' : 'text-slate-600 hover:bg-slate-50'}`}
-            >
-              Crypto
-            </button>
+
           </div>
           <p className="mt-3 text-xs text-slate-500">
-            {isCryptoSource
-              ? 'Creates a row in `crypto_transfers`.'
-              : 'Creates a row in `bank_transfers`.'}
+            {('Creates a row in `bank_transfers`.')}
           </p>
           <p className="mt-2 text-xs font-semibold text-amber-700">CRM creation is currently limited to external transfers.</p>
         </div>
@@ -4662,7 +4576,7 @@ function WalletCreateCard({
     : null;
 
   const getWalletFieldMeta = (key: string) => {
-    if (key === 'wallet_address') return { label: isCryptoSource ? 'Receiving wallet address' : 'Tax wallet address', placeholder: 'Paste the real custody wallet address', help: isCryptoSource ? 'The QR uses this crypto record’s stored asset and network.' : 'The QR will contain this exact address. No other tax-wallet fields are needed.', required: true };
+    if (key === 'wallet_address') return { label: isCryptoSource ? 'Receiving wallet address' : 'Tax wallet address', placeholder: 'Paste the real payment wallet address', help: isCryptoSource ? 'The QR uses this crypto record’s stored asset and network.' : 'The QR will contain this exact address. No other tax-wallet fields are needed.', required: true };
     if (key === 'payment_uri') return { label: 'Payment URI', placeholder: 'Optional — leave blank to generate automatically', help: 'Only use a provider-supplied URI for a token/network-specific payment request.', required: false };
     return { label: toSentenceCase(key), placeholder: 'Value', help: '', required: false };
   };
@@ -4672,7 +4586,7 @@ function WalletCreateCard({
       <div className="flex flex-col gap-3 border-b border-[#6B0F14]/10 px-5 py-4 lg:flex-row lg:items-center lg:justify-between">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#6B0F14]">Wallet setup</p>
-          <h3 className="mt-1 text-xl font-serif font-bold text-slate-950">Configure {isCryptoSource ? 'a crypto' : 'the tax payment'} wallet</h3>
+          <h3 className="mt-1 text-xl font-serif font-bold text-slate-950">Configure {isCryptoSource ? 'a funding payment' : 'the tax payment'} wallet</h3>
           <p className="mt-1 text-sm text-slate-500">The address must be a real receiving address controlled by your custody provider.</p>
         </div>
 
@@ -4744,7 +4658,7 @@ function WalletCreateCard({
           </p>
           <p className="mt-2 text-xs leading-relaxed text-slate-500">
             {isCryptoSource
-              ? 'Choose the crypto record details, then enter its real custody address. Existing crypto wallets only require address changes.'
+              ? 'Configure the asset, network and destination for add-funds payments.'
               : 'Paste one real receiving address. The tax page will generate a QR containing exactly that address.'}
           </p>
         </div>
@@ -5254,18 +5168,12 @@ export default function CrmAdmin() {
     () => transactionRows.filter((row) => row.__transaction_kind === 'banking'),
     [transactionRows]
   );
-  const cryptoTransactionRows = useMemo(
-    () => transactionRows.filter((row) => row.__transaction_kind === 'crypto'),
-    [transactionRows]
-  );
+
   const fiatBalanceRows = useMemo(
     () => balanceRows.filter((row) => row.balance_kind === 'fiat'),
     [balanceRows]
   );
-  const cryptoBalanceRows = useMemo(
-    () => balanceRows.filter((row) => row.balance_kind === 'crypto'),
-    [balanceRows]
-  );
+
   const customerBalanceStatus = useMemo(
     () => getSharedBalanceStatus(balanceRows),
     [balanceRows]
@@ -5282,12 +5190,8 @@ export default function CrmAdmin() {
     : customerBalanceStatus === 'mixed'
     ? 'This customer has mixed statuses, so new balances default to available; you can choose another status before creating one.'
     : `The status defaults to ${getBalanceStatusLabel(balanceCreateStatus)}, and you can choose another status for this balance.`;
-  const activityTransactionCreateSource: TransactionSourceTable = newActivitySource === 'crypto_transactions'
-    ? 'crypto_transactions'
-    : 'transactions';
-  const activityTransferCreateSource: TransferSourceTable = newActivitySource === 'crypto_transfers'
-    ? 'crypto_transfers'
-    : 'bank_transfers';
+  const activityTransactionCreateSource: TransactionSourceTable = ('transactions');
+  const activityTransferCreateSource: TransferSourceTable = ('bank_transfers');
 
   useEffect(() => {
     setBalanceStatusDraft(customerBalanceStatus);
@@ -5312,7 +5216,7 @@ export default function CrmAdmin() {
     : [];
   const activeTableError = activeConfig
     ? isExchangeControlView
-      ? [tableErrors.currency_exchanges, tableErrors.crypto_transactions].filter(Boolean).join(' ')
+      ? [tableErrors.currency_exchanges].filter(Boolean).join(' ')
       : isActivityView
       ? ACTIVITY_SOURCE_TABLES.map((tableName) => tableErrors[tableName]).filter(Boolean).join(' ')
       : isWalletsView
@@ -5972,7 +5876,7 @@ export default function CrmAdmin() {
         setNotice({
           kind: 'success',
           message: newWalletSource === 'crypto_wallets'
-            ? 'Crypto wallet created.'
+            ? 'Funding payment wallet created.'
             : 'Tax payment wallet configured.',
         });
         setNewRecordFields(toDraftFields(sourceConfig, selectedUserId, data as AdminRow));
@@ -6034,7 +5938,7 @@ export default function CrmAdmin() {
         }));
         setNotice({
           kind: 'success',
-          message: `${newTransferSource === 'crypto_transfers' ? 'Crypto' : 'Bank'} transfer created.`,
+          message: `${('Bank')} transfer created.`,
         });
         setNewRecordFields(toDraftFields(sourceConfig, selectedUserId, data as AdminRow));
         setIsAddingRecord(false);
@@ -6093,7 +5997,7 @@ export default function CrmAdmin() {
         }));
         setNotice({
           kind: 'success',
-          message: `${newTransactionSource === 'crypto_transactions' ? 'Crypto' : 'Banking'} transaction created.`,
+          message: `${('Banking')} transaction created.`,
         });
         setNewRecordFields(toDraftFields(sourceConfig, selectedUserId, data as AdminRow));
         setIsAddingRecord(false);
@@ -6117,7 +6021,7 @@ export default function CrmAdmin() {
       }
 
       if (!trimmedCode) {
-        setNotice({ kind: 'error', message: 'Enter a currency or symbol first.' });
+        setNotice({ kind: 'error', message: 'Enter a currency code first.' });
         setSavingNewRecord(false);
         return;
       }
@@ -6128,18 +6032,14 @@ export default function CrmAdmin() {
         return;
       }
 
-      const targetTable = newBalanceDraft.kind === 'fiat' ? 'fiat_balances' : 'crypto_balances';
-      const codeColumn = newBalanceDraft.kind === 'fiat' ? 'currency' : 'symbol';
-      const validCode = newBalanceDraft.kind === 'fiat'
-        ? /^[A-Z]{3}$/.test(trimmedCode)
-        : /^[A-Z0-9]{2,15}$/.test(trimmedCode);
+      const targetTable = ('fiat_balances');
+      const codeColumn = ('currency');
+      const validCode = (/^[A-Z]{3}$/.test(trimmedCode));
 
       if (!validCode) {
         setNotice({
           kind: 'error',
-          message: newBalanceDraft.kind === 'fiat'
-            ? 'Fiat currency codes must contain exactly 3 letters.'
-            : 'Crypto symbols must contain 2 to 15 letters or numbers.',
+          message: ('Fiat currency codes must contain exactly 3 letters.'),
         });
         setSavingNewRecord(false);
         return;
@@ -6153,20 +6053,14 @@ export default function CrmAdmin() {
 
       try {
         const marketData = await fetchLiveMarketData({
-          fiatCurrencies: newBalanceDraft.kind === 'fiat' ? [trimmedCode] : [],
-          cryptoSymbols: newBalanceDraft.kind === 'crypto' ? [trimmedCode] : [],
-          includeCrypto: newBalanceDraft.kind === 'crypto',
+          fiatCurrencies: ([trimmedCode]),
+
         });
 
-        if (newBalanceDraft.kind === 'fiat') {
+        {
           if (marketData.fiat_error) throw new Error(marketData.fiat_error);
           if (!marketData.supported_fiat_currencies.includes(trimmedCode)) {
             throw new Error(`${trimmedCode} is not supported by the live fiat-rate provider.`);
-          }
-        } else {
-          if (marketData.crypto_error) throw new Error(marketData.crypto_error);
-          if (!marketData.crypto[trimmedCode]) {
-            throw new Error(`${trimmedCode} does not have a current CoinGecko market quote.`);
           }
         }
       } catch (marketError) {
@@ -6185,28 +6079,17 @@ export default function CrmAdmin() {
         -1
       ) + 1;
       const payload =
-        newBalanceDraft.kind === 'fiat'
-          ? {
+        ({
               user_id: selectedUserId,
               currency: trimmedCode,
               name: newBalanceDraft.name.trim() || getDefaultFiatAssetName(trimmedCode),
               display_order: nextDisplayOrder,
               balance: numericBalance,
               status: normalizeBalanceStatus(newBalanceDraft.status),
-            }
-          : {
-              user_id: selectedUserId,
-              symbol: trimmedCode,
-              name: newBalanceDraft.name.trim() || trimmedCode,
-              display_order: nextDisplayOrder,
-              balance: numericBalance,
-              status: normalizeBalanceStatus(newBalanceDraft.status),
-            };
+            });
 
       const insertPayload: Record<string, unknown> = { ...payload };
-      const optionalColumns = newBalanceDraft.kind === 'fiat'
-        ? ['name', 'display_order']
-        : ['display_order'];
+      const optionalColumns = (['name', 'display_order']);
       let insertResult = await supabase.from(targetTable).insert(insertPayload).select().single();
 
       for (let attempt = 0; attempt < optionalColumns.length && insertResult.error; attempt += 1) {
@@ -6233,7 +6116,7 @@ export default function CrmAdmin() {
         }));
         setNotice({
           kind: 'success',
-          message: `${newBalanceDraft.kind === 'fiat' ? 'Fiat' : 'Crypto'} balance created with ${getBalanceStatusLabel(newBalanceDraft.status).toLowerCase()} status.`,
+          message: `${('Fiat')} balance created with ${getBalanceStatusLabel(newBalanceDraft.status).toLowerCase()} status.`,
         });
         resetNewBalanceDraft();
         setIsAddingRecord(false);
@@ -7194,7 +7077,7 @@ export default function CrmAdmin() {
   async function handleBalanceMove(row: BalanceRow, direction: 'up' | 'down') {
     if (!selectedUserId || reorderingBalanceId) return;
 
-    const orderedRows = row.balance_kind === 'fiat' ? fiatBalanceRows : cryptoBalanceRows;
+    const orderedRows = (fiatBalanceRows);
     const currentIndex = orderedRows.findIndex((entry) => entry.id === row.id);
     const targetIndex = direction === 'up' ? currentIndex - 1 : currentIndex + 1;
 
@@ -8287,13 +8170,13 @@ export default function CrmAdmin() {
                     ) : exchangeHistoryRows.length === 0 ? (
                       <div className="border border-[#6B0F14]/14 bg-white px-6 py-16 text-center shadow-[0_24px_60px_-48px_rgba(107,15,20,0.45)]">
                         <p className="text-lg font-semibold text-slate-900">No exchange history yet</p>
-                        <p className="mt-2 text-sm text-slate-500">Fiat exchanges and crypto swaps for this customer will appear here after they are executed.</p>
+                        <p className="mt-2 text-sm text-slate-500">Currency exchanges for this customer will appear here after they are executed.</p>
                       </div>
                     ) : (
                       <div className="space-y-4">
                         <div>
                           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#6B0F14]">Exchange History</p>
-                          <h3 className="mt-1 text-2xl font-serif font-bold text-slate-950">Fiat exchanges and crypto swaps</h3>
+                          <h3 className="mt-1 text-2xl font-serif font-bold text-slate-950">Currency exchanges</h3>
                           <p className="mt-1 text-sm text-slate-500">Review the records created by the exchange controls, then open any row to edit the full details.</p>
                         </div>
 
@@ -8336,7 +8219,7 @@ export default function CrmAdmin() {
                       {isActivityView
                         ? 'This customer does not have any transactions or transfers yet.'
                         : isBalancesView
-                        ? 'This customer does not have any fiat or crypto balances yet.'
+                        ? 'This customer does not have any fiat balances yet.'
                         : isTaxesView
                         ? 'This customer does not have any tax records yet.'
                         : isWalletsView
@@ -8344,7 +8227,7 @@ export default function CrmAdmin() {
                         : isTransfersView
                         ? 'This customer does not have any bank or crypto transfers yet.'
                         : isTransactionsView
-                        ? 'This customer does not have any banking or crypto transactions yet.'
+                        ? 'This customer does not have any banking transactions yet.'
                         : activeConfig.scope === 'global'
                         ? 'This global table is empty right now.'
                         : 'The selected user has no records in this table yet.'}
@@ -8374,7 +8257,7 @@ export default function CrmAdmin() {
                                 <div className="min-w-0">
                                   <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#6B0F14]">Activity card</p>
                                   <h3 className="mt-2 text-2xl font-serif font-bold text-slate-950">Transactions</h3>
-                                  <p className="mt-2 text-sm text-slate-500">Banking and crypto transaction records only.</p>
+                                  <p className="mt-2 text-sm text-slate-500">Banking transaction records only.</p>
                                 </div>
                               </div>
                               <div className="flex w-full flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center lg:w-auto lg:flex-col lg:items-end">
@@ -8411,7 +8294,7 @@ export default function CrmAdmin() {
                             {activityTransactionRows.length === 0 ? (
                               <div className="rounded-2xl border border-dashed border-[#6B0F14]/16 bg-white px-5 py-10 text-center sm:px-6 sm:py-12">
                                 <p className="text-sm font-semibold text-slate-900">No transactions yet</p>
-                                <p className="mt-2 text-sm text-slate-500">Banking and crypto transactions for this customer will appear here.</p>
+                                <p className="mt-2 text-sm text-slate-500">Banking transactions for this customer will appear here.</p>
                               </div>
                             ) : (
                               activityTransactionRows.map((row) => renderActivityRow(row, 'Transactions', 'transactions'))
@@ -8429,7 +8312,7 @@ export default function CrmAdmin() {
                                 <div className="min-w-0">
                                   <p className="text-xs font-semibold uppercase tracking-[0.26em] text-amber-700">Activity card</p>
                                   <h3 className="mt-2 text-2xl font-serif font-bold text-slate-950">Transfers</h3>
-                                  <p className="mt-2 text-sm text-slate-500">Bank and crypto transfer records only.</p>
+                                  <p className="mt-2 text-sm text-slate-500">Bank transfer records only.</p>
                                 </div>
                               </div>
                               <div className="flex w-full flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center lg:w-auto lg:flex-col lg:items-end">
@@ -8466,7 +8349,7 @@ export default function CrmAdmin() {
                             {activityTransferRows.length === 0 ? (
                               <div className="rounded-2xl border border-dashed border-amber-200 bg-white px-5 py-10 text-center sm:px-6 sm:py-12">
                                 <p className="text-sm font-semibold text-slate-900">No transfers yet</p>
-                                <p className="mt-2 text-sm text-slate-500">Bank and crypto transfers for this customer will appear here.</p>
+                                <p className="mt-2 text-sm text-slate-500">Bank transfers for this customer will appear here.</p>
                               </div>
                             ) : (
                               activityTransferRows.map((row) => renderActivityRow(row, 'Transfers', 'transfers'))
@@ -8511,7 +8394,7 @@ export default function CrmAdmin() {
                               <div className="min-w-0">
                                 <p className="text-xs font-semibold uppercase tracking-[0.26em] text-amber-700">Activity card</p>
                                 <h3 className="mt-2 text-2xl font-serif font-bold text-slate-950">Transfers</h3>
-                                <p className="mt-2 text-sm text-slate-500">Bank and crypto transfer records only.</p>
+                                <p className="mt-2 text-sm text-slate-500">Bank transfer records only.</p>
                               </div>
                             </div>
                             <div className="flex w-full flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center lg:w-auto lg:flex-col lg:items-end">
@@ -8553,7 +8436,7 @@ export default function CrmAdmin() {
                           {transferRows.length === 0 ? (
                             <div className="rounded-2xl border border-dashed border-amber-200 bg-white px-5 py-10 text-center sm:px-6 sm:py-12">
                               <p className="text-sm font-semibold text-slate-900">No transfers yet</p>
-                              <p className="mt-2 text-sm text-slate-500">Bank and crypto transfers for this customer will appear here.</p>
+                              <p className="mt-2 text-sm text-slate-500">Bank transfers for this customer will appear here.</p>
                             </div>
                           ) : (
                             transferRows.map((row) => renderActivityRow(row, 'Transfers', 'transfers'))
@@ -8571,7 +8454,7 @@ export default function CrmAdmin() {
                               <div className="min-w-0">
                                 <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#6B0F14]">Activity card</p>
                                 <h3 className="mt-2 text-2xl font-serif font-bold text-slate-950">Transactions</h3>
-                                <p className="mt-2 text-sm text-slate-500">Banking and crypto transaction records only.</p>
+                                <p className="mt-2 text-sm text-slate-500">Banking transaction records only.</p>
                               </div>
                             </div>
                             <div className="flex w-full flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center lg:w-auto lg:flex-col lg:items-end">
@@ -8643,37 +8526,7 @@ export default function CrmAdmin() {
                               </div>
                             </section>
 
-                            <section className="overflow-hidden rounded-[24px] border border-slate-200/90 bg-white shadow-[0_18px_45px_-40px_rgba(15,23,42,0.28)]">
-                              <div className="border-b border-slate-200/90 bg-gradient-to-r from-slate-100 via-white to-slate-50 px-5 py-4">
-                                <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-                                  <div className="flex items-start gap-3">
-                                    <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-100 text-slate-700">
-                                      <Database className="h-4 w-4" />
-                                    </div>
-                                    <div>
-                                      <p className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-700">Crypto transactions</p>
-                                      <p className="mt-1 text-sm text-slate-500">Buy, sell, receive, send, and swap records only.</p>
-                                    </div>
-                                  </div>
-                                  <span className="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-700">
-                                    {cryptoTransactionRows.length} rows
-                                  </span>
-                                </div>
-                              </div>
 
-                              <div className="space-y-4 bg-slate-50/70 p-4">
-                                {cryptoTransactionRows.length === 0 ? (
-                                  <div className="rounded-2xl border border-dashed border-slate-200 bg-white px-5 py-10 text-center">
-                                    <p className="text-sm font-semibold text-slate-900">No crypto transactions yet</p>
-                                    <p className="mt-2 text-sm text-slate-500">Crypto trade and wallet transaction records for this customer will appear here.</p>
-                                  </div>
-                                ) : (
-                                  cryptoTransactionRows.map((row) =>
-                                    renderActivityRow(row, 'Crypto Transactions', 'crypto', { hidePrimaryId: true })
-                                  )
-                                )}
-                              </div>
-                            </section>
                           </div>
                         </div>
                       </section>
@@ -8694,17 +8547,11 @@ export default function CrmAdmin() {
                           kind: 'fiat',
                           icon: Landmark,
                         })}
-                        {cryptoBalanceRows.length > 0 && renderBalanceSection({
-                          title: 'Crypto balances',
-                          description: 'Simpler view of token balances and current holdings.',
-                          rows: cryptoBalanceRows,
-                          kind: 'crypto',
-                          icon: Database,
-                        })}
+
                         {balanceRows.length === 0 ? (
                           <div className="border border-dashed border-[#6B0F14]/16 bg-white px-6 py-16 text-center shadow-[0_24px_60px_-48px_rgba(107,15,20,0.45)]">
                             <p className="text-lg font-semibold text-slate-900">No balances yet for this customer</p>
-                            <p className="mt-2 text-sm text-slate-500">Use the customer-wide status above, then add the first fiat or crypto balance.</p>
+                            <p className="mt-2 text-sm text-slate-500">Use the customer-wide status above, then add the first fiat balance.</p>
                             {!isAddingRecord ? (
                               <button
                                 type="button"

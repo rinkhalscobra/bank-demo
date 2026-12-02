@@ -20,9 +20,6 @@ registerTranslations({
 
     'dashboardBillPay.placeholders.billerName': 'e.g. Electric Company',
     'dashboardBillPay.placeholders.amount': '0.00',
-
-    'dashboardBillPay.methods.crypto.title': 'Crypto Payment',
-    'dashboardBillPay.methods.crypto.subtitle': 'Pay with cryptocurrency',
     'dashboardBillPay.methods.bank.title': 'Bank Payment',
     'dashboardBillPay.methods.bank.subtitle': 'Pay via bank account',
     'dashboardBillPay.methods.bank.short': 'Bank',
@@ -49,7 +46,6 @@ registerTranslations({
     'dashboardBillPay.history.title': 'Payment History',
     'dashboardBillPay.history.emptyTitle': 'No payment requests yet',
     'dashboardBillPay.history.emptySubtitle': 'Submit your first payment request above',
-    'dashboardBillPay.history.cryptoPayment': 'Crypto Payment',
     'dashboardBillPay.history.bankPayment': 'Bank Payment',
 
     'dashboardBillPay.bank.bankName': 'Bank Name',
@@ -57,17 +53,6 @@ registerTranslations({
     'dashboardBillPay.bank.iban': 'IBAN',
     'dashboardBillPay.bank.swiftBic': 'SWIFT / BIC Code',
     'dashboardBillPay.bank.ibanPlaceholder': 'e.g., CH93 0076 2011 6238 5295 7',
-
-    'dashboardBillPay.crypto.noWallets': 'No crypto wallets found. Please contact support.',
-    'dashboardBillPay.crypto.select': 'Select Cryptocurrency',
-    'dashboardBillPay.crypto.chooseWallet': 'Choose a wallet...',
-    'dashboardBillPay.crypto.walletAddress': 'Wallet Address',
-    'dashboardBillPay.crypto.copied': 'Copied',
-    'dashboardBillPay.crypto.copyAddress': 'Copy Address',
-    'dashboardBillPay.crypto.network': 'Network:',
-    'dashboardBillPay.crypto.sendOnly': 'Send only',
-    'dashboardBillPay.crypto.toAddress': 'to this address.',
-    'dashboardBillPay.crypto.assetWarning': 'Sending other assets may result in permanent loss.',
 
     'dashboardBillPay.messages.notAuthenticated': 'You must be signed in to submit a payment request.',
     'dashboardBillPay.messages.submissionError': 'The payment request could not be submitted. Please try again.',
@@ -88,9 +73,6 @@ registerTranslations({
 
     'dashboardBillPay.placeholders.billerName': 'ex. Compagnie d’électricité',
     'dashboardBillPay.placeholders.amount': '0.00',
-
-    'dashboardBillPay.methods.crypto.title': 'Paiement crypto',
-    'dashboardBillPay.methods.crypto.subtitle': 'Payer avec des cryptomonnaies',
     'dashboardBillPay.methods.bank.title': 'Paiement bancaire',
     'dashboardBillPay.methods.bank.subtitle': 'Payer via compte bancaire',
     'dashboardBillPay.methods.bank.short': 'Banque',
@@ -116,7 +98,6 @@ registerTranslations({
     'dashboardBillPay.history.title': 'Historique des paiements',
     'dashboardBillPay.history.emptyTitle': 'Aucune demande de paiement pour le moment',
     'dashboardBillPay.history.emptySubtitle': 'Soumettez votre première demande de paiement ci-dessus',
-    'dashboardBillPay.history.cryptoPayment': 'Paiement crypto',
     'dashboardBillPay.history.bankPayment': 'Paiement bancaire',
   },
 
@@ -135,9 +116,6 @@ registerTranslations({
 
     'dashboardBillPay.placeholders.billerName': 'z. B. Stromversorger',
     'dashboardBillPay.placeholders.amount': '0.00',
-
-    'dashboardBillPay.methods.crypto.title': 'Krypto-Zahlung',
-    'dashboardBillPay.methods.crypto.subtitle': 'Mit Kryptowährung bezahlen',
     'dashboardBillPay.methods.bank.title': 'Bankzahlung',
     'dashboardBillPay.methods.bank.subtitle': 'Per Bankkonto bezahlen',
     'dashboardBillPay.methods.bank.short': 'Bank',
@@ -163,7 +141,6 @@ registerTranslations({
     'dashboardBillPay.history.title': 'Zahlungsverlauf',
     'dashboardBillPay.history.emptyTitle': 'Noch keine Zahlungsanfragen',
     'dashboardBillPay.history.emptySubtitle': 'Reichen Sie oben Ihre erste Zahlungsanfrage ein',
-    'dashboardBillPay.history.cryptoPayment': 'Krypto-Zahlung',
     'dashboardBillPay.history.bankPayment': 'Bankzahlung',
   },
 
@@ -182,9 +159,6 @@ registerTranslations({
 
     'dashboardBillPay.placeholders.billerName': 'ej. Compañía eléctrica',
     'dashboardBillPay.placeholders.amount': '0.00',
-
-    'dashboardBillPay.methods.crypto.title': 'Pago con cripto',
-    'dashboardBillPay.methods.crypto.subtitle': 'Pagar con criptomoneda',
     'dashboardBillPay.methods.bank.title': 'Pago bancario',
     'dashboardBillPay.methods.bank.subtitle': 'Pagar mediante cuenta bancaria',
     'dashboardBillPay.methods.bank.short': 'Banco',
@@ -210,7 +184,6 @@ registerTranslations({
     'dashboardBillPay.history.title': 'Historial de pagos',
     'dashboardBillPay.history.emptyTitle': 'Aún no hay solicitudes de pago',
     'dashboardBillPay.history.emptySubtitle': 'Envía tu primera solicitud de pago arriba',
-    'dashboardBillPay.history.cryptoPayment': 'Pago con cripto',
     'dashboardBillPay.history.bankPayment': 'Pago bancario',
   },
 
@@ -229,9 +202,6 @@ registerTranslations({
 
     'dashboardBillPay.placeholders.billerName': 'es. Compagnia elettrica',
     'dashboardBillPay.placeholders.amount': '0.00',
-
-    'dashboardBillPay.methods.crypto.title': 'Pagamento crypto',
-    'dashboardBillPay.methods.crypto.subtitle': 'Paga con criptovaluta',
     'dashboardBillPay.methods.bank.title': 'Pagamento bancario',
     'dashboardBillPay.methods.bank.subtitle': 'Paga tramite conto bancario',
     'dashboardBillPay.methods.bank.short': 'Banca',
@@ -257,7 +227,6 @@ registerTranslations({
     'dashboardBillPay.history.title': 'Cronologia pagamenti',
     'dashboardBillPay.history.emptyTitle': 'Nessuna richiesta di pagamento ancora',
     'dashboardBillPay.history.emptySubtitle': 'Invia sopra la tua prima richiesta di pagamento',
-    'dashboardBillPay.history.cryptoPayment': 'Pagamento crypto',
     'dashboardBillPay.history.bankPayment': 'Pagamento bancario',
   },
 
@@ -276,9 +245,6 @@ registerTranslations({
 
     'dashboardBillPay.placeholders.billerName': 'π.χ. Εταιρεία ηλεκτρικού ρεύματος',
     'dashboardBillPay.placeholders.amount': '0.00',
-
-    'dashboardBillPay.methods.crypto.title': 'Πληρωμή με crypto',
-    'dashboardBillPay.methods.crypto.subtitle': 'Πληρωμή με κρυπτονόμισμα',
     'dashboardBillPay.methods.bank.title': 'Τραπεζική πληρωμή',
     'dashboardBillPay.methods.bank.subtitle': 'Πληρωμή μέσω τραπεζικού λογαριασμού',
     'dashboardBillPay.methods.bank.short': 'Τράπεζα',
@@ -304,7 +270,6 @@ registerTranslations({
     'dashboardBillPay.history.title': 'Ιστορικό πληρωμών',
     'dashboardBillPay.history.emptyTitle': 'Δεν υπάρχουν αιτήματα πληρωμής ακόμα',
     'dashboardBillPay.history.emptySubtitle': 'Υποβάλετε παραπάνω το πρώτο σας αίτημα πληρωμής',
-    'dashboardBillPay.history.cryptoPayment': 'Πληρωμή με crypto',
     'dashboardBillPay.history.bankPayment': 'Τραπεζική πληρωμή',
   },
 });

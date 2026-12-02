@@ -1,12 +1,12 @@
 export const es = {
-  'about.hero.badge': 'SOBRE BetaShares',
+  'about.hero.badge': 'SOBRE LLOYDS Bank',
   'about.hero.title1': 'Un Legado de ',
   'about.hero.title2': 'Excelencia Financiera',
-  'about.hero.desc': 'BetaShares ofrece servicios financieros seguros y transparentes que ayudan a personas, familias y empresas a gestionar sus finanzas con confianza.',
+  'about.hero.desc': 'LLOYDS Bank ofrece servicios financieros seguros y transparentes que ayudan a personas, familias y empresas a gestionar sus finanzas con confianza.',
 
   'about.story.badge': 'Nuestra Historia',
   'about.story.title': 'Construido sobre una Base de Confianza',
-  'about.story.p1': 'BetaShares se guía por una convicción sencilla: cada cliente merece servicios bancarios justos, transparentes y fiables. Nuestros equipos atienden a particulares y empresas con soluciones adaptadas.',
+  'about.story.p1': 'LLOYDS Bank se guía por una convicción sencilla: cada cliente merece servicios bancarios justos, transparentes y fiables. Nuestros equipos atienden a particulares y empresas con soluciones adaptadas.',
   'about.story.p2': 'Nuestro enfoque combina una gestión disciplinada del riesgo, crédito responsable y atención personalizada. Priorizamos la comunicación clara y las prácticas financieras sólidas.',
   'about.story.p3': 'Hoy combinamos principios bancarios probados con tecnolog\u00eda moderna para ofrecer una experiencia fluida que honra nuestra herencia mientras satisface las demandas de un panorama financiero en r\u00e1pida evoluci\u00f3n.',
   'about.story.stat': 'Confianza',
@@ -28,7 +28,7 @@ export const es = {
   'about.mission.v6.title': 'Responsabilidad',
   'about.mission.v6.desc': 'Nos mantenemos en los m\u00e1s altos est\u00e1ndares de responsabilidad fiduciaria y gobierno corporativo en cada decisi\u00f3n que tomamos.',
 
-  'about.stats.badge': 'BetaShares de un Vistazo',
+  'about.stats.badge': 'LLOYDS Bank de un Vistazo',
   'about.stats.title': 'Los N\u00fameros Hablan por S\u00ed Mismos',
   'about.stats.desc': 'D\u00e9cadas de crecimiento disciplinado y banca centrada en el cliente han construido una instituci\u00f3n que se encuentra entre las m\u00e1s confiables de la industria.',
   'about.stats.s1.value': '$48B+',
@@ -46,7 +46,7 @@ export const es = {
 
   'about.community.badge': 'Comunidad y Sostenibilidad',
   'about.community.title': 'Invertir en un Ma\u00f1ana Mejor',
-  'about.community.desc': 'BetaShares cree que el verdadero \u00e9xito va m\u00e1s all\u00e1 del balance. Estamos profundamente comprometidos a crear un impacto positivo y duradero en las comunidades que servimos a trav\u00e9s de inversiones estrat\u00e9gicas en educaci\u00f3n, vivienda, sostenibilidad e iniciativas filantr\u00f3picas.',
+  'about.community.desc': 'LLOYDS Bank cree que el verdadero \u00e9xito va m\u00e1s all\u00e1 del balance. Estamos profundamente comprometidos a crear un impacto positivo y duradero en las comunidades que servimos a trav\u00e9s de inversiones estrat\u00e9gicas en educaci\u00f3n, vivienda, sostenibilidad e iniciativas filantr\u00f3picas.',
   'about.community.i1.title': 'Vivienda Asequible',
   'about.community.i1.stat': '$320M',
   'about.community.i1.desc': 'Comprometidos con pr\u00e9stamos de desarrollo comunitario, ayudando a construir vivienda asequible en barrios desfavorecidos desde 2010.',
@@ -58,11 +58,11 @@ export const es = {
   'about.community.i3.desc': 'Neutralidad de carbono alcanzada en todas las operaciones en 2023. Comprometidos con energ\u00eda 100% renovable en todas las sucursales para 2027.',
   'about.community.i4.title': 'Donaciones Ben\u00e9ficas',
   'about.community.i4.stat': '$14M',
-  'about.community.i4.desc': 'Donados anualmente a trav\u00e9s de la Fundaci\u00f3n BetaShares para apoyar salud, educaci\u00f3n y ayuda humanitaria en todo el mundo.',
+  'about.community.i4.desc': 'Donados anualmente a trav\u00e9s de la Fundaci\u00f3n LLOYDS Bank para apoyar salud, educaci\u00f3n y ayuda humanitaria en todo el mundo.',
   'about.community.floatStat': '500+',
   'about.community.floatDesc': 'Eventos comunitarios organizados anualmente en todas las regiones',
 
-  'about.cta.title': '\u00bfListo para Experimentar la Diferencia BetaShares?',
+  'about.cta.title': '\u00bfListo para Experimentar la Diferencia LLOYDS Bank?',
   'about.cta.desc': 'Ya sea que est\u00e9 abriendo su primera cuenta, planificando su jubilaci\u00f3n o expandiendo su negocio globalmente, nuestro equipo de profesionales dedicados est\u00e1 aqu\u00ed para guiarlo en cada paso del camino.',
   'about.cta.btn1': 'Agendar una Consulta',
   'about.cta.btn2': 'Abrir una Cuenta',

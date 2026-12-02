@@ -1,11 +1,11 @@
-import { useCallback, useEffect, useState } from 'react';
-import { supabase } from '../lib/supabase';
+import { useCallback,useEffect,useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import {
-  isMissingIbanColumnError,
-  normalizeIbanRow,
-  toLegacyIbanPayload,
+isMissingIbanColumnError,
+normalizeIbanRow,
+toLegacyIbanPayload,
 } from '../lib/ibanCompatibility';
+import { supabase } from '../lib/supabase';
 
 export interface BillPayment {
   id: string;
@@ -16,9 +16,7 @@ export interface BillPayment {
   scheduled_date: string | null;
   is_recurring: boolean;
   recurring_frequency: string | null;
-  payment_method: 'bank' | 'crypto';
-  crypto_symbol: string;
-  crypto_wallet_address: string;
+  payment_method: 'bank';
   bank_name: string;
   bank_account_number: string;
   bank_iban: string;
@@ -42,6 +40,7 @@ export function useBillPayments() {
       .from('bill_payments')
       .select('*')
       .eq('user_id', user.id)
+      .eq('payment_method', 'bank')
       .order('created_at', { ascending: false });
     setPayments(((data as (BillPayment & { bank_routing_number?: string })[]) || []).map((row) =>
       normalizeIbanRow('bill_payments', row)
@@ -54,9 +53,7 @@ export function useBillPayments() {
     amount: number;
     isRecurring: boolean;
     recurringFrequency?: string;
-    paymentMethod: 'bank' | 'crypto';
-    cryptoSymbol?: string;
-    cryptoWalletAddress?: string;
+    paymentMethod: 'bank';
     bankName?: string;
     bankAccountNumber?: string;
     bankIban?: string;
@@ -71,8 +68,6 @@ export function useBillPayments() {
       is_recurring: params.isRecurring,
       recurring_frequency: params.recurringFrequency || null,
       payment_method: params.paymentMethod,
-      crypto_symbol: params.cryptoSymbol || '',
-      crypto_wallet_address: params.cryptoWalletAddress || '',
       bank_name: params.bankName || '',
       bank_account_number: params.bankAccountNumber || '',
       bank_iban: params.bankIban || '',

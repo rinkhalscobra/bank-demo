@@ -1,27 +1,27 @@
 import { BarChart3 } from 'lucide-react';
-import { WorkspacePage, WorkspaceHeader, WorkspacePanel, WorkspaceMetrics, WorkspaceStat, WorkspaceTabs } from '../../components/dashboard/workspace/Workspace';
-import '../../i18n/dashboardcards/translations';
-import { useMemo, useState } from 'react';
+import { useMemo,useState } from 'react';
+import { WorkspaceHeader,WorkspaceMetrics,WorkspacePage,WorkspacePanel,WorkspaceStat,WorkspaceTabs } from '../../components/dashboard/workspace/Workspace';
 import { useTransactions } from '../../hooks/useBankingData';
 import { useFiatBalances } from '../../hooks/useFiatBalances';
-import { useCryptoBalances } from '../../hooks/useCryptoBalances';
+import '../../i18n/dashboardcards/translations';
+
 import { useBalanceHistory } from '../../hooks/useBalanceHistory';
 import { useCards } from '../../hooks/useCards';
 import { useTransfers } from '../../hooks/useTransfers';
-import { useCryptoTransfers } from '../../hooks/useCryptoWallets';
-import { useBillPayments } from '../../hooks/useBillPayments';
-import { useLoans } from '../../hooks/useLoans';
-import { useCurrencyExchange } from '../../hooks/useCurrencyExchange';
-import { useTaxSummary } from '../../hooks/useTaxSummary';
+
 import BalanceHistoryChart from '../../components/dashboard/BalanceHistoryChart';
 import RestrictedBalanceReference from '../../components/dashboard/RestrictedBalanceReference';
 import { useLanguage } from '../../contexts/LanguageContext';
+import { useBillPayments } from '../../hooks/useBillPayments';
+import { useCurrencyExchange } from '../../hooks/useCurrencyExchange';
+import { useLoans } from '../../hooks/useLoans';
+import { useTaxSummary } from '../../hooks/useTaxSummary';
+import '../../i18n/dashboard-analytics/translations';
 import { isBalanceAvailable } from '../../lib/balanceStatus';
 import { getLocalizedRestrictedBalanceCountMessage } from '../../lib/balanceStatusI18n';
-import '../../i18n/dashboard-analytics/translations';
 
 const FIAT_USD: Record<string, number> = { USD: 1, EUR: 1.08, CAD: 0.74, CHF: 1.12 };
-const CRYPTO_USD: Record<string, number> = { BTC: 62000, ETH: 3400, SOL: 145, USDC: 1, USDT: 1 };
+
 
 export default function DashboardAnalytics() {
   const { t, language } = useLanguage();
@@ -31,11 +31,9 @@ export default function DashboardAnalytics() {
 
   const { transactions, loading } = useTransactions();
   const { fiatBalances } = useFiatBalances();
-  const { cryptoBalances } = useCryptoBalances();
   const { assetSeries, loading: historyLoading } = useBalanceHistory();
   const { cards } = useCards();
   const { transfers } = useTransfers();
-  const { transfers: cryptoTransfers } = useCryptoTransfers();
   const { payments: billPayments } = useBillPayments();
   const { loans } = useLoans();
   const { summary: taxSummary } = useTaxSummary();
@@ -54,35 +52,27 @@ export default function DashboardAnalytics() {
     () => fiatBalances.filter((balance) => isBalanceAvailable(balance.status)),
     [fiatBalances]
   );
-  const availableCryptoBalances = useMemo(
-    () => cryptoBalances.filter((balance) => isBalanceAvailable(balance.status)),
-    [cryptoBalances]
-  );
+
   const visibleAssetSymbols = useMemo(
-    () => new Set([...availableFiatBalances.map((balance) => balance.currency), ...availableCryptoBalances.map((balance) => balance.symbol)]),
-    [availableFiatBalances, availableCryptoBalances]
+    () => new Set(availableFiatBalances.map((balance) => balance.currency)),
+    [availableFiatBalances]
   );
   const visibleAssetSeries = useMemo(
     () => assetSeries.filter((series) => visibleAssetSymbols.has(series.symbol)),
     [assetSeries, visibleAssetSymbols]
   );
   const restrictedBalanceCount =
-    fiatBalances.filter((balance) => !isBalanceAvailable(balance.status)).length +
-    cryptoBalances.filter((balance) => !isBalanceAvailable(balance.status)).length;
+    fiatBalances.filter((balance) => !isBalanceAvailable(balance.status)).length;
 
   const fiatTotalUsd = availableFiatBalances.reduce((s, b) => s + b.balance * (FIAT_USD[b.currency] || 1), 0);
-  const cryptoTotalUsd = availableCryptoBalances.reduce((s, b) => s + b.balance * (CRYPTO_USD[b.symbol] || 1), 0);
-  const totalBalance = fiatTotalUsd + cryptoTotalUsd;
+  const totalBalance = fiatTotalUsd;
   const fiatPct = totalBalance > 0 ? (fiatTotalUsd / totalBalance) * 100 : 0;
-  const cryptoPct = totalBalance > 0 ? (cryptoTotalUsd / totalBalance) * 100 : 0;
 
   const activeCards = cards.filter((c) => c.status === 'active' || c.status === 'approved').length;
   const frozenCards = cards.filter((c) => c.status === 'frozen').length;
 
   const bankTransferVolume = transfers.reduce((s, t) => s + t.amount, 0);
   const bankTransferPending = transfers.filter((t) => ['pending', 'processing'].includes(t.status)).length;
-  const cryptoTransferVolume = cryptoTransfers.reduce((s, t) => s + t.amount, 0);
-  const cryptoTransferPending = cryptoTransfers.filter((t) => ['pending', 'processing'].includes(t.status)).length;
 
   const billsCompleted = billPayments.filter((b) => b.status === 'completed');
   const billsPending = billPayments.filter((b) => b.status === 'pending');
@@ -113,8 +103,6 @@ export default function DashboardAnalytics() {
     transfers: [
       {label:t('dashboard.transfers.bankTransfers'), value:transfers.length, detail:t('dashboard.transfers.totalVolume').replace('{amount}',formatUsd(bankTransferVolume))},
       {label:t('dashboard.transfers.pending').replace('{count}',String(bankTransferPending)),value:bankTransferPending},
-      {label:t('dashboard.transfers.cryptoTransfers'),value:cryptoTransfers.length,detail:t('dashboard.transfers.unitsMoved').replace('{amount}',formatNumber(cryptoTransferVolume,4))},
-      {label:t('dashboard.transfers.pending').replace('{count}',String(cryptoTransferPending)),value:cryptoTransferPending},
       {label:t('dashboard.transfers.currencyExchanges'),value:exchanges.length,detail:t('dashboard.transfers.exchanged').replace('{amount}',formatUsd(exchangeVolume))}
     ],
     cards: [
@@ -152,7 +140,7 @@ export default function DashboardAnalytics() {
           {getLocalizedRestrictedBalanceCountMessage(t, 'analytics', restrictedBalanceCount)}
         </div>
       ) : null}
-      <RestrictedBalanceReference t={t} fiatBalances={fiatBalances} cryptoBalances={cryptoBalances} />
+      <RestrictedBalanceReference t={t} fiatBalances={fiatBalances} />
       <div className="workspace-analytics-grid">
         <div className="workspace-panel workspace-embedded-panel"><BalanceHistoryChart assetSeries={visibleAssetSeries} /></div>
         <WorkspacePanel title={t('dashboard.assetAllocation.title')} description={t('dashboard.assetAllocation.subtitle')}>
@@ -161,13 +149,8 @@ export default function DashboardAnalytics() {
             <div><dt>{t('dashboard.assetAllocation.fiatCurrencies')}</dt><dd>{formatUsd(fiatTotalUsd)} <small className="text-slate-500">({formatNumber(fiatPct)}%)</small></dd></div>
           </dl>
           <div className="workspace-progress"><span style={{width: `${fiatPct}%`}} /></div>
-          <dl className="workspace-definition">
-            <div><dt>{t('dashboard.assetAllocation.cryptoAssets')}</dt><dd>{formatUsd(cryptoTotalUsd)} <small className="text-slate-500">({formatNumber(cryptoPct)}%)</small></dd></div>
-          </dl>
-          <div className="workspace-progress"><span style={{width: `${cryptoPct}%`}} /></div>
           <dl className="workspace-definition mt-4">
             {availableFiatBalances.map((balance) => <div key={balance.id}><dt>{balance.currency}</dt><dd>{new Intl.NumberFormat(language,{style:'currency',currency:balance.currency}).format(balance.balance)}</dd></div>)}
-            {availableCryptoBalances.filter((balance) => balance.balance > 0).map((balance) => <div key={balance.id}><dt>{balance.symbol}</dt><dd>{formatNumber(balance.balance, 4)} {balance.symbol}</dd></div>)}
           </dl>
         </WorkspacePanel>
       </div>

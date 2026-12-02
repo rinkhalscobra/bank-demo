@@ -2,8 +2,8 @@ import '../i18n/balance-status/translations';
 import { normalizeBalanceStatus } from './balanceStatus';
 
 type Translate = (key: string) => string;
-type RestrictionScope = 'overview' | 'analytics' | 'deposits' | 'exchangeFiat' | 'exchangeCrypto';
-type RestrictionMessageKey = 'transfers' | 'depositActionBlocked' | 'needTwoFiat';
+type RestrictionScope = 'overview' | 'analytics';
+
 
 export function getLocalizedBalanceStatusLabel(t: Translate, value: unknown) {
   const status = normalizeBalanceStatus(value);
@@ -37,8 +37,4 @@ export function getLocalizedRestrictedBalanceCountMessage(
 ) {
   const plurality = count === 1 ? 'one' : 'many';
   return t(`balanceStatus.restrictions.${scope}.${plurality}`).replace('{count}', String(count));
-}
-
-export function getLocalizedBalanceRestrictionMessage(t: Translate, key: RestrictionMessageKey) {
-  return t(`balanceStatus.restrictions.${key}`);
 }

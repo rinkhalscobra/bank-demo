@@ -14,7 +14,8 @@
     "check:metadata": "node scripts/check-site-metadata.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit -p tsconfig.app.json"
+    "typecheck": "tsc --noEmit -p tsconfig.app.json",
+    "check:fiat-only": "node scripts/check-fiat-only.mjs"
   },
   "dependencies": {
     "@noble/hashes": "^2.3.0",
@@ -27,6 +28,7 @@
     "react-router-dom": "^7.13.1"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
     "@eslint/js": "^9.9.1",
     "@types/qrcode": "^1.5.6",
     "@types/react": "^18.3.5",
