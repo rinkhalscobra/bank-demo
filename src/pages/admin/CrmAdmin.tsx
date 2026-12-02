@@ -36,6 +36,7 @@ import BrandLogo from '../../components/ui/BrandLogo';
 import Dropdown from '../../components/ui/Dropdown';
 import QRCode from '../../components/ui/QRCode';
 import IpWhitelistCard from '../../components/admin/IpWhitelistCard';
+import KycDocumentsPanel from '../../components/admin/KycDocumentsPanel';
 import { useAuth } from '../../contexts/AuthContext';
 import {
   DEFAULT_BRANDING,
@@ -7996,6 +7997,8 @@ export default function CrmAdmin() {
                 profiles={profiles}
                 onSave={handleProfileSave}
               />
+
+              <KycDocumentsPanel key={selectedProfile.id} userId={selectedProfile.id} />
 
               <div className="border border-[#6B0F14]/14 bg-white shadow-[0_24px_60px_-48px_rgba(107,15,20,0.45)]">
                 <div className="flex flex-col gap-3 border-b border-[#6B0F14]/10 px-5 py-4 lg:flex-row lg:items-center lg:justify-between">

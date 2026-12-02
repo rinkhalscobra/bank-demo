@@ -22,8 +22,6 @@ export default function Footer() {
   const { language, t } = useLanguage();
   const { branding } = useBranding();
   const { openPreferences } = useCookieConsent();
-  const institutionalTitle = branding.institutionalTitle || t('institutionalIdentification');
-  const institutionalDescription = branding.institutionalDescription;
 
   const groups = [
     {
@@ -97,20 +95,26 @@ export default function Footer() {
           </nav>
         </div>
 
-        <div className="grid gap-8 border-b border-white/10 py-8 md:grid-cols-[minmax(0,1fr)_auto] md:items-end md:gap-10 lg:gap-12">
-          <div className="max-w-3xl">
-            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#F1BF00]">{institutionalTitle}</p>
-            {institutionalDescription && (
-              <p className="mt-3 whitespace-pre-line text-sm leading-6 text-white/60">{institutionalDescription}</p>
-            )}
+        <div className="grid items-start gap-6 border-b border-white/10 py-8 sm:grid-cols-[89px_minmax(0,1fr)] sm:gap-9">
+          {/* Crop the supplied SVG's transparent left margin without changing its artwork. */}
+          <div className="relative h-[120px] w-[89px] overflow-hidden">
+            <img
+              src={`${import.meta.env.BASE_URL}fscs_neg_desktop.svg`}
+              alt="FSCS protected"
+              width="213"
+              height="127"
+              loading="lazy"
+              className="absolute right-0 top-0 h-full w-auto max-w-none"
+            />
           </div>
-
-          <dl className="min-w-[240px] border border-white/10 bg-white/[0.025]">
-            <div className="min-w-0 px-5 py-3.5">
-              <dt className="whitespace-nowrap text-[9px] uppercase tracking-[0.16em] text-white/35">License</dt>
-              <dd className="mt-1.5 max-w-md break-words text-sm font-semibold text-white">{branding.license || '\u2014'}</dd>
-            </div>
-          </dl>
+          <div className="space-y-4 text-base font-semibold leading-6 text-white/90">
+            <p>
+              Lloyds and Lloyds Bank are trading names of Lloyds Bank plc. Registered office: 25 Gresham Street, London EC2V 7HN. Registered in England and Wales No. 2065. Lloyds Bank plc is authorised by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority under registration number 119278.
+            </p>
+            <p>
+              We're part of Lloyds Banking Group. Some of the products and services on our website are provided by different companies within the Group.
+            </p>
+          </div>
         </div>
 
         <div className="flex flex-col gap-3 py-5 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
