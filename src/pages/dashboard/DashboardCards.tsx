@@ -1,3 +1,4 @@
+import { DEFAULT_ACCOUNT_CURRENCY } from '../../lib/currencyDefaults';
 import { WorkspacePage, WorkspaceHeader, WorkspacePanel, WorkspaceMetrics, WorkspaceStat, WorkspaceEmpty } from '../../components/dashboard/workspace/Workspace';
 import { useState } from 'react';
 import WorkspaceDropdown from '../../components/dashboard/workspace/WorkspaceDropdown';
@@ -73,7 +74,7 @@ const INITIAL_FORM: CardApplication = {
   phoneNumber: '',
   employmentStatus: 'employed',
   annualIncome: 0,
-  currency: 'USD',
+  currency: DEFAULT_ACCOUNT_CURRENCY,
   purpose: 'everyday',
   dailyLimit: 5000,
   monthlyLimit: 25000,

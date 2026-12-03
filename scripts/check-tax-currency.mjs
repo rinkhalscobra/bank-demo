@@ -14,10 +14,14 @@ function moduleUrl(file) {
   modules.set(file, url);
   return url;
 }
-const { formatTaxCurrency, getTaxCurrency } = await import(moduleUrl('src/lib/taxCurrency.ts'));
+const { formatTaxCurrency, getTaxCurrency, normalizeTaxCurrency } = await import(moduleUrl('src/lib/taxCurrency.ts'));
 const { loadTaxSummary } = await import(moduleUrl('src/lib/taxSummary.ts'));
 const id = index => `00000000-0000-0000-0000-${String(index).padStart(12, '0')}`;
 const customer = id(3);
+assert.equal(getTaxCurrency([]), 'EUR');
+assert.equal(getTaxCurrency([{ currency: 'invalid' }]), 'EUR');
+assert.equal(normalizeTaxCurrency(null), 'EUR');
+assert.equal(getTaxCurrency([{ currency: 'USD' }]), 'USD', 'Keep an existing saved dollar denomination');
 
 for (const currency of ['EUR', 'GBP', 'JPY', 'KWD', 'CHF', 'PLN', 'INR', 'AUD', 'CAD', 'ZZZ']) {
   assert.equal(formatTaxCurrency(500.123, currency, 'en-US'), new Intl.NumberFormat('en-US', { style: 'currency', currency }).format(500.123));
@@ -111,5 +115,31 @@ await assert.rejects(db.query('SELECT * FROM set_tax_summary_card($1,$2,$3,$4)',
 await db.exec('RESET ROLE');
 await db.exec(migration);
 assert.equal((await db.query(`SELECT currency FROM tax_summary_cards WHERE user_id='${customer}' LIMIT 1`)).rows[0].currency, 'GBP');
+// New signup and omitted-currency defaults are EUR; stored accounts stay intact.
+await db.exec(`
+  ALTER TABLE profiles ADD COLUMN full_name text, ADD COLUMN email text;
+  CREATE TABLE auth.users(id uuid PRIMARY KEY, email text, raw_user_meta_data jsonb DEFAULT '{}');
+  CREATE TABLE fiat_balances(id uuid PRIMARY KEY DEFAULT gen_random_uuid(), user_id uuid REFERENCES profiles(id), currency text DEFAULT 'USD', balance numeric DEFAULT 0, display_order integer DEFAULT 0);
+  CREATE TABLE cards(id uuid PRIMARY KEY DEFAULT gen_random_uuid(), currency text DEFAULT 'USD');
+  CREATE TABLE crypto_deposits(id uuid PRIMARY KEY DEFAULT gen_random_uuid(), fiat_currency text DEFAULT 'USD');
+  INSERT INTO fiat_balances(user_id,currency,balance,display_order) VALUES ('${customer}','USD',123,7);
+`);
+const euroMigration = fs.readFileSync('supabase/migrations/20261203130000_default_new_accounts_to_eur.sql', 'utf8');
+await db.exec(euroMigration);
+await db.exec('CREATE TRIGGER on_auth_user_created AFTER INSERT ON auth.users FOR EACH ROW EXECUTE FUNCTION public.handle_new_user()');
+await db.query('INSERT INTO auth.users(id,email,raw_user_meta_data) VALUES ($1,$2,$3)', [id(5), 'euro@example.test', {full_name:'Euro Customer'}]);
+rows = (await db.query('SELECT currency,balance,display_order FROM fiat_balances WHERE user_id=$1 ORDER BY display_order', [id(5)])).rows;
+assert.deepEqual(rows.map(row=>[row.currency,Number(row.balance),row.display_order]), [['EUR',0,0],['USD',0,1],['CAD',0,2]]);
+assert.equal((await db.query('SELECT full_name FROM profiles WHERE id=$1',[id(5)])).rows[0].full_name,'Euro Customer');
+await db.query('INSERT INTO tax_summary_cards(user_id,status) VALUES ($1,$2)', [id(5),'pending']);
+await db.query('INSERT INTO taxes(user_id,status) VALUES ($1,$2)', [id(5),'pending']);
+for (const table of ['tax_summary_cards','taxes']) assert.equal((await db.query(`SELECT currency FROM ${table} WHERE user_id=$1`,[id(5)])).rows[0].currency,'EUR');
+assert.equal((await db.query('INSERT INTO fiat_balances(user_id) VALUES ($1) RETURNING currency',[id(5)])).rows[0].currency,'EUR');
+assert.equal((await db.query('INSERT INTO cards DEFAULT VALUES RETURNING currency')).rows[0].currency,'EUR');
+assert.equal((await db.query('INSERT INTO crypto_deposits DEFAULT VALUES RETURNING fiat_currency')).rows[0].fiat_currency,'EUR');
+await db.exec(euroMigration);
+const existing = (await db.query('SELECT currency,balance,display_order FROM fiat_balances WHERE user_id=$1',[customer])).rows[0];
+assert.deepEqual([existing.currency,Number(existing.balance),existing.display_order],['USD',123,7]);
+assert.equal((await db.query('SELECT currency FROM tax_summary_cards WHERE user_id=$1 LIMIT 1',[customer])).rows[0].currency,'GBP');
 await db.close();
 console.log('Tax currency checks passed: arbitrary ISO codes, decimal precision, legacy fallback, access errors, atomic CRM saves, preserved amounts/notes, and customer isolation.');

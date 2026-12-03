@@ -1,4 +1,6 @@
-export const DEFAULT_TAX_CURRENCY = 'USD';
+import { DEFAULT_ACCOUNT_CURRENCY } from './currencyDefaults';
+
+export const DEFAULT_TAX_CURRENCY = DEFAULT_ACCOUNT_CURRENCY;
 
 export function normalizeTaxCurrency(value: unknown) {
   const currency = String(value || DEFAULT_TAX_CURRENCY).trim().toUpperCase();

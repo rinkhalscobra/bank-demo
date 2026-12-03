@@ -114,8 +114,9 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
     <div className="dashboard-shell fixed inset-0 flex min-h-0 overflow-hidden bg-[#f7f7f5] text-[#171717]">
       <aside className="dashboard-sidebar relative hidden w-[276px] shrink-0 flex-col border-r border-[#F1BF00]/30 bg-[#6B0F14] text-white lg:flex">
         <div className="absolute inset-x-0 top-0 h-1 bg-[#F1BF00]" aria-hidden="true" />
-        <Link to="/dashboard" className="dashboard-sidebar__brand flex h-24 items-center justify-center border-b border-white/10 px-6 pt-1">
-          <BrandLogo src={branding.navbarLogoUrl} alt={branding.brandName} className="w-auto max-w-full object-contain" style={{ height: branding.logoSize }} />
+        <Link to="/dashboard" aria-label={branding.brandName} className="dashboard-sidebar__brand flex h-24 items-center justify-center gap-3 border-b border-white/10 px-6 pt-1">
+          <BrandLogo src={branding.navbarLogoUrl} alt="" className="max-h-16 w-auto max-w-20 shrink-0 object-contain" style={{ height: branding.logoSize }} />
+          <span className="whitespace-nowrap text-2xl font-semibold tracking-tight text-white">{branding.brandName}</span>
         </Link>
 
         <nav className="dashboard-navigation scrollbar-hide flex-1 overflow-y-auto px-4 py-6">

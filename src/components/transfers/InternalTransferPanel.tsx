@@ -1,3 +1,4 @@
+import { DEFAULT_ACCOUNT_CURRENCY } from '../../lib/currencyDefaults';
 import { useState } from 'react';
 import { ArrowRightLeft, CheckCircle2, AlertCircle } from 'lucide-react';
 import type { FiatBalance } from '../../hooks/useFiatBalances';
@@ -33,9 +34,9 @@ export default function InternalTransferPanel({
   const actionableBalances = fiatBalances.filter((balance) => isBalanceAvailable(balance.status));
   const restrictedCount = fiatBalances.length - actionableBalances.length;
 
-  const [sourceCurrency, setSourceCurrency] = useState(actionableBalances[0]?.currency || 'USD');
+  const [sourceCurrency, setSourceCurrency] = useState(actionableBalances[0]?.currency || DEFAULT_ACCOUNT_CURRENCY);
   const [targetCurrency, setTargetCurrency] = useState(
-    actionableBalances.length > 1 ? actionableBalances[1].currency : actionableBalances[0]?.currency || 'USD'
+    actionableBalances.length > 1 ? actionableBalances[1].currency : actionableBalances[0]?.currency || DEFAULT_ACCOUNT_CURRENCY
   );
   const [amount, setAmount] = useState('');
   const [description, setDescription] = useState('');

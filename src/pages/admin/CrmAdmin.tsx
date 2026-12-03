@@ -1,3 +1,4 @@
+import { DEFAULT_ACCOUNT_CURRENCY } from '../../lib/currencyDefaults';
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
@@ -1221,7 +1222,7 @@ function buildCreateTemplate(table: TableConfig, userId: string, sampleRow?: Adm
         status: 'completed',
       }
     : table.name === 'crypto_deposits'
-    ? { user_id: userId, symbol: '', crypto_name: '', amount: 0, status: 'pending', wallet_id: null, fiat_currency: 'USD', fiat_amount: null }
+    ? { user_id: userId, symbol: '', crypto_name: '', amount: 0, status: 'pending', wallet_id: null, fiat_currency: DEFAULT_ACCOUNT_CURRENCY, fiat_amount: null }
     : (table.name === 'crypto_wallets'
     ? {
         user_id: userId,
@@ -3929,7 +3930,7 @@ function TaxAdminAmountCard({
                 type="text"
                 value={currencyInput}
                 maxLength={3}
-                placeholder="USD"
+                placeholder={DEFAULT_ACCOUNT_CURRENCY}
                 onChange={(event) => setCurrencyInput(event.target.value.toUpperCase())}
                 className="w-full rounded-xl border border-[#6B0F14]/14 bg-white px-4 py-3 text-sm uppercase text-slate-900 outline-none transition-all focus:border-[#6B0F14]/35 focus:ring-2 focus:ring-[#6B0F14]/15"
               />
@@ -4032,7 +4033,7 @@ function BalanceCreateCard({
             ]}
             onChange={(value) => {
               const kind = value as BalanceDraft['kind'];
-              onChange({ kind, code: ('USD'), name: '' });
+              onChange({ kind, code: DEFAULT_ACCOUNT_CURRENCY, name: '' });
             }}
           />
         </label>
@@ -4042,7 +4043,7 @@ function BalanceCreateCard({
           <input
             value={draft.code}
             onChange={(event) => onChange({ code: event.target.value.toUpperCase() })}
-            placeholder={('USD')}
+            placeholder={DEFAULT_ACCOUNT_CURRENCY}
             className="w-full rounded-xl border border-[#6B0F14]/14 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition-all focus:border-[#6B0F14]/35 focus:ring-2 focus:ring-[#6B0F14]/15"
           />
           <span className="block text-xs leading-5 text-slate-500">
@@ -4890,7 +4891,7 @@ export default function CrmAdmin() {
   ]);
   const [newBalanceDraft, setNewBalanceDraft] = useState<BalanceDraft>({
     kind: 'fiat',
-    code: 'USD',
+    code: DEFAULT_ACCOUNT_CURRENCY,
     name: '',
     balance: '0',
     status: 'available',
@@ -5333,7 +5334,7 @@ export default function CrmAdmin() {
   useEffect(() => {
     setNewBalanceDraft({
       kind: 'fiat',
-      code: 'USD',
+      code: DEFAULT_ACCOUNT_CURRENCY,
       name: '',
       balance: '0',
       status: 'available',
@@ -5649,7 +5650,7 @@ export default function CrmAdmin() {
   function resetNewBalanceDraft() {
     setNewBalanceDraft({
       kind: 'fiat',
-      code: 'USD',
+      code: DEFAULT_ACCOUNT_CURRENCY,
       name: '',
       balance: '0',
       status: balanceCreateStatus,
