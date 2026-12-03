@@ -7,7 +7,7 @@ export const lt = {
   "cookies.banner.manage": "Tvarkyti pasirinkimus",
   "cookies.banner.policyLink": "Privatumo politika",
   "cookies.modal.title": "Slapukų nuostatos",
-  "cookies.modal.description": "Pasirinkite, kaip LLOYDS Bank gali naudoti pasirenkamus slapukus ir panašias technologijas šiame įrenginyje. Šiuos pasirinkimus galite bet kada atnaujinti poraštėje.",
+  "cookies.modal.description": "Pasirinkite, kaip Norton gali naudoti pasirenkamus slapukus ir panašias technologijas šiame įrenginyje. Šiuos pasirinkimus galite bet kada atnaujinti poraštėje.",
   "cookies.modal.lastUpdated": "Sutikimo standartas atnaujintas 2026 m. birželio 13 d",
   "cookies.modal.close": "Uždaryti nuostatas",
   "cookies.modal.save": "Išsaugoti pasirinkimus",

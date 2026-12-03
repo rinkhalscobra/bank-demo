@@ -1,9 +1,9 @@
 {
-  "name": "LLOYDS Bank",
-  "short_name": "LLOYDS Bank",
+  "name": "Norton",
+  "short_name": "Norton",
   "icons": [
-    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "/android-chrome-192x192.png?v=norton-20261203", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png?v=norton-20261203", "sizes": "512x512", "type": "image/png" }
   ],
   "start_url": "/",
   "scope": "/",

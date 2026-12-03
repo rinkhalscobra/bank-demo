@@ -6,7 +6,7 @@ const BRANDING_ROW_ID = 'default';
 const BRANDING_CACHE_KEY = 'site-branding:settings';
 const BRANDING_REMOTE_DISABLED_KEY = 'site-branding:remote-disabled';
 const LEGACY_BRAND_WORD = 'BetaShares';
-const LEGACY_BRAND_NAME = /^(?:VTB(?:\s+Capital)?|BetaShares|Bankera|Banking)$/i;
+const LEGACY_BRAND_NAME = /^(?:Lloyds?(?:\s+Bank(?:\s+plc)?)?|VTB(?:\s+Capital)?|BetaShares|Bankera|Banking)$/i;
 const FALLBACK_LOGO_MAX_WIDTH = 1600;
 const FALLBACK_LOGO_MAX_HEIGHT = 600;
 const FALLBACK_LOGO_QUALITY = 0.88;
@@ -22,7 +22,7 @@ export const SITE_PALETTES = [
   { id: 'royal', name: 'Royal', primary: '#5543A5', dark: '#392D78', accent: '#D9B95B', surface: '#F8F7FC', description: 'Indigo and champagne' },
   { id: 'slate', name: 'Slate', primary: '#3D596D', dark: '#273D4C', accent: '#D08B54', surface: '#F7F9FA', description: 'Blue gray and copper' },
   { id: 'cobalt', name: 'Cobalt', primary: '#2457A7', dark: '#142D54', accent: '#B8D7FA', surface: '#F4F8FE', description: 'Crisp blue and soft sky' },
-  { id: 'lagoon', name: 'Lagoon', primary: '#006A4D', dark: '#003D2D', accent: '#A3DDCE', surface: '#F3FAF6', description: 'Lloyds green and fresh mint' },
+  { id: 'lagoon', name: 'Lagoon', primary: '#006A4D', dark: '#003D2D', accent: '#A3DDCE', surface: '#F3FAF6', description: 'Evergreen and fresh mint' },
   { id: 'plum', name: 'Plum', primary: '#75406D', dark: '#3B2038', accent: '#D9B6E2', surface: '#FBF7FC', description: 'Rich plum and soft lilac' },
   { id: 'graphite', name: 'Graphite', primary: '#3F4652', dark: '#20252D', accent: '#C5CBD4', surface: '#F5F6F8', description: 'Charcoal and brushed silver' },
   { id: 'terracotta', name: 'Terracotta', primary: '#934A32', dark: '#4E281E', accent: '#EFC0A4', surface: '#FCF7F3', description: 'Warm clay and pale apricot' },
@@ -132,17 +132,17 @@ type BrandingContextType = {
 };
 
 export const DEFAULT_BRANDING: BrandingSettings = {
-  brandName: 'LLOYDS Bank',
-  brandKeyword: 'LLOYDS Bank',
-  navbarLogoUrl: '/lloyds-bank.svg',
-  footerLogoUrl: '/lloyds-bank.svg',
+  brandName: 'Norton',
+  brandKeyword: 'Norton',
+  navbarLogoUrl: '/norton.svg',
+  footerLogoUrl: '/norton.svg',
   logoSize: 64,
-  faviconIcoUrl: '/favicon.ico',
-  favicon16Url: '/favicon-16x16.png',
-  favicon32Url: '/favicon-32x32.png',
-  appleTouchIconUrl: '/apple-touch-icon.png',
-  favicon192Url: '/android-chrome-192x192.png',
-  favicon512Url: '/android-chrome-512x512.png',
+  faviconIcoUrl: '/favicon.ico?v=norton-20261203',
+  favicon16Url: '/favicon-16x16.png?v=norton-20261203',
+  favicon32Url: '/favicon-32x32.png?v=norton-20261203',
+  appleTouchIconUrl: '/apple-touch-icon.png?v=norton-20261203',
+  favicon192Url: '/android-chrome-192x192.png?v=norton-20261203',
+  favicon512Url: '/android-chrome-512x512.png?v=norton-20261203',
   regulatoryRegion: 'EU',
   license: '',
   institutionalTitle: '',
@@ -192,21 +192,30 @@ function cleanHttpUrl(value: unknown, fallback: string) {
 
 function normalizeBranding(value: Partial<BrandingSettings> | BrandingRow | null | undefined): BrandingSettings {
   const savedName = 'brandName' in (value || {}) ? (value as Partial<BrandingSettings>).brandName : (value as BrandingRow | null | undefined)?.brand_name;
-  // Old database rows and browser caches must adopt the new name and artwork together.
-  const legacyBrand = typeof savedName === 'string' && LEGACY_BRAND_NAME.test(savedName.trim());
+  const savedKeyword = 'brandKeyword' in (value || {}) ? (value as Partial<BrandingSettings>).brandKeyword : (value as BrandingRow | null | undefined)?.brand_keyword;
+  // Retire old names without discarding custom assets saved in CRM.
+  const legacyBrand = (typeof savedName === 'string' && LEGACY_BRAND_NAME.test(savedName.trim()))
+    || (typeof savedKeyword === 'string' && LEGACY_BRAND_NAME.test(savedKeyword.trim()));
   const source = { ...value };
   if (legacyBrand) {
     Object.assign(source, {
       brandKeyword: DEFAULT_BRANDING.brandKeyword,
-      navbarLogoUrl: DEFAULT_BRANDING.navbarLogoUrl,
-      footerLogoUrl: DEFAULT_BRANDING.footerLogoUrl,
       faviconIcoUrl: DEFAULT_BRANDING.faviconIcoUrl,
       favicon16Url: DEFAULT_BRANDING.favicon16Url,
       favicon32Url: DEFAULT_BRANDING.favicon32Url,
       appleTouchIconUrl: DEFAULT_BRANDING.appleTouchIconUrl,
       favicon192Url: DEFAULT_BRANDING.favicon192Url,
       favicon512Url: DEFAULT_BRANDING.favicon512Url,
+      license: DEFAULT_BRANDING.license,
+      institutionalTitle: DEFAULT_BRANDING.institutionalTitle,
+      institutionalDescription: DEFAULT_BRANDING.institutionalDescription,
     });
+  }
+  for (const [camel, snake] of [['navbarLogoUrl', 'navbar_logo_url'], ['footerLogoUrl', 'footer_logo_url']] as const) {
+    const logo = camel in source ? (source as Partial<BrandingSettings>)[camel] : (source as BrandingRow)[snake];
+    if (typeof logo === 'string' && /(?:^|\/)(?:lloyds-bank|vtb-capital|bankera)\.svg(?:[?#].*)?$/i.test(logo)) {
+      Object.assign(source, { [camel]: DEFAULT_BRANDING[camel] });
+    }
   }
   value = source;
   return {
@@ -278,7 +287,7 @@ export function applyBrandingToText(value: string, branding: BrandingSettings = 
   const replacement = branding.brandKeyword.trim() || DEFAULT_BRANDING.brandKeyword;
   if (!value || replacement === LEGACY_BRAND_WORD) return value;
 
-  return value.replace(/\b(?:LLOYDS Bank|BetaShares|Bankera|VTB(?:\s+Capital)?)\b/gi, () => replacement);
+  return value.replace(/\b(?:Norton|Lloyds?(?:\s+Bank)?|BetaShares|Bankera|VTB(?:\s+Capital)?)\b/gi, () => replacement);
 }
 
 export function getBrandReferencePrefix(branding: BrandingSettings) {
@@ -659,8 +668,8 @@ function updateHeadLink(rel: string, sizes: string, href: string, type?: string)
 
 function BrandingBootstrapScreen() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#f7f9f8]" aria-busy="true" aria-label="Loading site settings">
-      <div className="h-9 w-9 animate-spin rounded-full border-2 border-slate-200 border-t-[#006446]" />
+    <div className="flex min-h-screen items-center justify-center bg-[var(--palette-surface)]" aria-busy="true" aria-label="Loading site settings">
+      <div className="h-9 w-9 animate-spin rounded-full border-2 border-[var(--theme-primary-border)] border-t-[var(--palette-primary)]" />
     </div>
   );
 }
@@ -835,8 +844,6 @@ export function BrandingProvider({ children }: { children: ReactNode }) {
   }, [refreshBranding]);
 
   useLayoutEffect(() => {
-    if (!initialized) return undefined;
-
     const palette = SITE_PALETTES.find((option) => option.id === branding.palette) || SITE_PALETTES[0];
     document.documentElement.style.setProperty('--palette-primary', palette.primary);
     document.documentElement.style.setProperty('--palette-primary-dark', palette.dark);
@@ -846,6 +853,8 @@ export function BrandingProvider({ children }: { children: ReactNode }) {
     // Tailwind utilities used by every application surface, including routes
     // that are not wrapped in the public-site or dashboard-shell containers.
     document.documentElement.dataset.sitePalette = palette.id;
+
+    if (!initialized) return undefined;
 
     updateSiteMetadata(branding.brandName);
     document.head.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content', palette.primary);

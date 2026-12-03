@@ -34,11 +34,11 @@ globalThis.document = {
 };
 
 const { updateSiteMetadata } = await importTypeScript(fs.readFileSync('src/lib/siteMetadata.ts', 'utf8'));
-for (const name of ['LLOYDS Bank', 'Ocean Finance', 'North & South <Bank>', '']) {
+for (const name of ['Norton', 'Ocean Finance', 'North & South <Bank>', '']) {
   updateSiteMetadata(name);
-  assert.equal(document.title, name || 'LLOYDS Bank');
+  assert.equal(document.title, name || 'Norton');
   for (const meta of tags) {
-    assert.ok(meta.attrs.content.toLowerCase().includes((name || 'LLOYDS Bank').toLowerCase()), `Missing brand in ${JSON.stringify(meta.attrs)}`);
+    assert.ok(meta.attrs.content.toLowerCase().includes((name || 'Norton').toLowerCase()), `Missing brand in ${JSON.stringify(meta.attrs)}`);
     assert.doesNotMatch(meta.attrs.content, /betashares|Old site title/i);
   }
 }
@@ -59,28 +59,44 @@ const branding = await importTypeScript(`${declarations.join('\n')}\nexport { cl
 assert.doesNotMatch(JSON.stringify(branding.DEFAULT_BRANDING), /betashares/i);
 assert.equal(branding.cleanBrandText(' BetaShares ', 'Banking'), 'Banking');
 assert.equal(branding.cleanBrandText('Ocean Finance', 'Banking'), 'Ocean Finance');
-for (const name of ['VTB Capital', 'vtb capital', 'VTB', 'BetaShares', 'Bankera', ' bankera ', 'Banking']) {
-  assert.equal(branding.cleanBrandText(name, 'LLOYDS Bank'), 'LLOYDS Bank');
+for (const name of ['LLOYDS Bank', 'lloyds', 'Lloyd', 'Lloyds Bank plc', 'VTB Capital', 'vtb capital', 'VTB', 'BetaShares', 'Bankera', ' bankera ', 'Banking']) {
+  assert.equal(branding.cleanBrandText(name, 'Norton'), 'Norton');
 }
-assert.equal(branding.applyBrandingToText('VTB Capital / VTB / BETASHARES / LLOYDS Bank'), 'LLOYDS Bank / LLOYDS Bank / LLOYDS Bank / LLOYDS Bank');
+assert.equal(branding.applyBrandingToText('VTB Capital / VTB / BETASHARES / Norton'), 'Norton / Norton / Norton / Norton');
 assert.equal(branding.applyBrandingToText('Why BetaShares', { brandKeyword: 'Bankera' }), 'Why Bankera');
-assert.equal(branding.applyBrandingToText('Why BetaShares'), 'Why LLOYDS Bank');
+assert.equal(branding.applyBrandingToText('Why BetaShares'), 'Why Norton');
 for (const saved of [
-  { brandName: 'Bankera', brandKeyword: 'Bankera', navbarLogoUrl: 'data:image/png;base64,OLD', institutionalDescription: 'Welcome to Bankera' },
-  { brand_name: 'Bankera', brand_keyword: 'Bankera', navbar_logo_url: '/old-logo.png', institutional_description: 'Welcome to Bankera' },
-  { brandName: 'VTB Capital', brandKeyword: 'VTB', navbarLogoUrl: 'data:image/png;base64,OLD', institutionalDescription: 'Welcome to VTB Capital' },
-  { brand_name: 'VTB Capital', brand_keyword: 'VTB', navbar_logo_url: '/old-logo.png', institutional_description: 'Welcome to VTB Capital' },
+  { brandName: 'LLOYDS Bank', brandKeyword: 'LLOYDS Bank', navbarLogoUrl: '/lloyds-bank.svg', institutionalDescription: 'Previous company details' },
+  { brand_name: 'LLOYDS Bank', brand_keyword: 'LLOYDS Bank', navbar_logo_url: '/lloyds-bank.svg', institutional_description: 'Previous company details' },
+  { brandName: 'Norton', brandKeyword: 'LLOYDS Bank', navbarLogoUrl: '/lloyds-bank.svg' },
+  { brandName: 'Bankera', brandKeyword: 'Bankera', navbarLogoUrl: '/bankera.svg', institutionalDescription: 'Welcome to Bankera' },
+  { brand_name: 'Bankera', brand_keyword: 'Bankera', navbar_logo_url: '/bankera.svg', institutional_description: 'Welcome to Bankera' },
+  { brandName: 'VTB Capital', brandKeyword: 'VTB', navbarLogoUrl: '/vtb-capital.svg', institutionalDescription: 'Welcome to VTB Capital' },
+  { brand_name: 'VTB Capital', brand_keyword: 'VTB', navbar_logo_url: '/vtb-capital.svg', institutional_description: 'Welcome to VTB Capital' },
 ]) {
   const normalized = branding.normalizeBranding(saved);
-  assert.equal(normalized.brandName, 'LLOYDS Bank');
-  assert.equal(normalized.brandKeyword, 'LLOYDS Bank');
-  assert.equal(normalized.navbarLogoUrl, '/lloyds-bank.svg');
-  assert.equal(normalized.institutionalDescription, 'Welcome to LLOYDS Bank');
+  assert.equal(normalized.brandName, 'Norton');
+  assert.equal(normalized.brandKeyword, 'Norton');
+  assert.equal(normalized.navbarLogoUrl, '/norton.svg');
+  assert.equal(normalized.institutionalDescription, '');
+  assert.doesNotMatch(JSON.stringify(normalized), /lloyd/i);
   updateSiteMetadata(normalized.brandName);
-  assert.equal(document.title, 'LLOYDS Bank', 'Saved legacy branding must not restore the old tab title');
+  assert.equal(document.title, 'Norton', 'Saved legacy branding must not restore the old tab title');
+}
+// Renaming must preserve the customer's explicitly configured logo.
+for (const name of ['Norton', 'LLOYDS Bank', 'Bankera', 'VTB Capital']) {
+  for (const logo of ['/custom-brand.svg', 'https://assets.example.test/custom-logo.png', 'data:image/svg+xml;base64,CUSTOM']) {
+    assert.equal(branding.normalizeBranding({ brandName: name, navbarLogoUrl: logo }).navbarLogoUrl, logo);
+    assert.equal(branding.normalizeBranding({ brand_name: name, navbar_logo_url: logo }).navbarLogoUrl, logo);
+    assert.equal(branding.normalizeBranding({ brandName: name, footerLogoUrl: logo }).footerLogoUrl, logo);
+  }
 }
 const manifest = JSON.parse(fs.readFileSync('public/site.webmanifest', 'utf8'));
-assert.equal(manifest.name, 'LLOYDS Bank');
-assert.match(fs.readFileSync('index.html', 'utf8'), /<title>LLOYDS Bank<\/title>/);
+assert.equal(manifest.name, 'Norton');
+assert.match(fs.readFileSync('index.html', 'utf8'), /<title>Norton<\/title>/);
+assert.equal(branding.applyBrandingToText('Welcome to LLOYDS Bank and Lloyds'), 'Welcome to Norton and Norton');
+for (const file of ['index.html', 'public/site.webmanifest', 'src/components/Footer.tsx', 'src/lib/siteMetadata.ts']) {
+  assert.doesNotMatch(fs.readFileSync(file, 'utf8'), /lloyd/i, `${file}: obsolete website name`);
+}
 delete globalThis.document;
 console.log('Metadata checks passed: static cleanup, CRM brand changes, missing/duplicate tags, legacy fallback.');

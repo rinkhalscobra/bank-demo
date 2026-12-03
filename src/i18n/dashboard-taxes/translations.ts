@@ -9,6 +9,8 @@ registerTranslations({
     'dashboardTaxes.notes.title': 'Tax Information',
     'dashboardTaxes.notes.subtitle': 'Details and instructions for your tax obligations.',
     'dashboardTaxes.notes.updated': 'Updated',
+    'dashboardTaxes.actions.refresh': "Refresh taxes",
+    'dashboardTaxes.messages.loadError': "Could not load the saved tax amounts and currency. Refresh to try again.",
     'dashboardTaxes.title': 'Taxes',
     'dashboardTaxes.subtitle': 'Track and manage your tax obligations',
 
@@ -57,6 +59,8 @@ registerTranslations({
     'dashboardTaxes.notes.title': 'Informations fiscales',
     'dashboardTaxes.notes.subtitle': 'Informations et instructions concernant vos obligations fiscales.',
     'dashboardTaxes.notes.updated': 'Mis à jour le',
+    'dashboardTaxes.actions.refresh': "Actualiser les impôts",
+    'dashboardTaxes.messages.loadError': "Impossible de charger les montants et la devise enregistrés. Actualisez pour réessayer.",
     'dashboardTaxes.title': 'Impôts',
     'dashboardTaxes.subtitle': 'Suivez et gérez vos obligations fiscales',
 
@@ -105,6 +109,8 @@ registerTranslations({
     'dashboardTaxes.notes.title': 'Steuerinformationen',
     'dashboardTaxes.notes.subtitle': 'Informationen und Hinweise zu Ihren steuerlichen Pflichten.',
     'dashboardTaxes.notes.updated': 'Aktualisiert am',
+    'dashboardTaxes.actions.refresh': "Steuern aktualisieren",
+    'dashboardTaxes.messages.loadError': "Die gespeicherten Steuerbeträge und die Währung konnten nicht geladen werden. Bitte aktualisieren.",
     'dashboardTaxes.title': 'Steuern',
     'dashboardTaxes.subtitle': 'Verfolgen und verwalten Sie Ihre Steuerpflichten',
 
@@ -153,6 +159,8 @@ registerTranslations({
     'dashboardTaxes.notes.title': 'Información fiscal',
     'dashboardTaxes.notes.subtitle': 'Detalles e instrucciones sobre tus obligaciones fiscales.',
     'dashboardTaxes.notes.updated': 'Actualizado el',
+    'dashboardTaxes.actions.refresh': "Actualizar impuestos",
+    'dashboardTaxes.messages.loadError': "No se pudieron cargar los importes y la divisa guardados. Actualiza para intentarlo de nuevo.",
     'dashboardTaxes.title': 'Impuestos',
     'dashboardTaxes.subtitle': 'Controla y administra tus obligaciones fiscales',
 
@@ -201,6 +209,8 @@ registerTranslations({
     'dashboardTaxes.notes.title': 'Informazioni fiscali',
     'dashboardTaxes.notes.subtitle': 'Dettagli e indicazioni sui tuoi obblighi fiscali.',
     'dashboardTaxes.notes.updated': 'Aggiornato il',
+    'dashboardTaxes.actions.refresh': "Aggiorna imposte",
+    'dashboardTaxes.messages.loadError': "Impossibile caricare gli importi e la valuta salvati. Aggiorna per riprovare.",
     'dashboardTaxes.title': 'Tasse',
     'dashboardTaxes.subtitle': 'Monitora e gestisci i tuoi obblighi fiscali',
 
@@ -249,6 +259,8 @@ registerTranslations({
     'dashboardTaxes.notes.title': 'Φορολογικές πληροφορίες',
     'dashboardTaxes.notes.subtitle': 'Πληροφορίες και οδηγίες για τις φορολογικές σας υποχρεώσεις.',
     'dashboardTaxes.notes.updated': 'Ενημερώθηκε',
+    'dashboardTaxes.actions.refresh': "Ανανέωση φόρων",
+    'dashboardTaxes.messages.loadError': "Δεν ήταν δυνατή η φόρτωση των αποθηκευμένων ποσών και του νομίσματος. Ανανεώστε για νέα προσπάθεια.",
     'dashboardTaxes.title': 'Φόροι',
     'dashboardTaxes.subtitle': 'Παρακολουθήστε και διαχειριστείτε τις φορολογικές σας υποχρεώσεις',
 

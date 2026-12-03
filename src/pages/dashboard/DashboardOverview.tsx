@@ -113,7 +113,7 @@ export default function DashboardOverview() {
   const { fiatBalances, loading: fiatLoading } = useFiatBalances();
   const { transactions, loading: txLoading } = useTransactions();
   const { transfers: bankTransfers, loading: bankTransfersLoading } = useTransfers();
-  const { summary: taxSummary, currency: taxCurrency, loading: taxLoading } = useTaxSummary();
+  const { summary: taxSummary, currency: taxCurrency, loading: taxLoading, error: taxError } = useTaxSummary();
   const { t, language } = useLanguage();
   const [showBalances, setShowBalances] = useState(true);
   const [ibanCopied, setIbanCopied] = useState(false);
@@ -336,7 +336,7 @@ export default function DashboardOverview() {
               {taxItems.map((item) => (
                 <div key={item.key}>
                   <dt><item.icon size={16} aria-hidden="true" />{t(`dashboardOverview.tax.${item.key}`)}</dt>
-                  <dd>{showBalances ? formatTaxCurrency(item.amount, taxCurrency, currentLocale) : '••••'}</dd>
+                  <dd>{showBalances ? taxError ? '--' : formatTaxCurrency(item.amount, taxCurrency, currentLocale) : '••••'}</dd>
                 </div>
               ))}
             </dl>

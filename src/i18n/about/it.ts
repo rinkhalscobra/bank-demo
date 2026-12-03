@@ -1,12 +1,12 @@
 export const it = {
-  'about.hero.badge': 'CHI SIAMO - LLOYDS Bank',
+  'about.hero.badge': 'CHI SIAMO - Norton',
   'about.hero.title1': 'Un\u2019Eredit\u00e0 di ',
   'about.hero.title2': 'Eccellenza Finanziaria',
-  'about.hero.desc': 'LLOYDS Bank offre servizi finanziari sicuri e trasparenti che aiutano persone, famiglie e imprese a gestire le proprie finanze con fiducia.',
+  'about.hero.desc': 'Norton offre servizi finanziari sicuri e trasparenti che aiutano persone, famiglie e imprese a gestire le proprie finanze con fiducia.',
 
   'about.story.badge': 'La Nostra Storia',
   'about.story.title': 'Costruita su Fondamenta di Fiducia',
-  'about.story.p1': 'LLOYDS Bank segue una convinzione semplice: ogni cliente merita servizi bancari equi, trasparenti e affidabili. I nostri team assistono privati e imprese con soluzioni adatte alle loro esigenze.',
+  'about.story.p1': 'Norton segue una convinzione semplice: ogni cliente merita servizi bancari equi, trasparenti e affidabili. I nostri team assistono privati e imprese con soluzioni adatte alle loro esigenze.',
   'about.story.p2': 'Il nostro approccio unisce gestione disciplinata del rischio, credito responsabile e servizio attento. Privilegiamo una comunicazione chiara e solide pratiche finanziarie.',
   'about.story.p3': 'Oggi combiniamo principi bancari collaudati con tecnologia moderna per offrire un\u2019esperienza fluida che onora il nostro patrimonio rispondendo alle esigenze di un panorama finanziario in rapida evoluzione.',
   'about.story.stat': 'Fiducia',
@@ -28,7 +28,7 @@ export const it = {
   'about.mission.v6.title': 'Responsabilit\u00e0',
   'about.mission.v6.desc': 'Ci atteniamo ai pi\u00f9 alti standard di responsabilit\u00e0 fiduciaria e governance aziendale in ogni decisione che prendiamo.',
 
-  'about.stats.badge': 'LLOYDS Bank in Sintesi',
+  'about.stats.badge': 'Norton in Sintesi',
   'about.stats.title': 'I Numeri Parlano da Soli',
   'about.stats.desc': 'Decenni di crescita disciplinata e attivit\u00e0 bancaria incentrata sul cliente hanno costruito un\u2019istituzione tra le pi\u00f9 affidabili del settore.',
   'about.stats.s1.value': '$48 Mld+',
@@ -46,7 +46,7 @@ export const it = {
 
   'about.community.badge': 'Comunit\u00e0 e Sostenibilit\u00e0',
   'about.community.title': 'Investire in un Domani Migliore',
-  'about.community.desc': 'LLOYDS Bank crede che il vero successo vada oltre il bilancio. Siamo profondamente impegnati a creare un impatto positivo e duraturo nelle comunit\u00e0 che serviamo attraverso investimenti strategici in istruzione, edilizia abitativa, sostenibilit\u00e0 e iniziative filantropiche.',
+  'about.community.desc': 'Norton crede che il vero successo vada oltre il bilancio. Siamo profondamente impegnati a creare un impatto positivo e duraturo nelle comunit\u00e0 che serviamo attraverso investimenti strategici in istruzione, edilizia abitativa, sostenibilit\u00e0 e iniziative filantropiche.',
   'about.community.i1.title': 'Edilizia Popolare',
   'about.community.i1.stat': '$320M',
   'about.community.i1.desc': 'Impegnati nei prestiti per lo sviluppo comunitario, contribuendo a costruire alloggi accessibili nei quartieri svantaggiati dal 2010.',
@@ -58,11 +58,11 @@ export const it = {
   'about.community.i3.desc': 'Neutralit\u00e0 carbonica raggiunta in tutte le operazioni nel 2023. Obiettivo 100% energia rinnovabile in tutte le filiali entro il 2027.',
   'about.community.i4.title': 'Donazioni Benefiche',
   'about.community.i4.stat': '$14M',
-  'about.community.i4.desc': 'Donati annualmente attraverso la Fondazione LLOYDS Bank per supportare sanit\u00e0, istruzione e soccorso in caso di calamit\u00e0 in tutto il mondo.',
+  'about.community.i4.desc': 'Donati annualmente attraverso la Fondazione Norton per supportare sanit\u00e0, istruzione e soccorso in caso di calamit\u00e0 in tutto il mondo.',
   'about.community.floatStat': '500+',
   'about.community.floatDesc': 'Eventi comunitari ospitati ogni anno in tutte le regioni',
 
-  'about.cta.title': 'Pronti a Scoprire la Differenza LLOYDS Bank?',
+  'about.cta.title': 'Pronti a Scoprire la Differenza Norton?',
   'about.cta.desc': 'Che stiate aprendo il vostro primo conto, pianificando la pensione o espandendo la vostra attivit\u00e0 a livello globale, il nostro team di professionisti dedicati \u00e8 qui per guidarvi in ogni fase.',
   'about.cta.btn1': 'Prenota una Consulenza',
   'about.cta.btn2': 'Apri un Conto',

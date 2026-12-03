@@ -48,18 +48,18 @@ function Toggle({
       aria-label={label}
       disabled={disabled}
       onClick={onChange}
-      className={`relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border transition-all duration-200 ${
+      className={`relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--palette-primary)] focus-visible:ring-offset-2 ${
         checked
-          ? 'border-[#AA151B] bg-[#AA151B]'
+          ? 'border-[var(--palette-primary)] bg-[var(--palette-primary)]'
           : 'border-surface-300 bg-surface-200'
       } ${disabled ? 'cursor-not-allowed opacity-70' : 'hover:shadow-sm'}`}
     >
       <span
         className={`inline-flex h-5 w-5 items-center justify-center rounded-full bg-white shadow-sm transition-transform duration-200 ${
-          checked ? 'tranneutral-x-5' : 'tranneutral-x-1'
+          checked ? 'translate-x-5' : 'translate-x-1'
         }`}
       >
-        {checked && <Check className="h-3 w-3 text-[#AA151B]" />}
+        {checked && <Check className="h-3 w-3 text-[var(--palette-primary)]" />}
       </span>
     </button>
   );
@@ -107,15 +107,15 @@ export default function CookieConsent() {
     <>
       {isBannerVisible && (
         <div className="fixed inset-x-0 bottom-0 z-[60] p-4 sm:p-6">
-          <div className="mx-auto max-w-6xl overflow-hidden rounded-2xl border border-[#AA151B]/15 bg-white shadow-[0_24px_80px_rgba(24,28,40,0.18)]">
+          <div className="mx-auto max-w-6xl overflow-hidden rounded-2xl border border-[var(--theme-primary-border)] bg-white shadow-[0_24px_80px_rgba(24,28,40,0.18)]">
             <div className="grid gap-5 p-5 lg:grid-cols-[1fr,auto] lg:items-end lg:p-6">
               <div className="flex gap-4">
-                <div className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#AA151B]/10 text-[#AA151B] sm:flex">
+                <div className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[var(--theme-primary-soft)] text-[var(--palette-primary)] sm:flex">
                   <Cookie className="h-6 w-6" />
                 </div>
 
                 <div className="min-w-0">
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#AA151B]">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--palette-primary)]">
                     {t('cookies.banner.kicker')}
                   </p>
                   <h2 className="mt-1 text-lg font-semibold text-surface-950">
@@ -125,7 +125,7 @@ export default function CookieConsent() {
                     {t('cookies.banner.description')}{' '}
                     <Link
                       to="/privacy-policy"
-                      className="font-semibold text-[#AA151B] underline-offset-4 hover:underline"
+                      className="font-semibold text-[var(--palette-primary)] underline-offset-4 hover:underline"
                     >
                       {t('cookies.banner.policyLink')}
                     </Link>
@@ -137,7 +137,7 @@ export default function CookieConsent() {
                 <button
                   type="button"
                   onClick={openPreferences}
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-surface-200 bg-white px-4 py-3 text-sm font-semibold text-surface-800 transition-all duration-200 hover:border-[#AA151B]/30 hover:bg-[#AA151B]/[0.04] hover:text-[#AA151B]"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--theme-primary-border)] bg-white px-4 py-3 text-sm font-semibold text-surface-800 transition-all duration-200 hover:border-[var(--palette-primary)] hover:bg-[var(--theme-primary-soft)] hover:text-[var(--palette-primary)]"
                 >
                   <SlidersHorizontal className="h-4 w-4" />
                   {t('cookies.banner.manage')}
@@ -145,7 +145,7 @@ export default function CookieConsent() {
                 <button
                   type="button"
                   onClick={handleRejectOptional}
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-surface-200 bg-surface-50 px-4 py-3 text-sm font-semibold text-surface-800 transition-all duration-200 hover:border-surface-300 hover:bg-surface-100"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--theme-primary-border)] bg-surface-50 px-4 py-3 text-sm font-semibold text-surface-800 transition-all duration-200 hover:border-surface-300 hover:bg-[var(--palette-surface)]"
                 >
                   <X className="h-4 w-4" />
                   {t('cookies.banner.rejectOptional')}
@@ -153,7 +153,7 @@ export default function CookieConsent() {
                 <button
                   type="button"
                   onClick={acceptAll}
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#AA151B] px-4 py-3 text-sm font-semibold text-white shadow-md transition-all duration-200 hover:bg-[#8C1118] hover:shadow-lg hover:shadow-[#AA151B]/20"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--palette-primary)] px-4 py-3 text-sm font-semibold text-white shadow-md transition-all duration-200 hover:bg-[var(--palette-primary-dark)] hover:shadow-lg hover:shadow-[color-mix(in_srgb,var(--palette-primary)_20%,transparent)]"
                 >
                   <Check className="h-4 w-4" />
                   {t('cookies.banner.acceptAll')}
@@ -172,10 +172,10 @@ export default function CookieConsent() {
             aria-labelledby="cookie-preferences-title"
             className="mx-auto max-w-4xl overflow-hidden rounded-2xl bg-white shadow-[0_28px_90px_rgba(0,0,0,0.28)]"
           >
-            <div className="border-b border-surface-200 px-5 py-5 sm:px-7">
+            <div className="border-b border-[var(--theme-primary-border)] px-5 py-5 sm:px-7">
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#AA151B]">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--palette-primary)]">
                     {t('cookies.banner.kicker')}
                   </p>
                   <h2
@@ -190,7 +190,7 @@ export default function CookieConsent() {
                   type="button"
                   onClick={closePreferences}
                   aria-label={t('cookies.modal.close')}
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-xl text-surface-500 transition-all duration-200 hover:bg-surface-100 hover:text-surface-900"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-xl text-surface-500 transition-all duration-200 hover:bg-[var(--palette-surface)] hover:text-surface-900"
                 >
                   <X className="h-5 w-5" />
                 </button>
@@ -205,7 +205,7 @@ export default function CookieConsent() {
             </div>
 
             <div className="px-5 py-5 sm:px-7">
-              <div className="divide-y divide-surface-200 overflow-hidden rounded-2xl border border-surface-200">
+              <div className="divide-y divide-[var(--theme-primary-border)] overflow-hidden rounded-2xl border border-[var(--theme-primary-border)]">
                 {categories.map((category) => {
                   const Icon = category.icon;
                   const checked = draftPreferences[category.key];
@@ -219,7 +219,7 @@ export default function CookieConsent() {
                     <section key={category.key} className="bg-white p-4 sm:p-5">
                       <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                         <div className="flex gap-4">
-                          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#AA151B]/10 text-[#AA151B]">
+                          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[var(--theme-primary-soft)] text-[var(--palette-primary)]">
                             <Icon className="h-5 w-5" />
                           </div>
 
@@ -228,7 +228,7 @@ export default function CookieConsent() {
                               <h3 className="text-base font-semibold text-surface-950">
                                 {t(`cookies.category.${category.key}.title`)}
                               </h3>
-                              <span className="rounded-full bg-surface-100 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-surface-600">
+                              <span className="rounded-full bg-[var(--palette-surface)] px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-surface-600">
                                 {statusLabel}
                               </span>
                             </div>
@@ -266,11 +266,11 @@ export default function CookieConsent() {
               </div>
             </div>
 
-            <div className="flex flex-col gap-2 border-t border-surface-200 bg-surface-50 px-5 py-5 sm:flex-row sm:justify-end sm:px-7">
+            <div className="flex flex-col gap-2 border-t border-[var(--theme-primary-border)] bg-[var(--palette-surface)] px-5 py-5 sm:flex-row sm:justify-end sm:px-7">
               <button
                 type="button"
                 onClick={handleRejectOptional}
-                className="inline-flex items-center justify-center gap-2 rounded-xl border border-surface-200 bg-white px-4 py-3 text-sm font-semibold text-surface-800 transition-all duration-200 hover:border-surface-300 hover:bg-surface-100"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--theme-primary-border)] bg-white px-4 py-3 text-sm font-semibold text-surface-800 transition-all duration-200 hover:border-surface-300 hover:bg-[var(--palette-surface)]"
               >
                 <X className="h-4 w-4" />
                 {t('cookies.modal.rejectOptional')}
@@ -278,7 +278,7 @@ export default function CookieConsent() {
               <button
                 type="button"
                 onClick={acceptAll}
-                className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#AA151B]/20 bg-white px-4 py-3 text-sm font-semibold text-[#AA151B] transition-all duration-200 hover:bg-[#AA151B]/[0.06]"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--theme-primary-border)] bg-white px-4 py-3 text-sm font-semibold text-[var(--palette-primary)] transition-all duration-200 hover:bg-[var(--theme-primary-soft)]"
               >
                 <Check className="h-4 w-4" />
                 {t('cookies.modal.acceptAll')}
@@ -286,7 +286,7 @@ export default function CookieConsent() {
               <button
                 type="button"
                 onClick={handleSave}
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#AA151B] px-5 py-3 text-sm font-semibold text-white shadow-md transition-all duration-200 hover:bg-[#8C1118] hover:shadow-lg hover:shadow-[#AA151B]/20"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--palette-primary)] px-5 py-3 text-sm font-semibold text-white shadow-md transition-all duration-200 hover:bg-[var(--palette-primary-dark)] hover:shadow-lg hover:shadow-[color-mix(in_srgb,var(--palette-primary)_20%,transparent)]"
               >
                 <SlidersHorizontal className="h-4 w-4" />
                 {t('cookies.modal.save')}

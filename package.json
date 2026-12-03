@@ -16,7 +16,8 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.app.json",
     "check:fiat-only": "node scripts/check-fiat-only.mjs",
-    "check:kyc-documents": "node scripts/check-kyc-documents.mjs"
+    "check:kyc-documents": "node scripts/check-kyc-documents.mjs",
+    "check:tax-currency": "node scripts/check-tax-currency.mjs"
   },
   "dependencies": {
     "@noble/hashes": "^2.3.0",

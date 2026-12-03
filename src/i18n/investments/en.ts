@@ -54,7 +54,7 @@ export const en = {
   'inv.vehicles.alts.title': 'Alternative Investments',
   'inv.vehicles.alts.desc': 'Private equity, real estate investment trusts, commodities, and hedge fund strategies for qualified investors seeking non-correlated returns and portfolio diversification.',
 
-  'inv.why.badge': 'Why LLOYDS Bank',
+  'inv.why.badge': 'Why Norton',
   'inv.why.imageAlt': 'Investment team reviewing portfolio performance',
   'inv.why.title': 'Why Invest With Us?',
   'inv.why.fiduciary.title': 'Fiduciary Commitment',
@@ -68,9 +68,9 @@ export const en = {
   'inv.why.cta1': 'Open Account',
   'inv.why.cta2': 'Contact Advisor',
 
-  'inv.disclaimer1': 'Investment products and services are offered through LLOYDS Bank Wealth Management. Investment products are not FDIC insured, not bank guaranteed, and may lose value.',
+  'inv.disclaimer1': 'Investment products and services are offered through Norton Wealth Management. Investment products are not FDIC insured, not bank guaranteed, and may lose value.',
   'inv.disclaimer2': 'Past performance is not indicative of future results. All investing involves risk, including the potential loss of principal. Please consult with a qualified financial advisor before making investment decisions.',
-  'inv.disclaimer3': 'LLOYDS Bank Wealth Management is a registered investment advisor. Securities offered through LLOYDS Bank Securities, member FINRA/SIPC.',
+  'inv.disclaimer3': 'Norton Wealth Management is a registered investment advisor. Securities offered through Norton Securities, member FINRA/SIPC.',
 
   'inv.philosophy.badge': 'Our Approach',
   'inv.philosophy.imageAlt': 'Financial advisor discussing portfolio strategy with a client',
@@ -139,7 +139,7 @@ export const en = {
   'inv.testimonials.t2.text': 'When I received a significant equity payout, I needed sophisticated tax planning and diversification. The wealth advisory team created a multi-year strategy that reduced my tax burden by over 40% while building a diversified portfolio across asset classes.',
   'inv.testimonials.t3.name': 'Margaret Okonkwo',
   'inv.testimonials.t3.role': 'Business Owner',
-  'inv.testimonials.t3.text': 'As a business owner, my personal and company finances are deeply intertwined. LLOYDS Bank understood that complexity and built an integrated wealth strategy that addresses both. Their proactive communication during market downturns has been invaluable.',
+  'inv.testimonials.t3.text': 'As a business owner, my personal and company finances are deeply intertwined. Norton understood that complexity and built an integrated wealth strategy that addresses both. Their proactive communication during market downturns has been invaluable.',
 
   'inv.faq.badge': 'Common Questions',
   'inv.faq.title': 'Investment FAQs',

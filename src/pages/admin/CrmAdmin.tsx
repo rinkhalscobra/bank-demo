@@ -70,9 +70,9 @@ import {
   type TaxStatus,
 } from '../../lib/taxStatus';
 import {
-  DEFAULT_TAX_CURRENCY,
   formatTaxCurrency,
   normalizeTaxCurrency,
+  getTaxCurrency,
 } from '../../lib/taxCurrency';
 
 type KycStatus = 'pending' | 'submitted' | 'approved' | 'rejected';
@@ -1129,9 +1129,8 @@ function buildTaxSummaryCardUpsertRows(
 ) {
   const amounts = new Map<TaxStatus, number>();
 
-  rows.forEach((row) => {
-    amounts.set(normalizeTaxStatus(row.status), getNumericTaxAmount(row.amount));
-  });
+  const totals = summarizeTaxAmounts(rows.map(row => 'amount_owed' in row ? row : normalizeTaxSummaryCardRow(row))).totals;
+  TAX_STATUS_OPTIONS.forEach(({ value }) => amounts.set(value, totals[value]));
 
   return TAX_STATUS_OPTIONS.map(({ value: status }) => ({
     user_id: userId,
@@ -2902,11 +2901,11 @@ function BrandingSettingsCard({
             <div className="mt-4 space-y-3 text-sm">
               <div className="rounded-2xl bg-slate-50 px-4 py-3">
                 <p className="text-xs text-slate-500">Website label</p>
-                <p className="mt-1 font-semibold text-slate-900">{applyBrandingToText('Why LLOYDS Bank', previewBranding)}</p>
+                <p className="mt-1 font-semibold text-slate-900">{applyBrandingToText('Why Norton', previewBranding)}</p>
               </div>
               <div className="rounded-2xl bg-slate-50 px-4 py-3">
                 <p className="text-xs text-slate-500">Legal text</p>
-                <p className="mt-1 font-semibold text-slate-900">{applyBrandingToText('LLOYDS Bank Wealth Management', previewBranding)}</p>
+                <p className="mt-1 font-semibold text-slate-900">{applyBrandingToText('Norton Wealth Management', previewBranding)}</p>
               </div>
               <div className="rounded-2xl bg-slate-50 px-4 py-3">
                 <p className="text-xs text-slate-500">Invoice prefix</p>
@@ -5144,7 +5143,7 @@ export default function CrmAdmin() {
   const walletRows = useMemo(() => buildWalletRows(tableData), [tableData]);
   const exchangeHistoryRows = useMemo(() => buildExchangeHistoryRows(tableData), [tableData]);
   const taxRows = useMemo(() => {
-    if (tableErrors[TAX_SUMMARY_CARDS_TABLE_NAME] === null) {
+    if (tableErrors[TAX_SUMMARY_CARDS_TABLE_NAME] === null && tableData[TAX_SUMMARY_CARDS_TABLE_NAME]?.length) {
       return (tableData[TAX_SUMMARY_CARDS_TABLE_NAME] || []).map(normalizeTaxSummaryCardRow);
     }
 
@@ -6855,7 +6854,7 @@ export default function CrmAdmin() {
       return;
     }
 
-    const tableName = tableErrors[TAX_SUMMARY_CARDS_TABLE_NAME] === null ? TAX_SUMMARY_CARDS_TABLE_NAME : 'taxes';
+    const tableName = tableErrors[TAX_SUMMARY_CARDS_TABLE_NAME] === null && ((tableData[TAX_SUMMARY_CARDS_TABLE_NAME] || []).length || !taxRows.length) ? TAX_SUMMARY_CARDS_TABLE_NAME : 'taxes';
     const rows = tableData[tableName] || [];
     const payload = {
       notes: normalizedNotes,
@@ -6908,6 +6907,16 @@ export default function CrmAdmin() {
 
     if (tableErrors[TAX_SUMMARY_CARDS_TABLE_NAME] === null) {
       const normalizedCurrency = normalizeTaxCurrency(currency);
+      if (!(tableData[TAX_SUMMARY_CARDS_TABLE_NAME] || []).length && taxRows.length) {
+        const initial = await supabase.from(TAX_SUMMARY_CARDS_TABLE_NAME)
+          .upsert(buildTaxSummaryCardUpsertRows(taxRows, selectedUserId, status, normalizedAmount, normalizedCurrency)
+            .map(row => ({ ...row, notes: row.status === 'pending' ? getTaxNotes(taxRows)[0]?.notes || '' : '' })), { onConflict: 'user_id,status' });
+        if (initial.error) {
+          setNotice({ kind: 'error', message: initial.error.message });
+          setSavingRecordId(null);
+          return;
+        }
+      }
       let { data, error } = await supabase.rpc('set_tax_summary_card', {
         target_user_id: selectedUserId,
         target_status: status,
@@ -6923,7 +6932,7 @@ export default function CrmAdmin() {
           .from(TAX_SUMMARY_CARDS_TABLE_NAME)
           .upsert(
             buildTaxSummaryCardUpsertRows(
-              tableData[TAX_SUMMARY_CARDS_TABLE_NAME] || [],
+              taxRows,
               selectedUserId,
               status,
               normalizedAmount,
@@ -6955,13 +6964,22 @@ export default function CrmAdmin() {
       return;
     }
 
+    const normalizedCurrency = normalizeTaxCurrency(currency);
+    const currencySave = await supabase.from('taxes').update({ currency: normalizedCurrency }).eq('user_id', selectedUserId).select();
+    if (currencySave.error) {
+      setNotice({ kind: 'error', message: 'Could not save the tax currency. Apply the tax currency database update, then try again.' });
+      setSavingRecordId(null);
+      return;
+    }
+    setTableData(previous => ({ ...previous, taxes: currencySave.data as AdminRow[] }));
+
     const rowsForStatus = taxRows.filter((row) => normalizeTaxStatus(row.status) === status);
     const [primaryRow, ...duplicateRows] = rowsForStatus;
 
     if (primaryRow) {
       const { data, error } = await supabase
         .from('taxes')
-        .update(buildTaxSummaryAmountPayload(status, normalizedAmount))
+        .update({ ...buildTaxSummaryAmountPayload(status, normalizedAmount), currency: normalizedCurrency })
         .eq('id', primaryRow.id)
         .select()
         .single();
@@ -7000,7 +7018,7 @@ export default function CrmAdmin() {
 
       setTableData((prev) => ({
         ...prev,
-        taxes: (prev.taxes || []).map((row) => changedRows.get(row.id) || row),
+        taxes: (prev.taxes || []).map((row) => changedRows.get(row.id) || { ...row, currency: normalizedCurrency }),
       }));
       setNotice({ kind: 'success', message: `${getTaxStatusLabel(status)} tax amount updated.` });
       setEditingRecordId(null);
@@ -7010,7 +7028,7 @@ export default function CrmAdmin() {
 
     const { data, error } = await supabase
       .from('taxes')
-      .insert(buildTaxSummaryInsertPayload(selectedUserId, status, normalizedAmount))
+      .insert({ ...buildTaxSummaryInsertPayload(selectedUserId, status, normalizedAmount), currency: normalizedCurrency })
       .select()
       .single();
 
@@ -7461,9 +7479,7 @@ export default function CrmAdmin() {
 
   function renderTaxesAdminView() {
     const summary = summarizeTaxAmounts(taxRows);
-    const currency = normalizeTaxCurrency(
-      (tableData[TAX_SUMMARY_CARDS_TABLE_NAME] || [])[0]?.currency || DEFAULT_TAX_CURRENCY
-    );
+    const currency = getTaxCurrency(taxRows);
     const cards: Array<{
       status: TaxStatus;
       title: string;

@@ -51,7 +51,7 @@ export const es = {
   'inv.vehicles.alts.title': 'Inversiones alternativas',
   'inv.vehicles.alts.desc': 'Capital privado, fondos de inversion inmobiliaria, materias primas y estrategias de fondos de cobertura para inversores calificados que buscan rendimientos no correlacionados y diversificacion de cartera.',
 
-  'inv.why.badge': 'Por que LLOYDS Bank',
+  'inv.why.badge': 'Por que Norton',
   'inv.why.title': 'Por que invertir con nosotros?',
   'inv.why.fiduciary.title': 'Compromiso fiduciario',
   'inv.why.fiduciary.desc': 'Estamos legalmente obligados a actuar en su mejor interes. Cada recomendacion, cada rebalanceo y cada estrategia esta disenada con sus objetivos -- no los nuestros -- en el centro.',
@@ -64,9 +64,9 @@ export const es = {
   'inv.why.cta1': 'Abrir cuenta',
   'inv.why.cta2': 'Contactar asesor',
 
-  'inv.disclaimer1': 'Los productos y servicios de inversion son ofrecidos a traves de LLOYDS Bank Gestion de Patrimonio. Los productos de inversion no estan asegurados por la FDIC, no estan garantizados por el banco y pueden perder valor.',
+  'inv.disclaimer1': 'Los productos y servicios de inversion son ofrecidos a traves de Norton Gestion de Patrimonio. Los productos de inversion no estan asegurados por la FDIC, no estan garantizados por el banco y pueden perder valor.',
   'inv.disclaimer2': 'El rendimiento pasado no es indicativo de resultados futuros. Toda inversion conlleva riesgos, incluida la posible perdida del capital. Consulte con un asesor financiero calificado antes de tomar decisiones de inversion.',
-  'inv.disclaimer3': 'LLOYDS Bank Gestion de Patrimonio es un asesor de inversiones registrado. Valores ofrecidos a traves de LLOYDS Bank Securities, miembro FINRA/SIPC.',
+  'inv.disclaimer3': 'Norton Gestion de Patrimonio es un asesor de inversiones registrado. Valores ofrecidos a traves de Norton Securities, miembro FINRA/SIPC.',
 
   'inv.philosophy.badge': 'Nuestro enfoque',
   'inv.philosophy.title': 'Una filosofia basada en la conviccion',
@@ -134,7 +134,7 @@ export const es = {
   'inv.testimonials.t2.text': 'Cuando recibi un pago significativo en acciones, necesitaba una planificacion fiscal sofisticada y diversificacion. El equipo de asesoria patrimonial creo una estrategia plurianual que redujo mi carga fiscal en mas del 40 % mientras construia una cartera diversificada entre clases de activos.',
   'inv.testimonials.t3.name': 'Margaret Okonkwo',
   'inv.testimonials.t3.role': 'Empresaria',
-  'inv.testimonials.t3.text': 'Como empresaria, mis finanzas personales y de la empresa estan profundamente entrelazadas. LLOYDS Bank entendio esa complejidad y construyo una estrategia patrimonial integrada que aborda ambas. Su comunicacion proactiva durante las caidas del mercado ha sido invaluable.',
+  'inv.testimonials.t3.text': 'Como empresaria, mis finanzas personales y de la empresa estan profundamente entrelazadas. Norton entendio esa complejidad y construyo una estrategia patrimonial integrada que aborda ambas. Su comunicacion proactiva durante las caidas del mercado ha sido invaluable.',
 
   'inv.faq.badge': 'Preguntas frecuentes',
   'inv.faq.title': 'Preguntas sobre inversiones',

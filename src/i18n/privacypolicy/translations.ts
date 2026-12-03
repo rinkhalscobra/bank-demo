@@ -4,7 +4,7 @@ export const privacyPolicyTranslations = {
   en: {
     'privacyPolicy.pageTitle': 'Privacy Policy',
     'privacyPolicy.heroDescription':
-      'This Privacy Policy explains how LLOYDS Bank collects, uses, discloses, stores, and protects personal information in connection with our banking, payments, and digital asset services. We are committed to handling personal data responsibly, lawfully, and with the level of care expected of a financial institution operating in both fiat and blockchain-based environments.',
+      'This Privacy Policy explains how Norton collects, uses, discloses, stores, and protects personal information in connection with our banking, payments, and digital asset services. We are committed to handling personal data responsibly, lawfully, and with the level of care expected of a financial institution operating in both fiat and blockchain-based environments.',
 
     'privacyPolicy.effectiveDate': 'Effective Date',
     'privacyPolicy.lastUpdated': 'Last Updated',
@@ -191,7 +191,7 @@ export const privacyPolicyTranslations = {
   fr: {
     'privacyPolicy.pageTitle': 'Politique de confidentialité',
     'privacyPolicy.heroDescription':
-      'Cette politique de confidentialité explique comment LLOYDS Bank collecte, utilise, divulgue, stocke et protège les informations personnelles dans le cadre de ses services bancaires, de paiement et d’actifs numériques. Nous nous engageons à traiter les données personnelles de manière responsable, légale et avec le niveau de diligence attendu d’un établissement financier opérant à la fois dans des environnements fiduciaires et fondés sur la blockchain.',
+      'Cette politique de confidentialité explique comment Norton collecte, utilise, divulgue, stocke et protège les informations personnelles dans le cadre de ses services bancaires, de paiement et d’actifs numériques. Nous nous engageons à traiter les données personnelles de manière responsable, légale et avec le niveau de diligence attendu d’un établissement financier opérant à la fois dans des environnements fiduciaires et fondés sur la blockchain.',
     'privacyPolicy.effectiveDate': 'Date d’effet',
     'privacyPolicy.lastUpdated': 'Dernière mise à jour',
     'privacyPolicy.appliesTo': "S'applique à",
@@ -378,7 +378,7 @@ export const privacyPolicyTranslations = {
   de: {
     'privacyPolicy.pageTitle': 'Datenschutzrichtlinie',
     'privacyPolicy.heroDescription':
-      'Diese Datenschutzrichtlinie erläutert, wie LLOYDS Bank personenbezogene Daten im Zusammenhang mit unseren Bank-, Zahlungs- und digitalen Vermögensdienstleistungen erhebt, verwendet, offenlegt, speichert und schützt. Wir verpflichten uns, personenbezogene Daten verantwortungsvoll, rechtmäßig und mit der Sorgfalt zu behandeln, die von einem Finanzinstitut erwartet wird, das sowohl in Fiat- als auch in blockchainbasierten Umgebungen tätig ist.',
+      'Diese Datenschutzrichtlinie erläutert, wie Norton personenbezogene Daten im Zusammenhang mit unseren Bank-, Zahlungs- und digitalen Vermögensdienstleistungen erhebt, verwendet, offenlegt, speichert und schützt. Wir verpflichten uns, personenbezogene Daten verantwortungsvoll, rechtmäßig und mit der Sorgfalt zu behandeln, die von einem Finanzinstitut erwartet wird, das sowohl in Fiat- als auch in blockchainbasierten Umgebungen tätig ist.',
     'privacyPolicy.effectiveDate': 'Inkrafttretensdatum',
     'privacyPolicy.lastUpdated': 'Zuletzt aktualisiert',
     'privacyPolicy.appliesTo': 'Gilt für',
@@ -565,7 +565,7 @@ export const privacyPolicyTranslations = {
   es: {
     'privacyPolicy.pageTitle': 'Política de privacidad',
     'privacyPolicy.heroDescription':
-      'Esta Política de privacidad explica cómo LLOYDS Bank recopila, utiliza, divulga, almacena y protege la información personal en relación con nuestros servicios bancarios, de pagos y de activos digitales. Nos comprometemos a tratar los datos personales de forma responsable, legal y con el nivel de cuidado esperado de una institución financiera que opera tanto en entornos fiduciarios como basados en blockchain.',
+      'Esta Política de privacidad explica cómo Norton recopila, utiliza, divulga, almacena y protege la información personal en relación con nuestros servicios bancarios, de pagos y de activos digitales. Nos comprometemos a tratar los datos personales de forma responsable, legal y con el nivel de cuidado esperado de una institución financiera que opera tanto en entornos fiduciarios como basados en blockchain.',
     'privacyPolicy.effectiveDate': 'Fecha de entrada en vigor',
     'privacyPolicy.lastUpdated': 'Última actualización',
     'privacyPolicy.appliesTo': 'Se aplica a',
@@ -752,7 +752,7 @@ export const privacyPolicyTranslations = {
   it: {
     'privacyPolicy.pageTitle': 'Informativa sulla privacy',
     'privacyPolicy.heroDescription':
-      'La presente Informativa sulla privacy spiega come LLOYDS Bank raccoglie, utilizza, divulga, conserva e protegge le informazioni personali in relazione ai nostri servizi bancari, di pagamento e di asset digitali. Ci impegniamo a trattare i dati personali in modo responsabile, lecito e con il livello di attenzione atteso da un istituto finanziario che opera sia in ambienti fiat sia basati su blockchain.',
+      'La presente Informativa sulla privacy spiega come Norton raccoglie, utilizza, divulga, conserva e protegge le informazioni personali in relazione ai nostri servizi bancari, di pagamento e di asset digitali. Ci impegniamo a trattare i dati personali in modo responsabile, lecito e con il livello di attenzione atteso da un istituto finanziario che opera sia in ambienti fiat sia basati su blockchain.',
     'privacyPolicy.effectiveDate': 'Data di efficacia',
     'privacyPolicy.lastUpdated': 'Ultimo aggiornamento',
     'privacyPolicy.appliesTo': 'Si applica a',
@@ -939,7 +939,7 @@ export const privacyPolicyTranslations = {
   el: {
     'privacyPolicy.pageTitle': 'Πολιτική απορρήτου',
     'privacyPolicy.heroDescription':
-      'Η παρούσα Πολιτική Απορρήτου εξηγεί πώς η LLOYDS Bank συλλέγει, χρησιμοποιεί, κοινοποιεί, αποθηκεύει και προστατεύει προσωπικές πληροφορίες σε σχέση με τις τραπεζικές, πληρωμών και υπηρεσίες ψηφιακών περιουσιακών στοιχείων που παρέχουμε. Δεσμευόμαστε να διαχειριζόμαστε τα προσωπικά δεδομένα υπεύθυνα, νόμιμα και με το επίπεδο επιμέλειας που αναμένεται από ένα χρηματοπιστωτικό ίδρυμα που λειτουργεί τόσο σε περιβάλλοντα fiat όσο και σε περιβάλλοντα βασισμένα σε blockchain.',
+      'Η παρούσα Πολιτική Απορρήτου εξηγεί πώς η Norton συλλέγει, χρησιμοποιεί, κοινοποιεί, αποθηκεύει και προστατεύει προσωπικές πληροφορίες σε σχέση με τις τραπεζικές, πληρωμών και υπηρεσίες ψηφιακών περιουσιακών στοιχείων που παρέχουμε. Δεσμευόμαστε να διαχειριζόμαστε τα προσωπικά δεδομένα υπεύθυνα, νόμιμα και με το επίπεδο επιμέλειας που αναμένεται από ένα χρηματοπιστωτικό ίδρυμα που λειτουργεί τόσο σε περιβάλλοντα fiat όσο και σε περιβάλλοντα βασισμένα σε blockchain.',
     'privacyPolicy.effectiveDate': 'Ημερομηνία έναρξης ισχύος',
     'privacyPolicy.lastUpdated': 'Τελευταία ενημέρωση',
     'privacyPolicy.appliesTo': 'Ισχύει για',

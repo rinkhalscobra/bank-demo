@@ -10,7 +10,7 @@ export const lt = {
   "biz.pricing.smart": "Protingas",
   "biz.pricing.premium": "Premium",
   "biz.pricing.popular": "Populiarus",
-  "biz.pricing.by": "LLOYDS Bank planas",
+  "biz.pricing.by": "Norton planas",
   "biz.pricing.perMonth": "/ per mėnesį",
   "biz.pricing.basicDesc": "Atidarykite internetinę verslo paskyrą, kuri supaprastins jūsų kasdienį finansų administravimą.",
   "biz.pricing.smartDesc": "Išsami internetinė verslo paskyra su išmaniuoju prietaisų skydeliu ir integruotais sąskaitų faktūrų išrašymo ir apskaitos įrankiais.",

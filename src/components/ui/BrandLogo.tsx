@@ -17,8 +17,8 @@ function normalizeLogoSrc(value: string) {
   const src = value.trim();
 
   if (!src) return getPublicAssetUrl(DEFAULT_BRANDING.navbarLogoUrl);
-  // Version the supplied artwork so existing tabs replace the previous wordmark.
-  if (src === '/lloyds-bank.svg') return `${getPublicAssetUrl(src)}?v=white-20261202`;
+  // Retire the previous built-in artwork, including URLs in saved branding.
+  if (/^\/(?:lloyds-bank|norton)\.svg(?:\?.*)?$/i.test(src)) return `${getPublicAssetUrl('/norton.svg')}?v=norton-20261203`;
   if (/^(data:|blob:|https?:\/\/|\/\/)/i.test(src)) return src;
 
   return getPublicAssetUrl(src);

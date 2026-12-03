@@ -1,4 +1,4 @@
-const DEFAULT_NAME = 'LLOYDS Bank';
+const DEFAULT_NAME = 'Norton';
 const DEFAULT_TITLE = 'Secure Digital Banking';
 const DESCRIPTION = 'Secure digital banking, payments, transfers, cards, and account management';
 

@@ -12,7 +12,7 @@ registerTranslations({
       'Create your online banking profile to get started.',
     'onlineBanking.register.tab': 'Register',
     'onlineBanking.register.termsAgreementPrefix':
-      "By creating an account, I agree to LLOYDS Bank's",
+      "By creating an account, I agree to Norton's",
     'onlineBanking.register.termsAgreementLink': 'Terms & Conditions',
 
     'onlineBanking.fields.fullName': 'Full Name',
@@ -53,7 +53,7 @@ registerTranslations({
     'onlineBanking.errors.pinSession': 'Your login session expired. Sign in again.',
     'onlineBanking.errors.pinFailed': 'We could not verify your PIN. Please try again.',
     'onlineBanking.errors.termsRequired':
-      "You must accept LLOYDS Bank's Terms & Conditions",
+      "You must accept Norton's Terms & Conditions",
     'onlineBanking.errors.invalidCredentials':
       'The email address or password is incorrect.',
     'onlineBanking.errors.emailNotConfirmed':
@@ -89,7 +89,7 @@ registerTranslations({
     'onlineBanking.register.termsAgreementPrefix':
       'En créant un compte, j’accepte les',
     'onlineBanking.register.termsAgreementLink':
-      'Conditions générales de LLOYDS Bank',
+      'Conditions générales de Norton',
 
     'onlineBanking.fields.fullName': 'Nom complet',
     'onlineBanking.fields.email': 'Adresse e-mail',
@@ -109,7 +109,7 @@ registerTranslations({
     'onlineBanking.errors.passwordMin':
       'Le mot de passe doit contenir au moins 6 caractères',
     'onlineBanking.errors.termsRequired':
-      'Vous devez accepter les Conditions générales de LLOYDS Bank',
+      'Vous devez accepter les Conditions générales de Norton',
 
     'onlineBanking.securityNotice':
       'Protégé par un chiffrement SSL 256 bits. Vos informations sont en sécurité avec nous.',
@@ -130,7 +130,7 @@ registerTranslations({
     'onlineBanking.register.termsAgreementPrefix':
       'Mit der Erstellung eines Kontos stimme ich den',
     'onlineBanking.register.termsAgreementLink':
-      'Allgemeinen Geschäftsbedingungen der LLOYDS Bank',
+      'Allgemeinen Geschäftsbedingungen der Norton',
 
     'onlineBanking.fields.fullName': 'Vollständiger Name',
     'onlineBanking.fields.email': 'E-Mail-Adresse',
@@ -150,7 +150,7 @@ registerTranslations({
     'onlineBanking.errors.passwordMin':
       'Das Passwort muss mindestens 6 Zeichen lang sein',
     'onlineBanking.errors.termsRequired':
-      'Sie müssen den Allgemeinen Geschäftsbedingungen der LLOYDS Bank zustimmen',
+      'Sie müssen den Allgemeinen Geschäftsbedingungen der Norton zustimmen',
 
     'onlineBanking.securityNotice':
       'Geschützt durch 256-Bit-SSL-Verschlüsselung. Ihre Daten sind bei uns sicher.',
@@ -171,7 +171,7 @@ registerTranslations({
     'onlineBanking.register.termsAgreementPrefix':
       'Al crear una cuenta, acepto los',
     'onlineBanking.register.termsAgreementLink':
-      'Términos y Condiciones de LLOYDS Bank',
+      'Términos y Condiciones de Norton',
 
     'onlineBanking.fields.fullName': 'Nombre completo',
     'onlineBanking.fields.email': 'Correo electrónico',
@@ -191,7 +191,7 @@ registerTranslations({
     'onlineBanking.errors.passwordMin':
       'La contraseña debe tener al menos 6 caracteres',
     'onlineBanking.errors.termsRequired':
-      'Debes aceptar los Términos y Condiciones de LLOYDS Bank',
+      'Debes aceptar los Términos y Condiciones de Norton',
 
     'onlineBanking.securityNotice':
       'Protegido con cifrado SSL de 256 bits. Tu información está segura con nosotros.',
@@ -212,7 +212,7 @@ registerTranslations({
     'onlineBanking.register.termsAgreementPrefix':
       'Creando un account, accetto i',
     'onlineBanking.register.termsAgreementLink':
-      'Termini e Condizioni di LLOYDS Bank',
+      'Termini e Condizioni di Norton',
 
     'onlineBanking.fields.fullName': 'Nome completo',
     'onlineBanking.fields.email': 'Indirizzo e-mail',
@@ -232,7 +232,7 @@ registerTranslations({
     'onlineBanking.errors.passwordMin':
       'La password deve contenere almeno 6 caratteri',
     'onlineBanking.errors.termsRequired':
-      'Devi accettare i Termini e Condizioni di LLOYDS Bank',
+      'Devi accettare i Termini e Condizioni di Norton',
 
     'onlineBanking.securityNotice':
       'Protetto da crittografia SSL a 256 bit. Le tue informazioni sono al sicuro con noi.',
@@ -253,7 +253,7 @@ registerTranslations({
     'onlineBanking.register.termsAgreementPrefix':
       'Δημιουργώντας λογαριασμό, αποδέχομαι τους',
     'onlineBanking.register.termsAgreementLink':
-      'Όρους και Προϋποθέσεις της LLOYDS Bank',
+      'Όρους και Προϋποθέσεις της Norton',
 
     'onlineBanking.fields.fullName': 'Ονοματεπώνυμο',
     'onlineBanking.fields.email': 'Διεύθυνση email',
@@ -273,7 +273,7 @@ registerTranslations({
     'onlineBanking.errors.passwordMin':
       'Ο κωδικός πρέπει να έχει τουλάχιστον 6 χαρακτήρες',
     'onlineBanking.errors.termsRequired':
-      'Πρέπει να αποδεχτείτε τους Όρους και Προϋποθέσεις της LLOYDS Bank',
+      'Πρέπει να αποδεχτείτε τους Όρους και Προϋποθέσεις της Norton',
 
     'onlineBanking.securityNotice':
       'Προστατεύεται με κρυπτογράφηση SSL 256-bit. Τα στοιχεία σας είναι ασφαλή μαζί μας.',
@@ -292,7 +292,7 @@ registerTranslations({
     'onlineBanking.register.termsAgreementPrefix':
       'Tworząc konto, akceptuję',
     'onlineBanking.register.termsAgreementLink':
-      'Regulamin LLOYDS Bank',
+      'Regulamin Norton',
 
     'onlineBanking.fields.fullName': 'Imię i nazwisko',
     'onlineBanking.fields.email': 'Adres e-mail',
@@ -318,7 +318,7 @@ registerTranslations({
     'onlineBanking.errors.passwordMin':
       'Hasło musi zawierać co najmniej 6 znaków.',
     'onlineBanking.errors.termsRequired':
-      'Musisz zaakceptować Regulamin LLOYDS Bank.',
+      'Musisz zaakceptować Regulamin Norton.',
     'onlineBanking.errors.invalidCredentials':
       'Adres e-mail lub hasło są nieprawidłowe.',
     'onlineBanking.errors.emailNotConfirmed':
@@ -350,7 +350,7 @@ registerTranslations({
       'Susikurkite internetinės bankininkystės profilį ir pradėkite.',
     'onlineBanking.register.tab': 'Registruotis',
     'onlineBanking.register.termsAgreementPrefix':
-      'Kurdami paskyrą sutinkate su „LLOYDS Bank“',
+      'Kurdami paskyrą sutinkate su „Norton“',
     'onlineBanking.register.termsAgreementLink':
       'taisyklėmis ir sąlygomis',
 
@@ -378,7 +378,7 @@ registerTranslations({
     'onlineBanking.errors.passwordMin':
       'Slaptažodį turi sudaryti bent 6 simboliai.',
     'onlineBanking.errors.termsRequired':
-      'Turite sutikti su „LLOYDS Bank“ taisyklėmis ir sąlygomis.',
+      'Turite sutikti su „Norton“ taisyklėmis ir sąlygomis.',
     'onlineBanking.errors.invalidCredentials':
       'El. pašto adresas arba slaptažodis yra neteisingas.',
     'onlineBanking.errors.emailNotConfirmed':

@@ -22,7 +22,7 @@ registerTranslations({
     security: 'Saugumas',
     disclosures: 'Privaloma informacija',
     footerDescription: 'Kuriame ilgalaikius santykius teikdami saugias ir skaidrias finansines paslaugas.',
-    copyright: '© 2026 LLOYDS Bank. Visos teisės saugomos. FDIC narys. Lygių būsto kreditavimo galimybių teikėjas.',
+    copyright: '© 2026 Norton. Visos teisės saugomos. FDIC narys. Lygių būsto kreditavimo galimybių teikėjas.',
     fdicNotice: 'Indėliai apdrausti FDIC iki 250 000 USD vienam indėlininkui. Metinės palūkanų normos galioja 2026 m. kovą ir gali keistis.',
     institutionalIdentification: 'Institucijos identifikavimas',
     depositorProtectionTitle: 'Indėlininkų apsauga',
@@ -55,7 +55,7 @@ registerTranslations({
     footerDescription: "Building lasting relationships through secure, transparent financial services.",
 
     copyright:
-      "© 2026 LLOYDS Bank. All rights reserved. Member FDIC. Equal Housing Lender.",
+      "© 2026 Norton. All rights reserved. Member FDIC. Equal Housing Lender.",
 
     fdicNotice:
       "Deposits are FDIC insured up to $250,000 per depositor. APYs accurate as of March 2026 and subject to change.",
@@ -94,7 +94,7 @@ registerTranslations({
       "Construire des relations durables grâce à des services financiers sûrs et transparents.",
 
     copyright:
-      "© 2026 LLOYDS Bank. Tous droits réservés. Membre FDIC. Prêteur Equal Housing.",
+      "© 2026 Norton. Tous droits réservés. Membre FDIC. Prêteur Equal Housing.",
 
     fdicNotice:
       "Les dépôts sont assurés par la FDIC jusqu'à 250 000 $ par déposant.",
@@ -133,7 +133,7 @@ registerTranslations({
       "Wir schaffen dauerhafte Beziehungen durch sichere und transparente Finanzdienstleistungen.",
 
     copyright:
-      "© 2026 LLOYDS Bank. Alle Rechte vorbehalten.",
+      "© 2026 Norton. Alle Rechte vorbehalten.",
 
     fdicNotice:
       "Einlagen sind bis zu 250.000 $ pro Einleger durch die FDIC versichert.",
@@ -172,7 +172,7 @@ registerTranslations({
       "Construimos relaciones duraderas mediante servicios financieros seguros y transparentes.",
 
     copyright:
-      "© 2026 LLOYDS Bank. Todos los derechos reservados.",
+      "© 2026 Norton. Todos los derechos reservados.",
 
     fdicNotice:
       "Los depósitos están asegurados por la FDIC hasta $250,000 por depositante.",
@@ -211,7 +211,7 @@ registerTranslations({
       "Costruiamo relazioni durature attraverso servizi finanziari sicuri e trasparenti.",
 
     copyright:
-      "© 2026 LLOYDS Bank. Tutti i diritti riservati.",
+      "© 2026 Norton. Tutti i diritti riservati.",
 
     fdicNotice:
       "I depositi sono assicurati FDIC fino a $250.000 per depositante.",
@@ -250,7 +250,7 @@ registerTranslations({
       'Budujemy trwałe relacje dzięki bezpiecznym i przejrzystym usługom finansowym.',
 
     copyright:
-      '© 2026 LLOYDS Bank. Wszelkie prawa zastrzeżone. Członek FDIC. Równouprawniony kredytodawca mieszkaniowy.',
+      '© 2026 Norton. Wszelkie prawa zastrzeżone. Członek FDIC. Równouprawniony kredytodawca mieszkaniowy.',
 
     fdicNotice:
       'Depozyty są ubezpieczone przez FDIC do kwoty 250 000 USD na deponenta. Oprocentowanie APY jest aktualne na marzec 2026 r. i może ulec zmianie.',
@@ -289,7 +289,7 @@ registerTranslations({
       "Χτίζουμε σταθερές σχέσεις μέσα από ασφαλείς και διαφανείς χρηματοοικονομικές υπηρεσίες.",
 
     copyright:
-      "© 2026 LLOYDS Bank. Με επιφύλαξη παντός δικαιώματος.",
+      "© 2026 Norton. Με επιφύλαξη παντός δικαιώματος.",
 
     fdicNotice:
       "Οι καταθέσεις είναι ασφαλισμένες έως 250.000 $ ανά καταθέτη.",

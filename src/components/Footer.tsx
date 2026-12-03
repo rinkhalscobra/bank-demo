@@ -107,14 +107,9 @@ export default function Footer() {
               className="absolute right-0 top-0 h-full w-auto max-w-none"
             />
           </div>
-          <div className="space-y-4 text-base font-semibold leading-6 text-white/90">
-            <p>
-              Lloyds and Lloyds Bank are trading names of Lloyds Bank plc. Registered office: 25 Gresham Street, London EC2V 7HN. Registered in England and Wales No. 2065. Lloyds Bank plc is authorised by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority under registration number 119278.
-            </p>
-            <p>
-              We're part of Lloyds Banking Group. Some of the products and services on our website are provided by different companies within the Group.
-            </p>
-          </div>
+          <address className="text-base font-semibold not-italic leading-6 text-white/90">
+            Norton Finance, South Grove House, South Grove, Rotherham, South Yorkshire, S60 2AF
+          </address>
         </div>
 
         <div className="flex flex-col gap-3 py-5 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">

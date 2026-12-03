@@ -4,7 +4,7 @@ export const termsOfServiceTranslations = {
   en: {
     'terms.pageTitle': 'Terms of Service',
     'terms.heroDescription':
-      "These Terms of Service govern access to and use of LLOYDS Bank's banking, payments, fiat, and digital asset services. They are intended to establish a clear legal framework for the use of our platforms, products, and related financial services.",
+      "These Terms of Service govern access to and use of Norton's banking, payments, fiat, and digital asset services. They are intended to establish a clear legal framework for the use of our platforms, products, and related financial services.",
 
     'terms.onThisPage': 'On This Page',
     'terms.contactNav': '28. Contact Us',
@@ -16,7 +16,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section1.title': '1. Acceptance of Terms',
     'terms.section1.p1':
-      'These Terms of Service govern your access to and use of the website, applications, platforms, products, and services made available by LLOYDS Bank, including banking, payment, fiat, digital asset, and related financial services.',
+      'These Terms of Service govern your access to and use of the website, applications, platforms, products, and services made available by Norton, including banking, payment, fiat, digital asset, and related financial services.',
     'terms.section1.p2':
       'By accessing or using our services, you agree to be bound by these Terms, together with any additional policies, disclosures, agreements, fee schedules, product terms, and legally required notices that may apply to specific services or jurisdictions. If you do not agree to these Terms, you must not access or use our services.',
 
@@ -28,9 +28,9 @@ export const termsOfServiceTranslations = {
 
     'terms.section3.title': '3. Nature of Services',
     'terms.section3.p1':
-      'LLOYDS Bank may provide or facilitate access to a range of financial products and services, including fiat accounts, payment services, cards, transfers, treasury features, digital asset services, wallet-related services, custody-related services, conversion services, and other products as may be made available from time to time.',
+      'Norton may provide or facilitate access to a range of financial products and services, including fiat accounts, payment services, cards, transfers, treasury features, digital asset services, wallet-related services, custody-related services, conversion services, and other products as may be made available from time to time.',
     'terms.section3.p2':
-      'Certain services may be offered directly by LLOYDS Bank, while others may be offered through affiliates, regulated partners, banking institutions, custodians, payment processors, technology vendors, or other third-party service providers. Availability of services may depend on jurisdiction, customer category, onboarding status, risk assessment, and regulatory permissions.',
+      'Certain services may be offered directly by Norton, while others may be offered through affiliates, regulated partners, banking institutions, custodians, payment processors, technology vendors, or other third-party service providers. Availability of services may depend on jurisdiction, customer category, onboarding status, risk assessment, and regulatory permissions.',
 
     'terms.section4.title': '4. No Offer Where Restricted',
     'terms.section4.p1':
@@ -97,7 +97,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section13.title': '13. Intellectual Property',
     'terms.section13.p1':
-      'All rights, title, and interest in and to our website, platform, applications, systems, content, branding, design elements, software, interfaces, documentation, and related intellectual property are owned by LLOYDS Bank, its affiliates, licensors, or relevant rights holders.',
+      'All rights, title, and interest in and to our website, platform, applications, systems, content, branding, design elements, software, interfaces, documentation, and related intellectual property are owned by Norton, its affiliates, licensors, or relevant rights holders.',
     'terms.section13.p2':
       'Subject to these Terms, we grant you a limited, non-exclusive, non-transferable, revocable right to access and use the services solely for lawful purposes and in accordance with these Terms. No ownership rights are transferred to you.',
 
@@ -150,13 +150,13 @@ export const termsOfServiceTranslations = {
 
     'terms.section20.title': '20. Limitation of Liability',
     'terms.section20.p1':
-      'To the fullest extent permitted by applicable law, LLOYDS Bank and its affiliates, officers, directors, employees, agents, contractors, licensors, and service providers shall not be liable for any indirect, incidental, consequential, special, punitive, or exemplary damages, or for any loss of profits, revenue, business, opportunity, goodwill, data, digital assets, expected savings, or use arising out of or in connection with the services or these Terms.',
+      'To the fullest extent permitted by applicable law, Norton and its affiliates, officers, directors, employees, agents, contractors, licensors, and service providers shall not be liable for any indirect, incidental, consequential, special, punitive, or exemplary damages, or for any loss of profits, revenue, business, opportunity, goodwill, data, digital assets, expected savings, or use arising out of or in connection with the services or these Terms.',
     'terms.section20.p2':
       'To the fullest extent permitted by law, our aggregate liability for any claim arising in connection with the services or these Terms shall be limited to the fees paid by you to us for the relevant service during the twelve-month period preceding the event giving rise to the claim, unless a different limitation is required by applicable law or expressly agreed in writing.',
 
     'terms.section21.title': '21. Indemnity',
     'terms.section21.p1':
-      'You agree to indemnify, defend, and hold harmless LLOYDS Bank and its affiliates, officers, directors, employees, agents, and service providers from and against any losses, liabilities, damages, penalties, costs, claims, expenses, or demands, including legal fees, arising out of or relating to your breach of these Terms, your misuse of the services, your violation of law, your infringement of rights, or your use of the services on behalf of another person or entity.',
+      'You agree to indemnify, defend, and hold harmless Norton and its affiliates, officers, directors, employees, agents, and service providers from and against any losses, liabilities, damages, penalties, costs, claims, expenses, or demands, including legal fees, arising out of or relating to your breach of these Terms, your misuse of the services, your violation of law, your infringement of rights, or your use of the services on behalf of another person or entity.',
 
     'terms.section22.title': '22. Privacy and Data Use',
     'terms.section22.p1':
@@ -186,7 +186,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section27.title': '27. Entire Agreement',
     'terms.section27.p1':
-      'These Terms, together with any applicable product-specific agreements, disclosures, schedules, and policies, constitute the entire agreement between you and LLOYDS Bank in relation to the subject matter addressed herein, except where superseded by a separate written agreement executed by authorized representatives.',
+      'These Terms, together with any applicable product-specific agreements, disclosures, schedules, and policies, constitute the entire agreement between you and Norton in relation to the subject matter addressed herein, except where superseded by a separate written agreement executed by authorized representatives.',
 
     'terms.contact.title': '28. Contact Us',
     'terms.contact.p1':
@@ -205,7 +205,7 @@ export const termsOfServiceTranslations = {
   fr: {
     'terms.pageTitle': "Conditions d'utilisation",
     'terms.heroDescription':
-      "Les présentes Conditions d'utilisation régissent l'accès et l'utilisation des services bancaires, de paiement, fiat et d'actifs numériques de LLOYDS Bank. Elles visent à établir un cadre juridique clair pour l'utilisation de nos plateformes, produits et services financiers connexes.",
+      "Les présentes Conditions d'utilisation régissent l'accès et l'utilisation des services bancaires, de paiement, fiat et d'actifs numériques de Norton. Elles visent à établir un cadre juridique clair pour l'utilisation de nos plateformes, produits et services financiers connexes.",
 
     'terms.onThisPage': 'Sur cette page',
     'terms.contactNav': '28. Nous contacter',
@@ -216,7 +216,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section1.title': '1. Acceptation des conditions',
     'terms.section1.p1':
-      "Les présentes Conditions d'utilisation régissent votre accès et votre utilisation du site web, des applications, des plateformes, des produits et des services mis à disposition par LLOYDS Bank, y compris les services bancaires, de paiement, fiat, d'actifs numériques et les services financiers connexes.",
+      "Les présentes Conditions d'utilisation régissent votre accès et votre utilisation du site web, des applications, des plateformes, des produits et des services mis à disposition par Norton, y compris les services bancaires, de paiement, fiat, d'actifs numériques et les services financiers connexes.",
     'terms.section1.p2':
       "En accédant à nos services ou en les utilisant, vous acceptez d'être lié par les présentes Conditions, ainsi que par toutes politiques, divulgations, conventions, grilles tarifaires, conditions produit et avis légalement requis supplémentaires pouvant s'appliquer à des services ou juridictions spécifiques. Si vous n'acceptez pas ces Conditions, vous ne devez pas accéder à nos services ni les utiliser.",
 
@@ -228,9 +228,9 @@ export const termsOfServiceTranslations = {
 
     'terms.section3.title': '3. Nature des services',
     'terms.section3.p1':
-      'LLOYDS Bank peut fournir ou faciliter l’accès à une gamme de produits et services financiers, y compris des comptes fiat, services de paiement, cartes, transferts, fonctionnalités de trésorerie, services d’actifs numériques, services liés aux wallets, services liés à la conservation, services de conversion et autres produits pouvant être mis à disposition de temps à autre.',
+      'Norton peut fournir ou faciliter l’accès à une gamme de produits et services financiers, y compris des comptes fiat, services de paiement, cartes, transferts, fonctionnalités de trésorerie, services d’actifs numériques, services liés aux wallets, services liés à la conservation, services de conversion et autres produits pouvant être mis à disposition de temps à autre.',
     'terms.section3.p2':
-      'Certains services peuvent être proposés directement par LLOYDS Bank, tandis que d’autres peuvent être proposés par l’intermédiaire de sociétés affiliées, partenaires réglementés, établissements bancaires, dépositaires, processeurs de paiement, fournisseurs technologiques ou autres prestataires tiers. La disponibilité des services peut dépendre de la juridiction, de la catégorie de clientèle, du statut d’onboarding, de l’évaluation des risques et des autorisations réglementaires.',
+      'Certains services peuvent être proposés directement par Norton, tandis que d’autres peuvent être proposés par l’intermédiaire de sociétés affiliées, partenaires réglementés, établissements bancaires, dépositaires, processeurs de paiement, fournisseurs technologiques ou autres prestataires tiers. La disponibilité des services peut dépendre de la juridiction, de la catégorie de clientèle, du statut d’onboarding, de l’évaluation des risques et des autorisations réglementaires.',
 
     'terms.section4.title': '4. Aucune offre là où elle est restreinte',
     'terms.section4.p1':
@@ -297,7 +297,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section13.title': '13. Propriété intellectuelle',
     'terms.section13.p1':
-      'Tous les droits, titres et intérêts relatifs à notre site web, plateforme, applications, systèmes, contenu, image de marque, éléments de conception, logiciels, interfaces, documentation et propriété intellectuelle associée appartiennent à LLOYDS Bank, ses affiliés, concédants de licence ou titulaires de droits concernés.',
+      'Tous les droits, titres et intérêts relatifs à notre site web, plateforme, applications, systèmes, contenu, image de marque, éléments de conception, logiciels, interfaces, documentation et propriété intellectuelle associée appartiennent à Norton, ses affiliés, concédants de licence ou titulaires de droits concernés.',
     'terms.section13.p2':
       'Sous réserve des présentes Conditions, nous vous accordons un droit limité, non exclusif, non transférable et révocable d’accéder aux services et de les utiliser uniquement à des fins légales et conformément aux présentes Conditions. Aucun droit de propriété ne vous est transféré.',
 
@@ -350,13 +350,13 @@ export const termsOfServiceTranslations = {
 
     'terms.section20.title': '20. Limitation de responsabilité',
     'terms.section20.p1':
-      'Dans toute la mesure permise par le droit applicable, LLOYDS Bank et ses affiliés, dirigeants, administrateurs, employés, agents, prestataires et fournisseurs de services ne seront pas responsables des dommages indirects, accessoires, consécutifs, spéciaux, punitifs ou exemplaires, ni de toute perte de bénéfices, revenus, activité, opportunité, goodwill, données, actifs numériques, économies attendues ou usage découlant des services ou des présentes Conditions ou y étant lié.',
+      'Dans toute la mesure permise par le droit applicable, Norton et ses affiliés, dirigeants, administrateurs, employés, agents, prestataires et fournisseurs de services ne seront pas responsables des dommages indirects, accessoires, consécutifs, spéciaux, punitifs ou exemplaires, ni de toute perte de bénéfices, revenus, activité, opportunité, goodwill, données, actifs numériques, économies attendues ou usage découlant des services ou des présentes Conditions ou y étant lié.',
     'terms.section20.p2':
       'Dans toute la mesure permise par la loi, notre responsabilité globale pour toute réclamation liée aux services ou aux présentes Conditions sera limitée aux frais que vous nous avez payés pour le service concerné au cours de la période de douze mois précédant l’événement à l’origine de la réclamation, sauf si une limite différente est exigée par le droit applicable ou expressément convenue par écrit.',
 
     'terms.section21.title': '21. Indemnisation',
     'terms.section21.p1':
-      'Vous acceptez d’indemniser, de défendre et de dégager de toute responsabilité LLOYDS Bank ainsi que ses affiliés, dirigeants, administrateurs, employés, agents et prestataires de services contre toute perte, responsabilité, dommage, pénalité, coût, réclamation, dépense ou demande, y compris les frais juridiques, résultant de ou liés à votre violation des présentes Conditions, votre mauvaise utilisation des services, votre violation de la loi, votre atteinte à des droits ou votre utilisation des services au nom d’une autre personne ou entité.',
+      'Vous acceptez d’indemniser, de défendre et de dégager de toute responsabilité Norton ainsi que ses affiliés, dirigeants, administrateurs, employés, agents et prestataires de services contre toute perte, responsabilité, dommage, pénalité, coût, réclamation, dépense ou demande, y compris les frais juridiques, résultant de ou liés à votre violation des présentes Conditions, votre mauvaise utilisation des services, votre violation de la loi, votre atteinte à des droits ou votre utilisation des services au nom d’une autre personne ou entité.',
 
     'terms.section22.title': '22. Confidentialité et utilisation des données',
     'terms.section22.p1':
@@ -386,7 +386,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section27.title': '27. Intégralité de l’accord',
     'terms.section27.p1':
-      'Les présentes Conditions, ainsi que tout accord, divulgation, barème et politique spécifique au produit applicable, constituent l’intégralité de l’accord entre vous et LLOYDS Bank concernant l’objet traité aux présentes, sauf lorsqu’elles sont remplacées par un accord écrit distinct signé par des représentants autorisés.',
+      'Les présentes Conditions, ainsi que tout accord, divulgation, barème et politique spécifique au produit applicable, constituent l’intégralité de l’accord entre vous et Norton concernant l’objet traité aux présentes, sauf lorsqu’elles sont remplacées par un accord écrit distinct signé par des représentants autorisés.',
 
     'terms.contact.title': '28. Nous contacter',
     'terms.contact.p1':
@@ -404,7 +404,7 @@ export const termsOfServiceTranslations = {
   de: {
     'terms.pageTitle': 'Nutzungsbedingungen',
     'terms.heroDescription':
-      'Diese Nutzungsbedingungen regeln den Zugang zu und die Nutzung der Bank-, Zahlungs-, Fiat- und Digital-Asset-Dienstleistungen von LLOYDS Bank. Sie sollen einen klaren rechtlichen Rahmen für die Nutzung unserer Plattformen, Produkte und damit verbundenen Finanzdienstleistungen schaffen.',
+      'Diese Nutzungsbedingungen regeln den Zugang zu und die Nutzung der Bank-, Zahlungs-, Fiat- und Digital-Asset-Dienstleistungen von Norton. Sie sollen einen klaren rechtlichen Rahmen für die Nutzung unserer Plattformen, Produkte und damit verbundenen Finanzdienstleistungen schaffen.',
 
     'terms.onThisPage': 'Auf dieser Seite',
     'terms.contactNav': '28. Kontakt',
@@ -416,7 +416,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section1.title': '1. Annahme der Bedingungen',
     'terms.section1.p1':
-      'Diese Nutzungsbedingungen regeln Ihren Zugang zu und Ihre Nutzung der Website, Anwendungen, Plattformen, Produkte und Dienstleistungen, die von LLOYDS Bank bereitgestellt werden, einschließlich Bank-, Zahlungs-, Fiat-, Digital-Asset- und damit verbundener Finanzdienstleistungen.',
+      'Diese Nutzungsbedingungen regeln Ihren Zugang zu und Ihre Nutzung der Website, Anwendungen, Plattformen, Produkte und Dienstleistungen, die von Norton bereitgestellt werden, einschließlich Bank-, Zahlungs-, Fiat-, Digital-Asset- und damit verbundener Finanzdienstleistungen.',
     'terms.section1.p2':
       'Durch den Zugriff auf oder die Nutzung unserer Dienstleistungen erklären Sie sich mit diesen Bedingungen sowie mit allen zusätzlichen Richtlinien, Offenlegungen, Vereinbarungen, Gebührenverzeichnissen, Produktbedingungen und gesetzlich vorgeschriebenen Hinweisen einverstanden, die für bestimmte Dienstleistungen oder Rechtsordnungen gelten können. Wenn Sie diesen Bedingungen nicht zustimmen, dürfen Sie nicht auf unsere Dienstleistungen zugreifen oder sie nutzen.',
 
@@ -428,9 +428,9 @@ export const termsOfServiceTranslations = {
 
     'terms.section3.title': '3. Art der Dienstleistungen',
     'terms.section3.p1':
-      'LLOYDS Bank kann den Zugang zu einer Reihe von Finanzprodukten und -dienstleistungen bereitstellen oder erleichtern, darunter Fiat-Konten, Zahlungsdienste, Karten, Überweisungen, Treasury-Funktionen, Digital-Asset-Dienstleistungen, wallet-bezogene Dienstleistungen, Verwahrungsdienstleistungen, Konvertierungsdienste und andere Produkte, die von Zeit zu Zeit verfügbar gemacht werden können.',
+      'Norton kann den Zugang zu einer Reihe von Finanzprodukten und -dienstleistungen bereitstellen oder erleichtern, darunter Fiat-Konten, Zahlungsdienste, Karten, Überweisungen, Treasury-Funktionen, Digital-Asset-Dienstleistungen, wallet-bezogene Dienstleistungen, Verwahrungsdienstleistungen, Konvertierungsdienste und andere Produkte, die von Zeit zu Zeit verfügbar gemacht werden können.',
     'terms.section3.p2':
-      'Bestimmte Dienstleistungen können direkt von LLOYDS Bank angeboten werden, während andere über verbundene Unternehmen, regulierte Partner, Bankinstitute, Verwahrstellen, Zahlungsabwickler, Technologieanbieter oder andere Drittanbieter bereitgestellt werden können. Die Verfügbarkeit von Dienstleistungen kann von der Rechtsordnung, der Kundengruppe, dem Onboarding-Status, der Risikobewertung und regulatorischen Genehmigungen abhängen.',
+      'Bestimmte Dienstleistungen können direkt von Norton angeboten werden, während andere über verbundene Unternehmen, regulierte Partner, Bankinstitute, Verwahrstellen, Zahlungsabwickler, Technologieanbieter oder andere Drittanbieter bereitgestellt werden können. Die Verfügbarkeit von Dienstleistungen kann von der Rechtsordnung, der Kundengruppe, dem Onboarding-Status, der Risikobewertung und regulatorischen Genehmigungen abhängen.',
 
     'terms.section4.title': '4. Kein Angebot in eingeschränkten Rechtsordnungen',
     'terms.section4.p1':
@@ -497,7 +497,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section13.title': '13. Geistiges Eigentum',
     'terms.section13.p1':
-      'Alle Rechte, Titel und Ansprüche an und in Bezug auf unsere Website, Plattform, Anwendungen, Systeme, Inhalte, Marken, Designelemente, Software, Schnittstellen, Dokumentation und damit verbundenes geistiges Eigentum gehören LLOYDS Bank, ihren verbundenen Unternehmen, Lizenzgebern oder den jeweiligen Rechteinhabern.',
+      'Alle Rechte, Titel und Ansprüche an und in Bezug auf unsere Website, Plattform, Anwendungen, Systeme, Inhalte, Marken, Designelemente, Software, Schnittstellen, Dokumentation und damit verbundenes geistiges Eigentum gehören Norton, ihren verbundenen Unternehmen, Lizenzgebern oder den jeweiligen Rechteinhabern.',
     'terms.section13.p2':
       'Vorbehaltlich dieser Bedingungen gewähren wir Ihnen ein beschränktes, nicht ausschließliches, nicht übertragbares und widerrufliches Recht, auf die Dienstleistungen zuzugreifen und sie ausschließlich zu rechtmäßigen Zwecken und in Übereinstimmung mit diesen Bedingungen zu nutzen. Es werden keine Eigentumsrechte auf Sie übertragen.',
 
@@ -550,13 +550,13 @@ export const termsOfServiceTranslations = {
 
     'terms.section20.title': '20. Haftungsbeschränkung',
     'terms.section20.p1':
-      'Im größtmöglichen nach geltendem Recht zulässigen Umfang haften LLOYDS Bank und ihre verbundenen Unternehmen, Führungskräfte, Direktoren, Mitarbeiter, Vertreter, Auftragnehmer, Lizenzgeber und Dienstleister nicht für indirekte, zufällige, Folge-, besondere, Straf- oder exemplarische Schäden oder für Verluste von Gewinnen, Umsätzen, Geschäften, Chancen, Goodwill, Daten, digitalen Vermögenswerten, erwarteten Einsparungen oder Nutzung, die sich aus oder im Zusammenhang mit den Dienstleistungen oder diesen Bedingungen ergeben.',
+      'Im größtmöglichen nach geltendem Recht zulässigen Umfang haften Norton und ihre verbundenen Unternehmen, Führungskräfte, Direktoren, Mitarbeiter, Vertreter, Auftragnehmer, Lizenzgeber und Dienstleister nicht für indirekte, zufällige, Folge-, besondere, Straf- oder exemplarische Schäden oder für Verluste von Gewinnen, Umsätzen, Geschäften, Chancen, Goodwill, Daten, digitalen Vermögenswerten, erwarteten Einsparungen oder Nutzung, die sich aus oder im Zusammenhang mit den Dienstleistungen oder diesen Bedingungen ergeben.',
     'terms.section20.p2':
       'Im größtmöglichen gesetzlich zulässigen Umfang ist unsere Gesamthaftung für Ansprüche im Zusammenhang mit den Dienstleistungen oder diesen Bedingungen auf die Gebühren beschränkt, die Sie uns für die betreffende Dienstleistung in den zwölf Monaten vor dem Ereignis, das den Anspruch ausgelöst hat, gezahlt haben, es sei denn, eine andere Begrenzung ist nach geltendem Recht erforderlich oder ausdrücklich schriftlich vereinbart.',
 
     'terms.section21.title': '21. Freistellung',
     'terms.section21.p1':
-      'Sie erklären sich damit einverstanden, LLOYDS Bank und ihre verbundenen Unternehmen, Führungskräfte, Direktoren, Mitarbeiter, Vertreter und Dienstleister von und gegen alle Verluste, Verbindlichkeiten, Schäden, Strafen, Kosten, Ansprüche, Aufwendungen oder Forderungen, einschließlich Rechtskosten, freizustellen, zu verteidigen und schadlos zu halten, die aus Ihrem Verstoß gegen diese Bedingungen, Ihrem Missbrauch der Dienstleistungen, Ihrem Gesetzesverstoß, Ihrer Verletzung von Rechten oder Ihrer Nutzung der Dienstleistungen im Namen einer anderen Person oder Einheit entstehen oder damit zusammenhängen.',
+      'Sie erklären sich damit einverstanden, Norton und ihre verbundenen Unternehmen, Führungskräfte, Direktoren, Mitarbeiter, Vertreter und Dienstleister von und gegen alle Verluste, Verbindlichkeiten, Schäden, Strafen, Kosten, Ansprüche, Aufwendungen oder Forderungen, einschließlich Rechtskosten, freizustellen, zu verteidigen und schadlos zu halten, die aus Ihrem Verstoß gegen diese Bedingungen, Ihrem Missbrauch der Dienstleistungen, Ihrem Gesetzesverstoß, Ihrer Verletzung von Rechten oder Ihrer Nutzung der Dienstleistungen im Namen einer anderen Person oder Einheit entstehen oder damit zusammenhängen.',
 
     'terms.section22.title': '22. Datenschutz und Datennutzung',
     'terms.section22.p1':
@@ -586,7 +586,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section27.title': '27. Gesamte Vereinbarung',
     'terms.section27.p1':
-      'Diese Bedingungen bilden zusammen mit allen anwendbaren produktspezifischen Vereinbarungen, Offenlegungen, Gebührenverzeichnissen und Richtlinien die gesamte Vereinbarung zwischen Ihnen und LLOYDS Bank in Bezug auf den hier geregelten Gegenstand, sofern sie nicht durch eine gesonderte schriftliche Vereinbarung ersetzt werden, die von bevollmächtigten Vertretern unterzeichnet wurde.',
+      'Diese Bedingungen bilden zusammen mit allen anwendbaren produktspezifischen Vereinbarungen, Offenlegungen, Gebührenverzeichnissen und Richtlinien die gesamte Vereinbarung zwischen Ihnen und Norton in Bezug auf den hier geregelten Gegenstand, sofern sie nicht durch eine gesonderte schriftliche Vereinbarung ersetzt werden, die von bevollmächtigten Vertretern unterzeichnet wurde.',
 
     'terms.contact.title': '28. Kontakt',
     'terms.contact.p1':
@@ -604,7 +604,7 @@ export const termsOfServiceTranslations = {
   es: {
     'terms.pageTitle': 'Términos de Servicio',
     'terms.heroDescription':
-      'Estos Términos de Servicio regulan el acceso y el uso de los servicios bancarios, de pagos, fiat y de activos digitales de LLOYDS Bank. Tienen por objeto establecer un marco jurídico claro para el uso de nuestras plataformas, productos y servicios financieros relacionados.',
+      'Estos Términos de Servicio regulan el acceso y el uso de los servicios bancarios, de pagos, fiat y de activos digitales de Norton. Tienen por objeto establecer un marco jurídico claro para el uso de nuestras plataformas, productos y servicios financieros relacionados.',
 
     'terms.onThisPage': 'En esta página',
     'terms.contactNav': '28. Contáctenos',
@@ -616,7 +616,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section1.title': '1. Aceptación de los Términos',
     'terms.section1.p1':
-      'Estos Términos de Servicio regulan su acceso y uso del sitio web, las aplicaciones, las plataformas, los productos y los servicios puestos a disposición por LLOYDS Bank, incluidos los servicios bancarios, de pagos, fiat, de activos digitales y otros servicios financieros relacionados.',
+      'Estos Términos de Servicio regulan su acceso y uso del sitio web, las aplicaciones, las plataformas, los productos y los servicios puestos a disposición por Norton, incluidos los servicios bancarios, de pagos, fiat, de activos digitales y otros servicios financieros relacionados.',
     'terms.section1.p2':
       'Al acceder o utilizar nuestros servicios, usted acepta quedar sujeto a estos Términos, junto con cualquier política, divulgación, acuerdo, cuadro de tarifas, términos de producto y avisos legalmente exigidos adicionales que puedan aplicarse a servicios o jurisdicciones específicos. Si no acepta estos Términos, no debe acceder ni utilizar nuestros servicios.',
 
@@ -628,9 +628,9 @@ export const termsOfServiceTranslations = {
 
     'terms.section3.title': '3. Naturaleza de los servicios',
     'terms.section3.p1':
-      'LLOYDS Bank puede proporcionar o facilitar el acceso a una gama de productos y servicios financieros, incluidos cuentas fiat, servicios de pago, tarjetas, transferencias, funciones de tesorería, servicios de activos digitales, servicios relacionados con wallets, servicios de custodia, servicios de conversión y otros productos que puedan ponerse a disposición periódicamente.',
+      'Norton puede proporcionar o facilitar el acceso a una gama de productos y servicios financieros, incluidos cuentas fiat, servicios de pago, tarjetas, transferencias, funciones de tesorería, servicios de activos digitales, servicios relacionados con wallets, servicios de custodia, servicios de conversión y otros productos que puedan ponerse a disposición periódicamente.',
     'terms.section3.p2':
-      'Determinados servicios pueden ser ofrecidos directamente por LLOYDS Bank, mientras que otros pueden ofrecerse a través de afiliadas, socios regulados, entidades bancarias, custodios, procesadores de pagos, proveedores tecnológicos u otros prestadores de servicios externos. La disponibilidad de los servicios puede depender de la jurisdicción, la categoría del cliente, el estado del onboarding, la evaluación del riesgo y las autorizaciones regulatorias.',
+      'Determinados servicios pueden ser ofrecidos directamente por Norton, mientras que otros pueden ofrecerse a través de afiliadas, socios regulados, entidades bancarias, custodios, procesadores de pagos, proveedores tecnológicos u otros prestadores de servicios externos. La disponibilidad de los servicios puede depender de la jurisdicción, la categoría del cliente, el estado del onboarding, la evaluación del riesgo y las autorizaciones regulatorias.',
 
     'terms.section4.title': '4. Sin oferta donde esté restringida',
     'terms.section4.p1':
@@ -697,7 +697,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section13.title': '13. Propiedad intelectual',
     'terms.section13.p1':
-      'Todos los derechos, títulos e intereses sobre nuestro sitio web, plataforma, aplicaciones, sistemas, contenido, marca, elementos de diseño, software, interfaces, documentación y la propiedad intelectual relacionada pertenecen a LLOYDS Bank, sus afiliadas, licenciantes o los correspondientes titulares de derechos.',
+      'Todos los derechos, títulos e intereses sobre nuestro sitio web, plataforma, aplicaciones, sistemas, contenido, marca, elementos de diseño, software, interfaces, documentación y la propiedad intelectual relacionada pertenecen a Norton, sus afiliadas, licenciantes o los correspondientes titulares de derechos.',
     'terms.section13.p2':
       'Sujeto a estos Términos, le otorgamos un derecho limitado, no exclusivo, no transferible y revocable para acceder y utilizar los servicios únicamente con fines lícitos y de conformidad con estos Términos. No se le transfieren derechos de propiedad.',
 
@@ -750,13 +750,13 @@ export const termsOfServiceTranslations = {
 
     'terms.section20.title': '20. Limitación de responsabilidad',
     'terms.section20.p1':
-      'En la máxima medida permitida por la ley aplicable, LLOYDS Bank y sus afiliadas, directivos, consejeros, empleados, agentes, contratistas, licenciantes y proveedores de servicios no serán responsables de ningún daño indirecto, incidental, consecuente, especial, punitivo o ejemplar, ni de ninguna pérdida de beneficios, ingresos, negocio, oportunidad, goodwill, datos, activos digitales, ahorros esperados o uso, derivada de o relacionada con los servicios o estos Términos.',
+      'En la máxima medida permitida por la ley aplicable, Norton y sus afiliadas, directivos, consejeros, empleados, agentes, contratistas, licenciantes y proveedores de servicios no serán responsables de ningún daño indirecto, incidental, consecuente, especial, punitivo o ejemplar, ni de ninguna pérdida de beneficios, ingresos, negocio, oportunidad, goodwill, datos, activos digitales, ahorros esperados o uso, derivada de o relacionada con los servicios o estos Términos.',
     'terms.section20.p2':
       'En la máxima medida permitida por la ley, nuestra responsabilidad total agregada por cualquier reclamación relacionada con los servicios o estos Términos quedará limitada a las tarifas que usted nos haya pagado por el servicio pertinente durante el período de doce meses anterior al hecho que dio lugar a la reclamación, salvo que la ley aplicable exija una limitación diferente o que se acuerde expresamente por escrito.',
 
     'terms.section21.title': '21. Indemnización',
     'terms.section21.p1':
-      'Usted acepta indemnizar, defender y mantener indemne a LLOYDS Bank y a sus afiliadas, directivos, consejeros, empleados, agentes y proveedores de servicios frente a cualesquiera pérdidas, responsabilidades, daños, sanciones, costes, reclamaciones, gastos o demandas, incluidos honorarios legales, que surjan de o estén relacionados con su incumplimiento de estos Términos, su uso indebido de los servicios, su violación de la ley, su infracción de derechos o su uso de los servicios en nombre de otra persona o entidad.',
+      'Usted acepta indemnizar, defender y mantener indemne a Norton y a sus afiliadas, directivos, consejeros, empleados, agentes y proveedores de servicios frente a cualesquiera pérdidas, responsabilidades, daños, sanciones, costes, reclamaciones, gastos o demandas, incluidos honorarios legales, que surjan de o estén relacionados con su incumplimiento de estos Términos, su uso indebido de los servicios, su violación de la ley, su infracción de derechos o su uso de los servicios en nombre de otra persona o entidad.',
 
     'terms.section22.title': '22. Privacidad y uso de datos',
     'terms.section22.p1':
@@ -786,7 +786,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section27.title': '27. Acuerdo íntegro',
     'terms.section27.p1':
-      'Estos Términos, junto con cualesquiera acuerdos, divulgaciones, cuadros y políticas específicos del producto que resulten aplicables, constituyen el acuerdo íntegro entre usted y LLOYDS Bank en relación con la materia aquí tratada, salvo que queden sustituidos por un acuerdo escrito separado firmado por representantes autorizados.',
+      'Estos Términos, junto con cualesquiera acuerdos, divulgaciones, cuadros y políticas específicos del producto que resulten aplicables, constituyen el acuerdo íntegro entre usted y Norton en relación con la materia aquí tratada, salvo que queden sustituidos por un acuerdo escrito separado firmado por representantes autorizados.',
 
     'terms.contact.title': '28. Contáctenos',
     'terms.contact.p1':
@@ -804,7 +804,7 @@ export const termsOfServiceTranslations = {
   it: {
     'terms.pageTitle': 'Termini di Servizio',
     'terms.heroDescription':
-      "Questi Termini di Servizio disciplinano l'accesso e l'uso dei servizi bancari, di pagamento, fiat e di asset digitali di LLOYDS Bank. Sono destinati a stabilire un quadro giuridico chiaro per l'uso delle nostre piattaforme, dei nostri prodotti e dei relativi servizi finanziari.",
+      "Questi Termini di Servizio disciplinano l'accesso e l'uso dei servizi bancari, di pagamento, fiat e di asset digitali di Norton. Sono destinati a stabilire un quadro giuridico chiaro per l'uso delle nostre piattaforme, dei nostri prodotti e dei relativi servizi finanziari.",
 
     'terms.onThisPage': 'In questa pagina',
     'terms.contactNav': '28. Contattaci',
@@ -816,7 +816,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section1.title': '1. Accettazione dei Termini',
     'terms.section1.p1':
-      "Questi Termini di Servizio disciplinano l'accesso e l'uso del sito web, delle applicazioni, delle piattaforme, dei prodotti e dei servizi messi a disposizione da LLOYDS Bank, inclusi i servizi bancari, di pagamento, fiat, di asset digitali e i relativi servizi finanziari.",
+      "Questi Termini di Servizio disciplinano l'accesso e l'uso del sito web, delle applicazioni, delle piattaforme, dei prodotti e dei servizi messi a disposizione da Norton, inclusi i servizi bancari, di pagamento, fiat, di asset digitali e i relativi servizi finanziari.",
     'terms.section1.p2':
       "Accedendo ai nostri servizi o utilizzandoli, l'utente accetta di essere vincolato dai presenti Termini, insieme a eventuali ulteriori politiche, informative, accordi, prospetti commissionale, termini di prodotto e avvisi richiesti dalla legge che possano applicarsi a servizi o giurisdizioni specifici. Se l'utente non accetta questi Termini, non deve accedere ai nostri servizi né utilizzarli.",
 
@@ -828,9 +828,9 @@ export const termsOfServiceTranslations = {
 
     'terms.section3.title': '3. Natura dei servizi',
     'terms.section3.p1':
-      'LLOYDS Bank può fornire o agevolare l’accesso a una gamma di prodotti e servizi finanziari, inclusi conti fiat, servizi di pagamento, carte, trasferimenti, funzionalità di tesoreria, servizi di asset digitali, servizi correlati a wallet, servizi di custodia, servizi di conversione e altri prodotti che possono essere resi disponibili di volta in volta.',
+      'Norton può fornire o agevolare l’accesso a una gamma di prodotti e servizi finanziari, inclusi conti fiat, servizi di pagamento, carte, trasferimenti, funzionalità di tesoreria, servizi di asset digitali, servizi correlati a wallet, servizi di custodia, servizi di conversione e altri prodotti che possono essere resi disponibili di volta in volta.',
     'terms.section3.p2':
-      'Determinati servizi possono essere offerti direttamente da LLOYDS Bank, mentre altri possono essere offerti tramite affiliate, partner regolamentati, istituti bancari, custodi, processori di pagamento, fornitori tecnologici o altri fornitori di servizi terzi. La disponibilità dei servizi può dipendere dalla giurisdizione, dalla categoria di cliente, dallo stato di onboarding, dalla valutazione del rischio e dalle autorizzazioni regolamentari.',
+      'Determinati servizi possono essere offerti direttamente da Norton, mentre altri possono essere offerti tramite affiliate, partner regolamentati, istituti bancari, custodi, processori di pagamento, fornitori tecnologici o altri fornitori di servizi terzi. La disponibilità dei servizi può dipendere dalla giurisdizione, dalla categoria di cliente, dallo stato di onboarding, dalla valutazione del rischio e dalle autorizzazioni regolamentari.',
 
     'terms.section4.title': '4. Nessuna offerta dove limitata',
     'terms.section4.p1':
@@ -897,7 +897,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section13.title': '13. Proprietà intellettuale',
     'terms.section13.p1':
-      'Tutti i diritti, titoli e interessi relativi al nostro sito web, alla nostra piattaforma, alle applicazioni, ai sistemi, ai contenuti, al branding, agli elementi di design, al software, alle interfacce, alla documentazione e alla relativa proprietà intellettuale appartengono a LLOYDS Bank, alle sue affiliate, ai suoi licenzianti o ai rispettivi titolari dei diritti.',
+      'Tutti i diritti, titoli e interessi relativi al nostro sito web, alla nostra piattaforma, alle applicazioni, ai sistemi, ai contenuti, al branding, agli elementi di design, al software, alle interfacce, alla documentazione e alla relativa proprietà intellettuale appartengono a Norton, alle sue affiliate, ai suoi licenzianti o ai rispettivi titolari dei diritti.',
     'terms.section13.p2':
       'Fatto salvo quanto previsto dai presenti Termini, concediamo all’utente un diritto limitato, non esclusivo, non trasferibile e revocabile di accedere ai servizi e utilizzarli esclusivamente per finalità lecite e in conformità ai presenti Termini. Nessun diritto di proprietà viene trasferito all’utente.',
 
@@ -950,13 +950,13 @@ export const termsOfServiceTranslations = {
 
     'terms.section20.title': '20. Limitazione di responsabilità',
     'terms.section20.p1':
-      'Nella massima misura consentita dalla legge applicabile, LLOYDS Bank e le sue affiliate, i suoi dirigenti, amministratori, dipendenti, agenti, appaltatori, licenzianti e fornitori di servizi non saranno responsabili per danni indiretti, incidentali, consequenziali, speciali, punitivi o esemplari, né per eventuali perdite di profitti, ricavi, attività, opportunità, avviamento, dati, asset digitali, risparmi attesi o uso derivanti da o connessi ai servizi o ai presenti Termini.',
+      'Nella massima misura consentita dalla legge applicabile, Norton e le sue affiliate, i suoi dirigenti, amministratori, dipendenti, agenti, appaltatori, licenzianti e fornitori di servizi non saranno responsabili per danni indiretti, incidentali, consequenziali, speciali, punitivi o esemplari, né per eventuali perdite di profitti, ricavi, attività, opportunità, avviamento, dati, asset digitali, risparmi attesi o uso derivanti da o connessi ai servizi o ai presenti Termini.',
     'terms.section20.p2':
       'Nella massima misura consentita dalla legge, la nostra responsabilità complessiva per qualsiasi pretesa connessa ai servizi o ai presenti Termini sarà limitata alle commissioni pagate dall’utente a noi per il servizio rilevante nel periodo di dodici mesi precedente all’evento che ha dato origine alla pretesa, salvo che una diversa limitazione sia richiesta dalla legge applicabile o espressamente concordata per iscritto.',
 
     'terms.section21.title': '21. Indennizzo',
     'terms.section21.p1':
-      "L'utente accetta di indennizzare, difendere e tenere indenni LLOYDS Bank e le sue affiliate, i suoi dirigenti, amministratori, dipendenti, agenti e fornitori di servizi da e contro qualsiasi perdita, responsabilità, danno, sanzione, costo, pretesa, spesa o richiesta, incluse le spese legali, derivanti da o connessi alla violazione dei presenti Termini, all'uso improprio dei servizi, alla violazione della legge, alla violazione di diritti o all'uso dei servizi per conto di un'altra persona o entità.",
+      "L'utente accetta di indennizzare, difendere e tenere indenni Norton e le sue affiliate, i suoi dirigenti, amministratori, dipendenti, agenti e fornitori di servizi da e contro qualsiasi perdita, responsabilità, danno, sanzione, costo, pretesa, spesa o richiesta, incluse le spese legali, derivanti da o connessi alla violazione dei presenti Termini, all'uso improprio dei servizi, alla violazione della legge, alla violazione di diritti o all'uso dei servizi per conto di un'altra persona o entità.",
 
     'terms.section22.title': '22. Privacy e uso dei dati',
     'terms.section22.p1':
@@ -986,7 +986,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section27.title': '27. Intero accordo',
     'terms.section27.p1':
-      'I presenti Termini, insieme a eventuali accordi, informative, prospetti e politiche specifici del prodotto applicabili, costituiscono l’intero accordo tra l’utente e LLOYDS Bank in relazione alla materia qui trattata, salvo che siano sostituiti da un accordo scritto separato sottoscritto da rappresentanti autorizzati.',
+      'I presenti Termini, insieme a eventuali accordi, informative, prospetti e politiche specifici del prodotto applicabili, costituiscono l’intero accordo tra l’utente e Norton in relazione alla materia qui trattata, salvo che siano sostituiti da un accordo scritto separato sottoscritto da rappresentanti autorizzati.',
 
     'terms.contact.title': '28. Contattaci',
     'terms.contact.p1':
@@ -1004,7 +1004,7 @@ export const termsOfServiceTranslations = {
   el: {
     'terms.pageTitle': 'Όροι Χρήσης',
     'terms.heroDescription':
-      'Οι παρόντες Όροι Χρήσης διέπουν την πρόσβαση και τη χρήση των τραπεζικών, πληρωμών, fiat και ψηφιακών περιουσιακών στοιχείων υπηρεσιών της LLOYDS Bank. Σκοπός τους είναι να θεσπίσουν ένα σαφές νομικό πλαίσιο για τη χρήση των πλατφορμών, των προϊόντων και των συναφών χρηματοοικονομικών υπηρεσιών μας.',
+      'Οι παρόντες Όροι Χρήσης διέπουν την πρόσβαση και τη χρήση των τραπεζικών, πληρωμών, fiat και ψηφιακών περιουσιακών στοιχείων υπηρεσιών της Norton. Σκοπός τους είναι να θεσπίσουν ένα σαφές νομικό πλαίσιο για τη χρήση των πλατφορμών, των προϊόντων και των συναφών χρηματοοικονομικών υπηρεσιών μας.',
 
     'terms.onThisPage': 'Σε αυτή τη σελίδα',
     'terms.contactNav': '28. Επικοινωνήστε μαζί μας',
@@ -1016,7 +1016,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section1.title': '1. Αποδοχή των Όρων',
     'terms.section1.p1':
-      'Οι παρόντες Όροι Χρήσης διέπουν την πρόσβασή σας και τη χρήση του ιστότοπου, των εφαρμογών, των πλατφορμών, των προϊόντων και των υπηρεσιών που διατίθενται από τη LLOYDS Bank, συμπεριλαμβανομένων τραπεζικών υπηρεσιών, υπηρεσιών πληρωμών, fiat, ψηφιακών περιουσιακών στοιχείων και συναφών χρηματοοικονομικών υπηρεσιών.',
+      'Οι παρόντες Όροι Χρήσης διέπουν την πρόσβασή σας και τη χρήση του ιστότοπου, των εφαρμογών, των πλατφορμών, των προϊόντων και των υπηρεσιών που διατίθενται από τη Norton, συμπεριλαμβανομένων τραπεζικών υπηρεσιών, υπηρεσιών πληρωμών, fiat, ψηφιακών περιουσιακών στοιχείων και συναφών χρηματοοικονομικών υπηρεσιών.',
     'terms.section1.p2':
       'Με την πρόσβαση ή τη χρήση των υπηρεσιών μας, συμφωνείτε να δεσμεύεστε από τους παρόντες Όρους, μαζί με οποιεσδήποτε πρόσθετες πολιτικές, γνωστοποιήσεις, συμφωνίες, πίνακες τελών, όρους προϊόντων και νομικά απαιτούμενες ειδοποιήσεις που ενδέχεται να ισχύουν για συγκεκριμένες υπηρεσίες ή δικαιοδοσίες. Εάν δεν συμφωνείτε με τους παρόντες Όρους, δεν πρέπει να αποκτάτε πρόσβαση ούτε να χρησιμοποιείτε τις υπηρεσίες μας.',
 
@@ -1028,9 +1028,9 @@ export const termsOfServiceTranslations = {
 
     'terms.section3.title': '3. Φύση των υπηρεσιών',
     'terms.section3.p1':
-      'Η LLOYDS Bank μπορεί να παρέχει ή να διευκολύνει την πρόσβαση σε ένα φάσμα χρηματοοικονομικών προϊόντων και υπηρεσιών, συμπεριλαμβανομένων λογαριασμών fiat, υπηρεσιών πληρωμών, καρτών, μεταφορών, λειτουργιών ταμειακής διαχείρισης, υπηρεσιών ψηφιακών περιουσιακών στοιχείων, υπηρεσιών σχετικών με wallet, υπηρεσιών θεματοφυλακής, υπηρεσιών μετατροπής και άλλων προϊόντων που μπορεί να διατίθενται κατά καιρούς.',
+      'Η Norton μπορεί να παρέχει ή να διευκολύνει την πρόσβαση σε ένα φάσμα χρηματοοικονομικών προϊόντων και υπηρεσιών, συμπεριλαμβανομένων λογαριασμών fiat, υπηρεσιών πληρωμών, καρτών, μεταφορών, λειτουργιών ταμειακής διαχείρισης, υπηρεσιών ψηφιακών περιουσιακών στοιχείων, υπηρεσιών σχετικών με wallet, υπηρεσιών θεματοφυλακής, υπηρεσιών μετατροπής και άλλων προϊόντων που μπορεί να διατίθενται κατά καιρούς.',
     'terms.section3.p2':
-      'Ορισμένες υπηρεσίες μπορεί να προσφέρονται απευθείας από τη LLOYDS Bank, ενώ άλλες μπορεί να προσφέρονται μέσω συνδεδεμένων εταιρειών, ρυθμιζόμενων συνεργατών, τραπεζικών ιδρυμάτων, θεματοφυλάκων, παρόχων επεξεργασίας πληρωμών, τεχνολογικών παρόχων ή άλλων τρίτων παρόχων υπηρεσιών. Η διαθεσιμότητα των υπηρεσιών μπορεί να εξαρτάται από τη δικαιοδοσία, την κατηγορία πελάτη, την κατάσταση onboarding, την αξιολόγηση κινδύνου και τις κανονιστικές άδειες.',
+      'Ορισμένες υπηρεσίες μπορεί να προσφέρονται απευθείας από τη Norton, ενώ άλλες μπορεί να προσφέρονται μέσω συνδεδεμένων εταιρειών, ρυθμιζόμενων συνεργατών, τραπεζικών ιδρυμάτων, θεματοφυλάκων, παρόχων επεξεργασίας πληρωμών, τεχνολογικών παρόχων ή άλλων τρίτων παρόχων υπηρεσιών. Η διαθεσιμότητα των υπηρεσιών μπορεί να εξαρτάται από τη δικαιοδοσία, την κατηγορία πελάτη, την κατάσταση onboarding, την αξιολόγηση κινδύνου και τις κανονιστικές άδειες.',
 
     'terms.section4.title': '4. Καμία προσφορά όπου απαγορεύεται ή περιορίζεται',
     'terms.section4.p1':
@@ -1097,7 +1097,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section13.title': '13. Πνευματική ιδιοκτησία',
     'terms.section13.p1':
-      'Όλα τα δικαιώματα, ο τίτλος και τα συμφέροντα επί του ιστότοπου, της πλατφόρμας, των εφαρμογών, των συστημάτων, του περιεχομένου, της επωνυμίας, των στοιχείων σχεδιασμού, του λογισμικού, των διεπαφών, της τεκμηρίωσης και της σχετικής πνευματικής ιδιοκτησίας ανήκουν στη LLOYDS Bank, στις συνδεδεμένες εταιρείες της, στους δικαιοπαρόχους της ή στους αντίστοιχους δικαιούχους δικαιωμάτων.',
+      'Όλα τα δικαιώματα, ο τίτλος και τα συμφέροντα επί του ιστότοπου, της πλατφόρμας, των εφαρμογών, των συστημάτων, του περιεχομένου, της επωνυμίας, των στοιχείων σχεδιασμού, του λογισμικού, των διεπαφών, της τεκμηρίωσης και της σχετικής πνευματικής ιδιοκτησίας ανήκουν στη Norton, στις συνδεδεμένες εταιρείες της, στους δικαιοπαρόχους της ή στους αντίστοιχους δικαιούχους δικαιωμάτων.',
     'terms.section13.p2':
       'Με την επιφύλαξη των παρόντων Όρων, σας παρέχουμε περιορισμένο, μη αποκλειστικό, μη μεταβιβάσιμο και ανακλητό δικαίωμα πρόσβασης και χρήσης των υπηρεσιών αποκλειστικά για νόμιμους σκοπούς και σύμφωνα με τους παρόντες Όρους. Δεν μεταβιβάζονται σε εσάς δικαιώματα κυριότητας.',
 
@@ -1150,13 +1150,13 @@ export const termsOfServiceTranslations = {
 
     'terms.section20.title': '20. Περιορισμός ευθύνης',
     'terms.section20.p1':
-      'Στον μέγιστο βαθμό που επιτρέπεται από το εφαρμοστέο δίκαιο, η LLOYDS Bank και οι συνδεδεμένες εταιρείες της, τα στελέχη, οι διευθυντές, οι υπάλληλοι, οι αντιπρόσωποι, οι ανάδοχοι, οι δικαιοπάροχοι και οι πάροχοι υπηρεσιών της δεν ευθύνονται για οποιεσδήποτε έμμεσες, παρεπόμενες, επακόλουθες, ειδικές, ποινικές ή παραδειγματικές ζημίες, ούτε για οποιαδήποτε απώλεια κερδών, εσόδων, επιχείρησης, ευκαιρίας, υπεραξίας, δεδομένων, ψηφιακών περιουσιακών στοιχείων, αναμενόμενων εξοικονομήσεων ή χρήσης που προκύπτει από ή σε σχέση με τις υπηρεσίες ή τους παρόντες Όρους.',
+      'Στον μέγιστο βαθμό που επιτρέπεται από το εφαρμοστέο δίκαιο, η Norton και οι συνδεδεμένες εταιρείες της, τα στελέχη, οι διευθυντές, οι υπάλληλοι, οι αντιπρόσωποι, οι ανάδοχοι, οι δικαιοπάροχοι και οι πάροχοι υπηρεσιών της δεν ευθύνονται για οποιεσδήποτε έμμεσες, παρεπόμενες, επακόλουθες, ειδικές, ποινικές ή παραδειγματικές ζημίες, ούτε για οποιαδήποτε απώλεια κερδών, εσόδων, επιχείρησης, ευκαιρίας, υπεραξίας, δεδομένων, ψηφιακών περιουσιακών στοιχείων, αναμενόμενων εξοικονομήσεων ή χρήσης που προκύπτει από ή σε σχέση με τις υπηρεσίες ή τους παρόντες Όρους.',
     'terms.section20.p2':
       'Στον μέγιστο βαθμό που επιτρέπεται από τον νόμο, η συνολική ευθύνη μας για οποιαδήποτε αξίωση που προκύπτει σε σχέση με τις υπηρεσίες ή τους παρόντες Όρους θα περιορίζεται στα τέλη που μας καταβάλατε για τη σχετική υπηρεσία κατά τη δωδεκάμηνη περίοδο που προηγείται του γεγονότος που έδωσε αφορμή για την αξίωση, εκτός εάν διαφορετικός περιορισμός απαιτείται από το εφαρμοστέο δίκαιο ή έχει συμφωνηθεί ρητά εγγράφως.',
 
     'terms.section21.title': '21. Αποζημίωση',
     'terms.section21.p1':
-      'Συμφωνείτε να αποζημιώνετε, να υπερασπίζεστε και να απαλλάσσετε τη LLOYDS Bank και τις συνδεδεμένες εταιρείες της, τα στελέχη, τους διευθυντές, τους υπαλλήλους, τους αντιπροσώπους και τους παρόχους υπηρεσιών της από και έναντι οποιωνδήποτε απωλειών, υποχρεώσεων, ζημιών, κυρώσεων, εξόδων, αξιώσεων, δαπανών ή απαιτήσεων, συμπεριλαμβανομένων νομικών εξόδων, που προκύπτουν από ή σχετίζονται με την παραβίαση των παρόντων Όρων από εσάς, την κακή χρήση των υπηρεσιών, την παραβίαση νόμου, την προσβολή δικαιωμάτων ή τη χρήση των υπηρεσιών εκ μέρους άλλου προσώπου ή οντότητας.',
+      'Συμφωνείτε να αποζημιώνετε, να υπερασπίζεστε και να απαλλάσσετε τη Norton και τις συνδεδεμένες εταιρείες της, τα στελέχη, τους διευθυντές, τους υπαλλήλους, τους αντιπροσώπους και τους παρόχους υπηρεσιών της από και έναντι οποιωνδήποτε απωλειών, υποχρεώσεων, ζημιών, κυρώσεων, εξόδων, αξιώσεων, δαπανών ή απαιτήσεων, συμπεριλαμβανομένων νομικών εξόδων, που προκύπτουν από ή σχετίζονται με την παραβίαση των παρόντων Όρων από εσάς, την κακή χρήση των υπηρεσιών, την παραβίαση νόμου, την προσβολή δικαιωμάτων ή τη χρήση των υπηρεσιών εκ μέρους άλλου προσώπου ή οντότητας.',
 
     'terms.section22.title': '22. Απόρρητο και χρήση δεδομένων',
     'terms.section22.p1':
@@ -1186,7 +1186,7 @@ export const termsOfServiceTranslations = {
 
     'terms.section27.title': '27. Συνολική συμφωνία',
     'terms.section27.p1':
-      'Οι παρόντες Όροι, μαζί με τυχόν εφαρμοστέες συμφωνίες ειδικές για προϊόντα, γνωστοποιήσεις, πίνακες και πολιτικές, συνιστούν τη συνολική συμφωνία μεταξύ εσάς και της LLOYDS Bank σε σχέση με το αντικείμενο που ρυθμίζεται στο παρόν, εκτός εάν αντικαθίστανται από ξεχωριστή γραπτή συμφωνία που έχει υπογραφεί από εξουσιοδοτημένους εκπροσώπους.',
+      'Οι παρόντες Όροι, μαζί με τυχόν εφαρμοστέες συμφωνίες ειδικές για προϊόντα, γνωστοποιήσεις, πίνακες και πολιτικές, συνιστούν τη συνολική συμφωνία μεταξύ εσάς και της Norton σε σχέση με το αντικείμενο που ρυθμίζεται στο παρόν, εκτός εάν αντικαθίστανται από ξεχωριστή γραπτή συμφωνία που έχει υπογραφεί από εξουσιοδοτημένους εκπροσώπους.',
 
     'terms.contact.title': '28. Επικοινωνήστε μαζί μας',
     'terms.contact.p1':

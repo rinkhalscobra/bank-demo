@@ -15,7 +15,7 @@ registerTranslations({
 
     'cookies.modal.title': 'Cookie preferences',
     'cookies.modal.description':
-      'Choose how LLOYDS Bank may use optional cookies and similar technologies on this device. You can update these choices at any time from the footer.',
+      'Choose how Norton may use optional cookies and similar technologies on this device. You can update these choices at any time from the footer.',
     'cookies.modal.lastUpdated': 'Consent standard updated June 13, 2026',
     'cookies.modal.close': 'Close preferences',
     'cookies.modal.save': 'Save choices',
@@ -70,7 +70,7 @@ registerTranslations({
 
     'cookies.modal.title': 'Préférences de cookies',
     'cookies.modal.description':
-      'Choisissez comment LLOYDS Bank peut utiliser les cookies facultatifs et technologies similaires sur cet appareil. Vous pouvez modifier ces choix à tout moment depuis le pied de page.',
+      'Choisissez comment Norton peut utiliser les cookies facultatifs et technologies similaires sur cet appareil. Vous pouvez modifier ces choix à tout moment depuis le pied de page.',
     'cookies.modal.lastUpdated': 'Norme de consentement mise à jour le 13 juin 2026',
     'cookies.modal.close': 'Fermer les préférences',
     'cookies.modal.save': 'Enregistrer les choix',
@@ -125,7 +125,7 @@ registerTranslations({
 
     'cookies.modal.title': 'Cookie-Einstellungen',
     'cookies.modal.description':
-      'Wählen Sie, wie LLOYDS Bank optionale Cookies und ähnliche Technologien auf diesem Gerät verwenden darf. Sie können diese Auswahl jederzeit über die Fußzeile ändern.',
+      'Wählen Sie, wie Norton optionale Cookies und ähnliche Technologien auf diesem Gerät verwenden darf. Sie können diese Auswahl jederzeit über die Fußzeile ändern.',
     'cookies.modal.lastUpdated': 'Einwilligungsstandard aktualisiert am 13. Juni 2026',
     'cookies.modal.close': 'Einstellungen schließen',
     'cookies.modal.save': 'Auswahl speichern',
@@ -180,7 +180,7 @@ registerTranslations({
 
     'cookies.modal.title': 'Preferencias de cookies',
     'cookies.modal.description':
-      'Elige cómo LLOYDS Bank puede usar cookies opcionales y tecnologías similares en este dispositivo. Puedes actualizar estas opciones en cualquier momento desde el pie de página.',
+      'Elige cómo Norton puede usar cookies opcionales y tecnologías similares en este dispositivo. Puedes actualizar estas opciones en cualquier momento desde el pie de página.',
     'cookies.modal.lastUpdated': 'Estándar de consentimiento actualizado el 13 de junio de 2026',
     'cookies.modal.close': 'Cerrar preferencias',
     'cookies.modal.save': 'Guardar opciones',
@@ -235,7 +235,7 @@ registerTranslations({
 
     'cookies.modal.title': 'Preferenze cookie',
     'cookies.modal.description':
-      'Scegli come LLOYDS Bank può usare cookie opzionali e tecnologie simili su questo dispositivo. Puoi aggiornare queste scelte in qualsiasi momento dal piè di pagina.',
+      'Scegli come Norton può usare cookie opzionali e tecnologie simili su questo dispositivo. Puoi aggiornare queste scelte in qualsiasi momento dal piè di pagina.',
     'cookies.modal.lastUpdated': 'Standard di consenso aggiornato il 13 giugno 2026',
     'cookies.modal.close': 'Chiudi preferenze',
     'cookies.modal.save': 'Salva scelte',
@@ -290,7 +290,7 @@ registerTranslations({
 
     'cookies.modal.title': 'Ustawienia plików cookie',
     'cookies.modal.description':
-      'Wybierz, w jaki sposób LLOYDS Bank może używać opcjonalnych plików cookie i podobnych technologii na tym urządzeniu. Ustawienia możesz zmienić w dowolnym momencie w stopce.',
+      'Wybierz, w jaki sposób Norton może używać opcjonalnych plików cookie i podobnych technologii na tym urządzeniu. Ustawienia możesz zmienić w dowolnym momencie w stopce.',
     'cookies.modal.lastUpdated': 'Standard zgody zaktualizowano 13 czerwca 2026 r.',
     'cookies.modal.close': 'Zamknij ustawienia',
     'cookies.modal.save': 'Zapisz ustawienia',
@@ -345,7 +345,7 @@ registerTranslations({
 
     'cookies.modal.title': 'Προτιμήσεις cookies',
     'cookies.modal.description':
-      'Επιλέξτε πώς μπορεί η LLOYDS Bank να χρησιμοποιεί προαιρετικά cookies και παρόμοιες τεχνολογίες σε αυτήν τη συσκευή. Μπορείτε να ενημερώσετε αυτές τις επιλογές οποιαδήποτε στιγμή από το υποσέλιδο.',
+      'Επιλέξτε πώς μπορεί η Norton να χρησιμοποιεί προαιρετικά cookies και παρόμοιες τεχνολογίες σε αυτήν τη συσκευή. Μπορείτε να ενημερώσετε αυτές τις επιλογές οποιαδήποτε στιγμή από το υποσέλιδο.',
     'cookies.modal.lastUpdated': 'Το πρότυπο συγκατάθεσης ενημερώθηκε στις 13 Ιουνίου 2026',
     'cookies.modal.close': 'Κλείσιμο προτιμήσεων',
     'cookies.modal.save': 'Αποθήκευση επιλογών',

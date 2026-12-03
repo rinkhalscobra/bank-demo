@@ -5,7 +5,7 @@ export const disclosuresTranslations = {
     'disclosures.eyebrow': 'Legal & Compliance',
     'disclosures.pageTitle': 'Disclosures',
     'disclosures.heroDescription':
-      "These disclosures are intended to provide important legal, regulatory, operational, and risk-related information concerning LLOYDS Bank's banking, payment, fiat, and digital asset services. They should be read carefully together with our Terms of Service, Privacy Policy, product-specific terms, and all applicable customer documentation.",
+      "These disclosures are intended to provide important legal, regulatory, operational, and risk-related information concerning Norton's banking, payment, fiat, and digital asset services. They should be read carefully together with our Terms of Service, Privacy Policy, product-specific terms, and all applicable customer documentation.",
     'disclosures.effectiveDate': 'Effective Date',
     'disclosures.effectiveDateValue': '[Insert Date]',
     'disclosures.lastUpdated': 'Last Updated',
@@ -21,11 +21,11 @@ export const disclosuresTranslations = {
     'disclosures.section1.p1':
       'The information made available on this website is provided for general informational purposes only and does not constitute legal, regulatory, tax, accounting, investment, financial, or other professional advice. Nothing on this website shall be interpreted as a recommendation, solicitation, offer, or invitation to buy, sell, hold, transfer, or otherwise deal in any financial product, banking service, payment instrument, or digital asset except where expressly stated and lawfully permitted.',
     'disclosures.section1.p2':
-      'LLOYDS Bank may provide or facilitate access to fiat, banking, payment, card, treasury, and digital asset-related services, subject to applicable laws, licensing conditions, internal risk policies, customer eligibility, onboarding requirements, and jurisdictional restrictions.',
+      'Norton may provide or facilitate access to fiat, banking, payment, card, treasury, and digital asset-related services, subject to applicable laws, licensing conditions, internal risk policies, customer eligibility, onboarding requirements, and jurisdictional restrictions.',
 
     'disclosures.section2.title': '2. No Offer or Solicitation Where Restricted',
     'disclosures.section2.p1':
-      'Access to this website and the services described herein may be restricted or prohibited in certain jurisdictions. Nothing on this website is directed at or intended for distribution to any person or entity in any jurisdiction where such distribution, access, or use would be unlawful or would require registration, licensing, or authorization not held by LLOYDS Bank or its relevant affiliates or partners.',
+      'Access to this website and the services described herein may be restricted or prohibited in certain jurisdictions. Nothing on this website is directed at or intended for distribution to any person or entity in any jurisdiction where such distribution, access, or use would be unlawful or would require registration, licensing, or authorization not held by Norton or its relevant affiliates or partners.',
     'disclosures.section2.p2':
       'It is your responsibility to ensure that your access to and use of this website and any related services are lawful in your jurisdiction and consistent with all applicable legal and regulatory requirements.',
 
@@ -33,11 +33,11 @@ export const disclosuresTranslations = {
     'disclosures.section3.p1':
       'Products and services referenced on this website may not be available to all customers, in all regions, or at all times. Availability may depend on customer type, onboarding outcome, jurisdiction, regulatory status, sanctions screening, risk assessment, product suitability, operational considerations, banking partner support, custody support, and other internal or third-party conditions.',
     'disclosures.section3.p2':
-      'LLOYDS Bank reserves the right to modify, suspend, withdraw, restrict, or discontinue any product, feature, jurisdiction, service channel, asset support, or customer segment at any time, to the extent permitted by applicable law.',
+      'Norton reserves the right to modify, suspend, withdraw, restrict, or discontinue any product, feature, jurisdiction, service channel, asset support, or customer segment at any time, to the extent permitted by applicable law.',
 
     'disclosures.section4.title': '4. Banking and Fiat Services Disclosure',
     'disclosures.section4.p1':
-      'Banking, fiat, transfer, payment, card, treasury, and related services may be provided directly by LLOYDS Bank, through affiliates, or in conjunction with third-party banking institutions, payment processors, card issuers, correspondent institutions, settlement intermediaries, or regulated partners.',
+      'Banking, fiat, transfer, payment, card, treasury, and related services may be provided directly by Norton, through affiliates, or in conjunction with third-party banking institutions, payment processors, card issuers, correspondent institutions, settlement intermediaries, or regulated partners.',
     'disclosures.section4.p2':
       'Processing times, transaction execution, settlement, currency conversion, transfer routing, service availability, and account functionality may be affected by intermediary requirements, regulatory review, sanctions checks, market conditions, cut-off times, public holidays, technical dependencies, and operational delays.',
 
@@ -45,7 +45,7 @@ export const disclosuresTranslations = {
     'disclosures.section5.p1':
       "Cryptocurrency is accepted only as an external payment method for taxes and adding funds. Accounts hold fiat currencies; crypto balances, trading, staking and custody are not offered.",
     'disclosures.section5.p2':
-      'Not all digital assets are supported, and supported assets may be changed, suspended, delisted, restricted, or discontinued at any time. LLOYDS Bank does not guarantee continued support for any particular blockchain network, token, wallet standard, protocol, or asset feature.',
+      'Not all digital assets are supported, and supported assets may be changed, suspended, delisted, restricted, or discontinued at any time. Norton does not guarantee continued support for any particular blockchain network, token, wallet standard, protocol, or asset feature.',
 
     'disclosures.section6.title': '6. Digital Asset Risk Disclosure',
     'disclosures.section6.p1':
@@ -55,7 +55,7 @@ export const disclosuresTranslations = {
 
     'disclosures.section7.title': '7. Blockchain Network Disclosure',
     'disclosures.section7.p1':
-      'Blockchain networks operate independently of LLOYDS Bank and may be subject to congestion, forks, validator or miner behavior, network attacks, protocol changes, software vulnerabilities, node outages, transaction reordering, transaction failure, or permanent loss events. Transaction confirmation times may vary and are beyond our control.',
+      'Blockchain networks operate independently of Norton and may be subject to congestion, forks, validator or miner behavior, network attacks, protocol changes, software vulnerabilities, node outages, transaction reordering, transaction failure, or permanent loss events. Transaction confirmation times may vary and are beyond our control.',
     'disclosures.section7.p2':
       'Blockchain transactions may be irreversible. Once a transaction has been initiated, broadcast, or confirmed on a blockchain network, it may not be capable of cancellation, reversal, recovery, or amendment.',
 
@@ -63,7 +63,7 @@ export const disclosuresTranslations = {
     'disclosures.section8.p1':
       'Customers are solely responsible for verifying wallet addresses, destination details, supported assets, network compatibility, memo tags, payment references, and transaction instructions before initiating any transfer of fiat funds or digital assets.',
     'disclosures.section8.p2':
-      'LLOYDS Bank is not responsible for losses resulting from inaccurate payment instructions, unsupported assets, incompatible blockchain networks, incorrect wallet addresses, omitted tags or references, third-party wallet failures, or user error.',
+      'Norton is not responsible for losses resulting from inaccurate payment instructions, unsupported assets, incompatible blockchain networks, incorrect wallet addresses, omitted tags or references, third-party wallet failures, or user error.',
 
     'disclosures.section9.title': '9. No Investment Advice',
     'disclosures.section9.p1':
@@ -73,11 +73,11 @@ export const disclosuresTranslations = {
 
     'disclosures.section10.title': '10. No Fiduciary Relationship',
     'disclosures.section10.p1':
-      'Unless expressly agreed in a separate written agreement, LLOYDS Bank does not act as your fiduciary, investment adviser, trustee, broker, agent, tax adviser, legal adviser, or personal financial adviser by virtue of your access to this website or use of any service referenced herein.',
+      'Unless expressly agreed in a separate written agreement, Norton does not act as your fiduciary, investment adviser, trustee, broker, agent, tax adviser, legal adviser, or personal financial adviser by virtue of your access to this website or use of any service referenced herein.',
 
     'disclosures.section11.title': '11. No Guarantee of Returns or Performance',
     'disclosures.section11.p1':
-      'LLOYDS Bank does not guarantee any rate of return, value preservation, price outcome, yield, profit, execution quality, liquidity level, market access continuity, or future performance in relation to any product, service, or digital asset.',
+      'Norton does not guarantee any rate of return, value preservation, price outcome, yield, profit, execution quality, liquidity level, market access continuity, or future performance in relation to any product, service, or digital asset.',
     'disclosures.section11.p2':
       'Any examples, scenarios, figures, or illustrations provided on this website are for informational purposes only and should not be relied upon as assurances, forecasts, or promises of future results.',
 
@@ -85,11 +85,11 @@ export const disclosuresTranslations = {
     'disclosures.section12.p1':
       'Certain services may depend on third-party providers, including banking institutions, card schemes, custodians, blockchain infrastructure providers, identity verification vendors, liquidity venues, payment processors, cloud providers, analytics providers, and other technology or compliance service providers.',
     'disclosures.section12.p2':
-      'LLOYDS Bank is not responsible for third-party acts, omissions, insolvency, service outages, restrictions, misconduct, technical failures, or delays except to the extent such responsibility cannot lawfully be excluded.',
+      'Norton is not responsible for third-party acts, omissions, insolvency, service outages, restrictions, misconduct, technical failures, or delays except to the extent such responsibility cannot lawfully be excluded.',
 
     'disclosures.section13.title': '13. Compliance, AML, and Sanctions Disclosure',
     'disclosures.section13.p1':
-      'LLOYDS Bank may conduct customer due diligence, enhanced due diligence, sanctions screening, politically exposed person screening, adverse media review, transaction monitoring, wallet screening, source-of-funds review, source-of-wealth review, and other compliance controls as required by law, regulation, internal policy, or risk management standards.',
+      'Norton may conduct customer due diligence, enhanced due diligence, sanctions screening, politically exposed person screening, adverse media review, transaction monitoring, wallet screening, source-of-funds review, source-of-wealth review, and other compliance controls as required by law, regulation, internal policy, or risk management standards.',
     'disclosures.section13.p2':
       'We may delay, reject, block, freeze, suspend, report, or restrict transactions, services, account access, or customer relationships where required or permitted by law or where we determine that elevated legal, regulatory, sanctions, fraud, or financial crime risk may be present.',
 
@@ -115,17 +115,17 @@ export const disclosuresTranslations = {
     'disclosures.section17.p1':
       'Customers are solely responsible for determining and satisfying their own tax obligations associated with any service, product, account, fiat transaction, digital asset transaction, conversion, transfer, holding, gain, loss, or income event.',
     'disclosures.section17.p2':
-      'LLOYDS Bank does not provide tax advice through this website. Independent professional tax advice should be obtained in light of your specific circumstances and jurisdictions.',
+      'Norton does not provide tax advice through this website. Independent professional tax advice should be obtained in light of your specific circumstances and jurisdictions.',
 
     'disclosures.section18.title': '18. Forward-Looking and Informational Statements',
     'disclosures.section18.p1':
       'Certain statements on this website may describe planned features, future service availability, anticipated integrations, target timelines, business direction, or operational objectives. Such statements are informational only and are subject to change without notice.',
     'disclosures.section18.p2':
-      'LLOYDS Bank does not undertake any obligation to maintain, update, or complete forward-looking statements except where required by law.',
+      'Norton does not undertake any obligation to maintain, update, or complete forward-looking statements except where required by law.',
 
     'disclosures.section19.title': '19. Website Content Accuracy',
     'disclosures.section19.p1':
-      'Although LLOYDS Bank seeks to ensure that website information is accurate and current, errors, omissions, delays, inaccuracies, or outdated content may occur. No representation or warranty is made that website content is complete, current, error-free, or suitable for your intended purpose.',
+      'Although Norton seeks to ensure that website information is accurate and current, errors, omissions, delays, inaccuracies, or outdated content may occur. No representation or warranty is made that website content is complete, current, error-free, or suitable for your intended purpose.',
     'disclosures.section19.p2':
       'Formal customer documentation, executed agreements, account terms, service notices, and direct communications shall prevail over any general website summary or marketing description to the extent of inconsistency.',
 
@@ -139,14 +139,14 @@ export const disclosuresTranslations = {
 
     'disclosures.section22.title': '22. Changes to Disclosures',
     'disclosures.section22.p1':
-      'LLOYDS Bank may update, revise, supplement, or replace these disclosures at any time to reflect changes in law, regulation, service structure, licensing position, operational model, partner arrangements, risk factors, or website content.',
+      'Norton may update, revise, supplement, or replace these disclosures at any time to reflect changes in law, regulation, service structure, licensing position, operational model, partner arrangements, risk factors, or website content.',
     'disclosures.section22.p2':
       'Continued use of the website or relevant services after updated disclosures become effective may constitute acknowledgment of the revised disclosures to the extent permitted by law.',
 
     'disclosures.contact.title': '23. Contact Us',
     'disclosures.contact.p1':
       'Questions concerning these disclosures, product notices, regulatory statements, or legal website content should be directed to:',
-    'disclosures.contact.office': 'LLOYDS Bank',
+    'disclosures.contact.office': 'Norton',
     'disclosures.contact.department': 'Legal & Compliance Office',
     'disclosures.contact.address1': '[Insert Registered Address]',
     'disclosures.contact.address2': '[Insert City, Country, Postal Code]',
@@ -161,7 +161,7 @@ export const disclosuresTranslations = {
     'disclosures.eyebrow': 'Juridique & Conformité',
     'disclosures.pageTitle': 'Divulgations',
     'disclosures.heroDescription':
-      "Ces divulgations ont pour objet de fournir des informations importantes d'ordre juridique, réglementaire, opérationnel et liées aux risques concernant les services bancaires, de paiement, fiat et d'actifs numériques de LLOYDS Bank. Elles doivent être lues attentivement avec nos Conditions d'utilisation, notre Politique de confidentialité, les conditions propres aux produits et toute documentation client applicable.",
+      "Ces divulgations ont pour objet de fournir des informations importantes d'ordre juridique, réglementaire, opérationnel et liées aux risques concernant les services bancaires, de paiement, fiat et d'actifs numériques de Norton. Elles doivent être lues attentivement avec nos Conditions d'utilisation, notre Politique de confidentialité, les conditions propres aux produits et toute documentation client applicable.",
     'disclosures.effectiveDate': "Date d'effet",
     'disclosures.effectiveDateValue': '[Insérer la date]',
     'disclosures.lastUpdated': 'Dernière mise à jour',
@@ -177,11 +177,11 @@ export const disclosuresTranslations = {
     'disclosures.section1.p1':
       "Les informations mises à disposition sur ce site web sont fournies à titre purement informatif et ne constituent pas un conseil juridique, réglementaire, fiscal, comptable, en investissement, financier ou autre conseil professionnel. Rien sur ce site web ne doit être interprété comme une recommandation, une sollicitation, une offre ou une invitation à acheter, vendre, détenir, transférer ou autrement négocier tout produit financier, service bancaire, instrument de paiement ou actif numérique, sauf mention expresse et lorsque cela est légalement permis.",
     'disclosures.section1.p2':
-      "LLOYDS Bank peut fournir ou faciliter l'accès à des services liés au fiat, à la banque, aux paiements, aux cartes, à la trésorerie et aux actifs numériques, sous réserve des lois applicables, des conditions de licence, des politiques internes de risque, de l'éligibilité du client, des exigences d'onboarding et des restrictions juridictionnelles.",
+      "Norton peut fournir ou faciliter l'accès à des services liés au fiat, à la banque, aux paiements, aux cartes, à la trésorerie et aux actifs numériques, sous réserve des lois applicables, des conditions de licence, des politiques internes de risque, de l'éligibilité du client, des exigences d'onboarding et des restrictions juridictionnelles.",
 
     'disclosures.section2.title': "2. Aucune offre ou sollicitation là où cela est restreint",
     'disclosures.section2.p1':
-      "L'accès à ce site web et aux services qui y sont décrits peut être restreint ou interdit dans certaines juridictions. Rien sur ce site web n'est destiné ou ne doit être distribué à une personne ou entité dans une juridiction où une telle distribution, un tel accès ou une telle utilisation serait illicite ou nécessiterait un enregistrement, une licence ou une autorisation que LLOYDS Bank ou ses affiliés ou partenaires concernés ne détiennent pas.",
+      "L'accès à ce site web et aux services qui y sont décrits peut être restreint ou interdit dans certaines juridictions. Rien sur ce site web n'est destiné ou ne doit être distribué à une personne ou entité dans une juridiction où une telle distribution, un tel accès ou une telle utilisation serait illicite ou nécessiterait un enregistrement, une licence ou une autorisation que Norton ou ses affiliés ou partenaires concernés ne détiennent pas.",
     'disclosures.section2.p2':
       "Il vous incombe de vous assurer que votre accès et votre utilisation de ce site web et de tout service connexe sont licites dans votre juridiction et conformes à toutes les exigences légales et réglementaires applicables.",
 
@@ -189,11 +189,11 @@ export const disclosuresTranslations = {
     'disclosures.section3.p1':
       "Les produits et services mentionnés sur ce site web peuvent ne pas être disponibles pour tous les clients, dans toutes les régions ou à tout moment. Leur disponibilité peut dépendre du type de client, du résultat de l'onboarding, de la juridiction, du statut réglementaire, du filtrage des sanctions, de l'évaluation du risque, de l'adéquation du produit, de considérations opérationnelles, du soutien des partenaires bancaires, du soutien en matière de garde et d'autres conditions internes ou tierces.",
     'disclosures.section3.p2':
-      "LLOYDS Bank se réserve le droit de modifier, suspendre, retirer, restreindre ou interrompre tout produit, fonctionnalité, juridiction, canal de service, prise en charge d'actifs ou segment de clientèle à tout moment, dans la mesure permise par le droit applicable.",
+      "Norton se réserve le droit de modifier, suspendre, retirer, restreindre ou interrompre tout produit, fonctionnalité, juridiction, canal de service, prise en charge d'actifs ou segment de clientèle à tout moment, dans la mesure permise par le droit applicable.",
 
     'disclosures.section4.title': '4. Divulgation relative aux services bancaires et fiat',
     'disclosures.section4.p1':
-      "Les services bancaires, fiat, de transfert, de paiement, de carte, de trésorerie et les services connexes peuvent être fournis directement par LLOYDS Bank, par l'intermédiaire d'affiliés ou conjointement avec des établissements bancaires tiers, des processeurs de paiement, des émetteurs de cartes, des établissements correspondants, des intermédiaires de règlement ou des partenaires réglementés.",
+      "Les services bancaires, fiat, de transfert, de paiement, de carte, de trésorerie et les services connexes peuvent être fournis directement par Norton, par l'intermédiaire d'affiliés ou conjointement avec des établissements bancaires tiers, des processeurs de paiement, des émetteurs de cartes, des établissements correspondants, des intermédiaires de règlement ou des partenaires réglementés.",
     'disclosures.section4.p2':
       "Les délais de traitement, l'exécution des transactions, le règlement, la conversion de devises, l'acheminement des transferts, la disponibilité du service et la fonctionnalité des comptes peuvent être affectés par les exigences des intermédiaires, les examens réglementaires, les contrôles de sanctions, les conditions de marché, les heures limites, les jours fériés, les dépendances techniques et les retards opérationnels.",
 
@@ -201,7 +201,7 @@ export const disclosuresTranslations = {
     'disclosures.section5.p1':
       "Les cryptomonnaies sont acceptées uniquement comme moyen de paiement externe pour les impôts et les ajouts de fonds. Les comptes détiennent des devises classiques ; aucun solde crypto, trading, staking ou service de conservation n’est proposé.",
     'disclosures.section5.p2':
-      "Tous les actifs numériques ne sont pas pris en charge, et les actifs pris en charge peuvent être modifiés, suspendus, retirés de la cote, restreints ou interrompus à tout moment. LLOYDS Bank ne garantit pas la prise en charge continue d'un réseau blockchain, d'un token, d'une norme de wallet, d'un protocole ou d'une fonctionnalité d'actif en particulier.",
+      "Tous les actifs numériques ne sont pas pris en charge, et les actifs pris en charge peuvent être modifiés, suspendus, retirés de la cote, restreints ou interrompus à tout moment. Norton ne garantit pas la prise en charge continue d'un réseau blockchain, d'un token, d'une norme de wallet, d'un protocole ou d'une fonctionnalité d'actif en particulier.",
 
     'disclosures.section6.title': '6. Divulgation des risques liés aux actifs numériques',
     'disclosures.section6.p1':
@@ -211,7 +211,7 @@ export const disclosuresTranslations = {
 
     'disclosures.section7.title': '7. Divulgation relative au réseau blockchain',
     'disclosures.section7.p1':
-      "Les réseaux blockchain fonctionnent indépendamment de LLOYDS Bank et peuvent être soumis à la congestion, aux forks, au comportement des validateurs ou mineurs, aux attaques réseau, aux changements de protocole, aux vulnérabilités logicielles, aux pannes de nœuds, au réordonnancement des transactions, à l'échec des transactions ou à des événements de perte permanente. Les délais de confirmation des transactions peuvent varier et échappent à notre contrôle.",
+      "Les réseaux blockchain fonctionnent indépendamment de Norton et peuvent être soumis à la congestion, aux forks, au comportement des validateurs ou mineurs, aux attaques réseau, aux changements de protocole, aux vulnérabilités logicielles, aux pannes de nœuds, au réordonnancement des transactions, à l'échec des transactions ou à des événements de perte permanente. Les délais de confirmation des transactions peuvent varier et échappent à notre contrôle.",
     'disclosures.section7.p2':
       "Les transactions blockchain peuvent être irréversibles. Une fois qu'une transaction a été initiée, diffusée ou confirmée sur un réseau blockchain, elle peut ne pas pouvoir être annulée, inversée, récupérée ou modifiée.",
 
@@ -219,7 +219,7 @@ export const disclosuresTranslations = {
     'disclosures.section8.p1':
       "Les clients sont seuls responsables de la vérification des adresses de wallet, des détails de destination, des actifs pris en charge, de la compatibilité du réseau, des tags mémo, des références de paiement et des instructions de transaction avant d'initier un transfert de fonds fiat ou d'actifs numériques.",
     'disclosures.section8.p2':
-      "LLOYDS Bank n'est pas responsable des pertes résultant d'instructions de paiement inexactes, d'actifs non pris en charge, de réseaux blockchain incompatibles, d'adresses de wallet incorrectes, de tags ou références omis, de défaillances de wallets tiers ou d'erreurs utilisateur.",
+      "Norton n'est pas responsable des pertes résultant d'instructions de paiement inexactes, d'actifs non pris en charge, de réseaux blockchain incompatibles, d'adresses de wallet incorrectes, de tags ou références omis, de défaillances de wallets tiers ou d'erreurs utilisateur.",
 
     'disclosures.section9.title': "9. Absence de conseil en investissement",
     'disclosures.section9.p1':
@@ -229,11 +229,11 @@ export const disclosuresTranslations = {
 
     'disclosures.section10.title': '10. Absence de relation fiduciaire',
     'disclosures.section10.p1':
-      "Sauf accord exprès dans une convention écrite distincte, LLOYDS Bank n'agit pas en tant que votre fiduciaire, conseiller en investissement, trustee, courtier, mandataire, conseiller fiscal, conseiller juridique ou conseiller financier personnel du seul fait de votre accès à ce site web ou de votre utilisation d'un service qui y est mentionné.",
+      "Sauf accord exprès dans une convention écrite distincte, Norton n'agit pas en tant que votre fiduciaire, conseiller en investissement, trustee, courtier, mandataire, conseiller fiscal, conseiller juridique ou conseiller financier personnel du seul fait de votre accès à ce site web ou de votre utilisation d'un service qui y est mentionné.",
 
     'disclosures.section11.title': '11. Aucune garantie de rendement ou de performance',
     'disclosures.section11.p1':
-      "LLOYDS Bank ne garantit aucun taux de rendement, préservation de valeur, résultat de prix, rendement, profit, qualité d'exécution, niveau de liquidité, continuité d'accès au marché ou performance future en relation avec un produit, un service ou un actif numérique.",
+      "Norton ne garantit aucun taux de rendement, préservation de valeur, résultat de prix, rendement, profit, qualité d'exécution, niveau de liquidité, continuité d'accès au marché ou performance future en relation avec un produit, un service ou un actif numérique.",
     'disclosures.section11.p2':
       "Tout exemple, scénario, chiffre ou illustration fourni sur ce site web l'est à titre purement informatif et ne doit pas être interprété comme une assurance, une prévision ou une promesse de résultats futurs.",
 
@@ -241,11 +241,11 @@ export const disclosuresTranslations = {
     'disclosures.section12.p1':
       "Certains services peuvent dépendre de fournisseurs tiers, notamment des établissements bancaires, des réseaux de cartes, des dépositaires, des fournisseurs d'infrastructure blockchain, des prestataires de vérification d'identité, des plateformes de liquidité, des processeurs de paiement, des fournisseurs cloud, des prestataires d'analytique et d'autres fournisseurs de technologies ou de services de conformité.",
     'disclosures.section12.p2':
-      "LLOYDS Bank n'est pas responsable des actes, omissions, insolvabilités, interruptions de service, restrictions, fautes, défaillances techniques ou retards de tiers, sauf dans la mesure où cette responsabilité ne peut légalement être exclue.",
+      "Norton n'est pas responsable des actes, omissions, insolvabilités, interruptions de service, restrictions, fautes, défaillances techniques ou retards de tiers, sauf dans la mesure où cette responsabilité ne peut légalement être exclue.",
 
     'disclosures.section13.title': '13. Divulgation relative à la conformité, à la LCB-FT et aux sanctions',
     'disclosures.section13.p1':
-      "LLOYDS Bank peut procéder à une diligence raisonnable client, une diligence renforcée, un filtrage des sanctions, un filtrage des personnes politiquement exposées, une revue de presse négative, une surveillance des transactions, un screening des wallets, une revue de la provenance des fonds, une revue de la provenance du patrimoine et d'autres contrôles de conformité selon les exigences de la loi, de la réglementation, de la politique interne ou des normes de gestion des risques.",
+      "Norton peut procéder à une diligence raisonnable client, une diligence renforcée, un filtrage des sanctions, un filtrage des personnes politiquement exposées, une revue de presse négative, une surveillance des transactions, un screening des wallets, une revue de la provenance des fonds, une revue de la provenance du patrimoine et d'autres contrôles de conformité selon les exigences de la loi, de la réglementation, de la politique interne ou des normes de gestion des risques.",
     'disclosures.section13.p2':
       "Nous pouvons retarder, rejeter, bloquer, geler, suspendre, signaler ou restreindre des transactions, services, accès aux comptes ou relations client lorsque cela est requis ou permis par la loi ou lorsque nous déterminons qu'un risque juridique, réglementaire, de sanctions, de fraude ou de criminalité financière élevé peut être présent.",
 
@@ -271,17 +271,17 @@ export const disclosuresTranslations = {
     'disclosures.section17.p1':
       "Les clients sont seuls responsables de la détermination et de l'acquittement de leurs propres obligations fiscales liées à tout service, produit, compte, transaction fiat, transaction d'actifs numériques, conversion, transfert, détention, gain, perte ou événement générateur de revenu.",
     'disclosures.section17.p2':
-      "LLOYDS Bank ne fournit pas de conseil fiscal via ce site web. Un conseil fiscal professionnel indépendant doit être obtenu au regard de vos circonstances et juridictions particulières.",
+      "Norton ne fournit pas de conseil fiscal via ce site web. Un conseil fiscal professionnel indépendant doit être obtenu au regard de vos circonstances et juridictions particulières.",
 
     'disclosures.section18.title': '18. Déclarations prospectives et informatives',
     'disclosures.section18.p1':
       "Certaines déclarations figurant sur ce site web peuvent décrire des fonctionnalités prévues, la disponibilité future des services, des intégrations anticipées, des calendriers cibles, l'orientation de l'activité ou des objectifs opérationnels. Ces déclarations sont fournies à titre purement informatif et peuvent être modifiées sans préavis.",
     'disclosures.section18.p2':
-      "LLOYDS Bank n'assume aucune obligation de maintenir, de mettre à jour ou de compléter des déclarations prospectives, sauf lorsque la loi l'exige.",
+      "Norton n'assume aucune obligation de maintenir, de mettre à jour ou de compléter des déclarations prospectives, sauf lorsque la loi l'exige.",
 
     'disclosures.section19.title': '19. Exactitude du contenu du site web',
     'disclosures.section19.p1':
-      "Bien que LLOYDS Bank cherche à garantir que les informations du site web soient exactes et à jour, des erreurs, omissions, retards, inexactitudes ou contenus obsolètes peuvent survenir. Aucune déclaration ni garantie n'est faite quant au fait que le contenu du site web est complet, à jour, exempt d'erreurs ou adapté à l'usage que vous envisagez.",
+      "Bien que Norton cherche à garantir que les informations du site web soient exactes et à jour, des erreurs, omissions, retards, inexactitudes ou contenus obsolètes peuvent survenir. Aucune déclaration ni garantie n'est faite quant au fait que le contenu du site web est complet, à jour, exempt d'erreurs ou adapté à l'usage que vous envisagez.",
     'disclosures.section19.p2':
       "La documentation client formelle, les accords signés, les conditions de compte, les avis de service et les communications directes prévaudront sur tout résumé général du site web ou toute description marketing en cas d'incohérence.",
 
@@ -295,14 +295,14 @@ export const disclosuresTranslations = {
 
     'disclosures.section22.title': '22. Modifications des divulgations',
     'disclosures.section22.p1':
-      "LLOYDS Bank peut mettre à jour, réviser, compléter ou remplacer ces divulgations à tout moment afin de refléter des changements dans la loi, la réglementation, la structure des services, la position de licence, le modèle opérationnel, les accords de partenariat, les facteurs de risque ou le contenu du site web.",
+      "Norton peut mettre à jour, réviser, compléter ou remplacer ces divulgations à tout moment afin de refléter des changements dans la loi, la réglementation, la structure des services, la position de licence, le modèle opérationnel, les accords de partenariat, les facteurs de risque ou le contenu du site web.",
     'disclosures.section22.p2':
       "L'utilisation continue du site web ou des services concernés après l'entrée en vigueur des divulgations mises à jour peut constituer une reconnaissance des divulgations révisées dans la mesure permise par la loi.",
 
     'disclosures.contact.title': '23. Nous contacter',
     'disclosures.contact.p1':
       "Les questions concernant ces divulgations, les avis produit, les déclarations réglementaires ou le contenu juridique du site web doivent être adressées à :",
-    'disclosures.contact.office': 'LLOYDS Bank',
+    'disclosures.contact.office': 'Norton',
     'disclosures.contact.department': 'Service Juridique & Conformité',
     'disclosures.contact.address1': "[Insérer l'adresse enregistrée]",
     'disclosures.contact.address2': '[Insérer la ville, le pays, le code postal]',
@@ -317,7 +317,7 @@ export const disclosuresTranslations = {
     'disclosures.eyebrow': 'Recht & Compliance',
     'disclosures.pageTitle': 'Offenlegungen',
     'disclosures.heroDescription':
-      'Diese Offenlegungen sollen wichtige rechtliche, regulatorische, operative und risikobezogene Informationen zu den Bank-, Zahlungs-, Fiat- und Digital-Asset-Dienstleistungen von LLOYDS Bank bereitstellen. Sie sollten sorgfältig zusammen mit unseren Nutzungsbedingungen, unserer Datenschutzrichtlinie, produktspezifischen Bedingungen und allen anwendbaren Kundendokumentationen gelesen werden.',
+      'Diese Offenlegungen sollen wichtige rechtliche, regulatorische, operative und risikobezogene Informationen zu den Bank-, Zahlungs-, Fiat- und Digital-Asset-Dienstleistungen von Norton bereitstellen. Sie sollten sorgfältig zusammen mit unseren Nutzungsbedingungen, unserer Datenschutzrichtlinie, produktspezifischen Bedingungen und allen anwendbaren Kundendokumentationen gelesen werden.',
     'disclosures.effectiveDate': 'Inkrafttretensdatum',
     'disclosures.effectiveDateValue': '[Datum einfügen]',
     'disclosures.lastUpdated': 'Zuletzt aktualisiert',
@@ -333,11 +333,11 @@ export const disclosuresTranslations = {
     'disclosures.section1.p1':
       'Die auf dieser Website verfügbaren Informationen dienen ausschließlich allgemeinen Informationszwecken und stellen keine rechtliche, regulatorische, steuerliche, buchhalterische, investitionsbezogene, finanzielle oder sonstige professionelle Beratung dar. Nichts auf dieser Website ist als Empfehlung, Aufforderung, Angebot oder Einladung zum Kauf, Verkauf, Halten, Übertragen oder sonstigen Handeln mit einem Finanzprodukt, Bankdienst, Zahlungsinstrument oder digitalen Vermögenswert auszulegen, es sei denn, dies wird ausdrücklich erklärt und ist rechtmäßig zulässig.',
     'disclosures.section1.p2':
-      'LLOYDS Bank kann den Zugang zu Fiat-, Bank-, Zahlungs-, Karten-, Treasury- und Digital-Asset-bezogenen Dienstleistungen bereitstellen oder erleichtern, vorbehaltlich geltender Gesetze, Lizenzbedingungen, interner Risikorichtlinien, Kundenberechtigung, Onboarding-Anforderungen und rechtsordnungsbezogener Beschränkungen.',
+      'Norton kann den Zugang zu Fiat-, Bank-, Zahlungs-, Karten-, Treasury- und Digital-Asset-bezogenen Dienstleistungen bereitstellen oder erleichtern, vorbehaltlich geltender Gesetze, Lizenzbedingungen, interner Risikorichtlinien, Kundenberechtigung, Onboarding-Anforderungen und rechtsordnungsbezogener Beschränkungen.',
 
     'disclosures.section2.title': '2. Kein Angebot oder keine Aufforderung, wo dies eingeschränkt ist',
     'disclosures.section2.p1':
-      'Der Zugang zu dieser Website und den hierin beschriebenen Dienstleistungen kann in bestimmten Rechtsordnungen eingeschränkt oder verboten sein. Nichts auf dieser Website richtet sich an oder ist zur Verbreitung an Personen oder Unternehmen in einer Rechtsordnung bestimmt, in der eine solche Verbreitung, ein solcher Zugang oder eine solche Nutzung rechtswidrig wäre oder eine Registrierung, Lizenz oder Genehmigung erfordern würde, die LLOYDS Bank oder ihre relevanten verbundenen Unternehmen oder Partner nicht besitzen.',
+      'Der Zugang zu dieser Website und den hierin beschriebenen Dienstleistungen kann in bestimmten Rechtsordnungen eingeschränkt oder verboten sein. Nichts auf dieser Website richtet sich an oder ist zur Verbreitung an Personen oder Unternehmen in einer Rechtsordnung bestimmt, in der eine solche Verbreitung, ein solcher Zugang oder eine solche Nutzung rechtswidrig wäre oder eine Registrierung, Lizenz oder Genehmigung erfordern würde, die Norton oder ihre relevanten verbundenen Unternehmen oder Partner nicht besitzen.',
     'disclosures.section2.p2':
       'Es liegt in Ihrer Verantwortung sicherzustellen, dass Ihr Zugang zu und Ihre Nutzung dieser Website und aller damit verbundenen Dienstleistungen in Ihrer Rechtsordnung rechtmäßig sind und mit allen geltenden gesetzlichen und regulatorischen Anforderungen übereinstimmen.',
 
@@ -345,11 +345,11 @@ export const disclosuresTranslations = {
     'disclosures.section3.p1':
       'Auf dieser Website genannte Produkte und Dienstleistungen stehen möglicherweise nicht allen Kunden, in allen Regionen oder zu jeder Zeit zur Verfügung. Die Verfügbarkeit kann vom Kundentyp, dem Ergebnis des Onboardings, der Rechtsordnung, dem regulatorischen Status, der Sanktionsprüfung, der Risikobewertung, der Produkttauglichkeit, operativen Erwägungen, der Unterstützung durch Bankpartner, der Verwahrungsunterstützung sowie anderen internen oder Drittbedingungen abhängen.',
     'disclosures.section3.p2':
-      'LLOYDS Bank behält sich das Recht vor, Produkte, Funktionen, Rechtsordnungen, Servicekanäle, Asset-Unterstützung oder Kundensegmente jederzeit zu ändern, auszusetzen, zurückzuziehen, einzuschränken oder einzustellen, soweit dies nach geltendem Recht zulässig ist.',
+      'Norton behält sich das Recht vor, Produkte, Funktionen, Rechtsordnungen, Servicekanäle, Asset-Unterstützung oder Kundensegmente jederzeit zu ändern, auszusetzen, zurückzuziehen, einzuschränken oder einzustellen, soweit dies nach geltendem Recht zulässig ist.',
 
     'disclosures.section4.title': '4. Offenlegung zu Bank- und Fiat-Dienstleistungen',
     'disclosures.section4.p1':
-      'Bank-, Fiat-, Transfer-, Zahlungs-, Karten-, Treasury- und damit verbundene Dienstleistungen können direkt von LLOYDS Bank, über verbundene Unternehmen oder in Zusammenarbeit mit Drittbanken, Zahlungsabwicklern, Kartenausgebern, Korrespondenzinstituten, Abwicklungsintermediären oder regulierten Partnern erbracht werden.',
+      'Bank-, Fiat-, Transfer-, Zahlungs-, Karten-, Treasury- und damit verbundene Dienstleistungen können direkt von Norton, über verbundene Unternehmen oder in Zusammenarbeit mit Drittbanken, Zahlungsabwicklern, Kartenausgebern, Korrespondenzinstituten, Abwicklungsintermediären oder regulierten Partnern erbracht werden.',
     'disclosures.section4.p2':
       'Bearbeitungszeiten, Transaktionsausführung, Abwicklung, Währungsumrechnung, Weiterleitung von Überweisungen, Serviceverfügbarkeit und Kontofunktionalität können durch Anforderungen von Intermediären, regulatorische Prüfungen, Sanktionskontrollen, Marktbedingungen, Cut-off-Zeiten, Feiertage, technische Abhängigkeiten und operative Verzögerungen beeinflusst werden.',
 
@@ -357,7 +357,7 @@ export const disclosuresTranslations = {
     'disclosures.section5.p1':
       "Kryptowährungen werden ausschließlich als externe Zahlungsmethode für Steuern und Einzahlungen akzeptiert. Konten führen Fiatwährungen; Kryptoguthaben, Handel, Staking und Kryptoverwahrung werden nicht angeboten.",
     'disclosures.section5.p2':
-      'Nicht alle digitalen Vermögenswerte werden unterstützt, und unterstützte Vermögenswerte können jederzeit geändert, ausgesetzt, delistet, eingeschränkt oder eingestellt werden. LLOYDS Bank garantiert keine fortlaufende Unterstützung für ein bestimmtes Blockchain-Netzwerk, Token, einen Wallet-Standard, ein Protokoll oder eine Asset-Funktion.',
+      'Nicht alle digitalen Vermögenswerte werden unterstützt, und unterstützte Vermögenswerte können jederzeit geändert, ausgesetzt, delistet, eingeschränkt oder eingestellt werden. Norton garantiert keine fortlaufende Unterstützung für ein bestimmtes Blockchain-Netzwerk, Token, einen Wallet-Standard, ein Protokoll oder eine Asset-Funktion.',
 
     'disclosures.section6.title': '6. Risikohinweis zu digitalen Vermögenswerten',
     'disclosures.section6.p1':
@@ -367,7 +367,7 @@ export const disclosuresTranslations = {
 
     'disclosures.section7.title': '7. Offenlegung zu Blockchain-Netzwerken',
     'disclosures.section7.p1':
-      'Blockchain-Netzwerke arbeiten unabhängig von LLOYDS Bank und können Staus, Forks, Verhalten von Validatoren oder Minern, Netzwerkangriffen, Protokolländerungen, Software-Schwachstellen, Node-Ausfällen, Neuordnung von Transaktionen, Transaktionsfehlern oder dauerhaften Verlustereignissen unterliegen. Transaktionsbestätigungszeiten können variieren und liegen außerhalb unserer Kontrolle.',
+      'Blockchain-Netzwerke arbeiten unabhängig von Norton und können Staus, Forks, Verhalten von Validatoren oder Minern, Netzwerkangriffen, Protokolländerungen, Software-Schwachstellen, Node-Ausfällen, Neuordnung von Transaktionen, Transaktionsfehlern oder dauerhaften Verlustereignissen unterliegen. Transaktionsbestätigungszeiten können variieren und liegen außerhalb unserer Kontrolle.',
     'disclosures.section7.p2':
       'Blockchain-Transaktionen können unumkehrbar sein. Sobald eine Transaktion auf einem Blockchain-Netzwerk initiiert, übertragen oder bestätigt wurde, kann sie möglicherweise nicht storniert, rückgängig gemacht, wiederhergestellt oder geändert werden.',
 
@@ -375,7 +375,7 @@ export const disclosuresTranslations = {
     'disclosures.section8.p1':
       'Kunden sind allein dafür verantwortlich, Wallet-Adressen, Empfängerdetails, unterstützte Vermögenswerte, Netzwerkkompatibilität, Memo-Tags, Zahlungsreferenzen und Transaktionsanweisungen zu überprüfen, bevor sie eine Übertragung von Fiat-Geldern oder digitalen Vermögenswerten veranlassen.',
     'disclosures.section8.p2':
-      'LLOYDS Bank ist nicht verantwortlich für Verluste, die aus ungenauen Zahlungsanweisungen, nicht unterstützten Vermögenswerten, inkompatiblen Blockchain-Netzwerken, falschen Wallet-Adressen, ausgelassenen Tags oder Referenzen, Ausfällen von Drittanbieter-Wallets oder Benutzerfehlern resultieren.',
+      'Norton ist nicht verantwortlich für Verluste, die aus ungenauen Zahlungsanweisungen, nicht unterstützten Vermögenswerten, inkompatiblen Blockchain-Netzwerken, falschen Wallet-Adressen, ausgelassenen Tags oder Referenzen, Ausfällen von Drittanbieter-Wallets oder Benutzerfehlern resultieren.',
 
     'disclosures.section9.title': '9. Keine Anlageberatung',
     'disclosures.section9.p1':
@@ -385,11 +385,11 @@ export const disclosuresTranslations = {
 
     'disclosures.section10.title': '10. Kein Treuhandverhältnis',
     'disclosures.section10.p1':
-      'Soweit nicht ausdrücklich in einer gesonderten schriftlichen Vereinbarung vereinbart, handelt LLOYDS Bank nicht als Ihr Treuhänder, Anlageberater, Trustee, Broker, Vertreter, Steuerberater, Rechtsberater oder persönlicher Finanzberater allein aufgrund Ihres Zugangs zu dieser Website oder Ihrer Nutzung einer hierin genannten Dienstleistung.',
+      'Soweit nicht ausdrücklich in einer gesonderten schriftlichen Vereinbarung vereinbart, handelt Norton nicht als Ihr Treuhänder, Anlageberater, Trustee, Broker, Vertreter, Steuerberater, Rechtsberater oder persönlicher Finanzberater allein aufgrund Ihres Zugangs zu dieser Website oder Ihrer Nutzung einer hierin genannten Dienstleistung.',
 
     'disclosures.section11.title': '11. Keine Garantie für Renditen oder Performance',
     'disclosures.section11.p1':
-      'LLOYDS Bank garantiert keine Rendite, Werterhaltung, Preisentwicklung, Ertrag, Gewinn, Ausführungsqualität, Liquiditätsniveau, Kontinuität des Marktzugangs oder zukünftige Performance in Bezug auf Produkte, Dienstleistungen oder digitale Vermögenswerte.',
+      'Norton garantiert keine Rendite, Werterhaltung, Preisentwicklung, Ertrag, Gewinn, Ausführungsqualität, Liquiditätsniveau, Kontinuität des Marktzugangs oder zukünftige Performance in Bezug auf Produkte, Dienstleistungen oder digitale Vermögenswerte.',
     'disclosures.section11.p2':
       'Beispiele, Szenarien, Zahlen oder Abbildungen auf dieser Website dienen ausschließlich Informationszwecken und sollten nicht als Zusicherungen, Prognosen oder Versprechen zukünftiger Ergebnisse verstanden werden.',
 
@@ -397,11 +397,11 @@ export const disclosuresTranslations = {
     'disclosures.section12.p1':
       'Bestimmte Dienstleistungen können von Drittanbietern abhängen, darunter Bankinstitute, Kartensysteme, Verwahrstellen, Blockchain-Infrastruktur-Anbieter, Anbieter zur Identitätsprüfung, Liquiditätsplätze, Zahlungsabwickler, Cloud-Anbieter, Analyseanbieter und andere Technologie- oder Compliance-Dienstleister.',
     'disclosures.section12.p2':
-      'LLOYDS Bank ist nicht verantwortlich für Handlungen, Unterlassungen, Insolvenzen, Serviceausfälle, Beschränkungen, Fehlverhalten, technische Ausfälle oder Verzögerungen Dritter, soweit eine solche Verantwortung rechtlich ausgeschlossen werden kann.',
+      'Norton ist nicht verantwortlich für Handlungen, Unterlassungen, Insolvenzen, Serviceausfälle, Beschränkungen, Fehlverhalten, technische Ausfälle oder Verzögerungen Dritter, soweit eine solche Verantwortung rechtlich ausgeschlossen werden kann.',
 
     'disclosures.section13.title': '13. Offenlegung zu Compliance, Geldwäschebekämpfung und Sanktionen',
     'disclosures.section13.p1':
-      'LLOYDS Bank kann Kundensorgfaltspflichten, verstärkte Sorgfaltspflichten, Sanktionsprüfungen, Prüfungen politisch exponierter Personen, Adverse-Media-Überprüfungen, Transaktionsüberwachung, Wallet-Screening, Prüfungen der Herkunft von Geldern, Prüfungen der Herkunft des Vermögens und andere Compliance-Kontrollen durchführen, wie es nach Gesetz, Regulierung, interner Richtlinie oder Risikomanagementstandards erforderlich ist.',
+      'Norton kann Kundensorgfaltspflichten, verstärkte Sorgfaltspflichten, Sanktionsprüfungen, Prüfungen politisch exponierter Personen, Adverse-Media-Überprüfungen, Transaktionsüberwachung, Wallet-Screening, Prüfungen der Herkunft von Geldern, Prüfungen der Herkunft des Vermögens und andere Compliance-Kontrollen durchführen, wie es nach Gesetz, Regulierung, interner Richtlinie oder Risikomanagementstandards erforderlich ist.',
     'disclosures.section13.p2':
       'Wir können Transaktionen, Dienstleistungen, Kontozugänge oder Kundenbeziehungen verzögern, ablehnen, blockieren, einfrieren, aussetzen, melden oder einschränken, wenn dies gesetzlich erforderlich oder zulässig ist oder wenn wir feststellen, dass ein erhöhtes rechtliches, regulatorisches, Sanktions-, Betrugs- oder Finanzkriminalitätsrisiko vorliegen kann.',
 
@@ -427,17 +427,17 @@ export const disclosuresTranslations = {
     'disclosures.section17.p1':
       'Kunden sind allein dafür verantwortlich, ihre eigenen steuerlichen Verpflichtungen im Zusammenhang mit einer Dienstleistung, einem Produkt, einem Konto, einer Fiat-Transaktion, einer Digital-Asset-Transaktion, einer Konvertierung, Übertragung, Haltung, einem Gewinn, Verlust oder Einkommensereignis zu bestimmen und zu erfüllen.',
     'disclosures.section17.p2':
-      'LLOYDS Bank erteilt über diese Website keine Steuerberatung. Unabhängiger professioneller steuerlicher Rat sollte unter Berücksichtigung Ihrer spezifischen Umstände und Rechtsordnungen eingeholt werden.',
+      'Norton erteilt über diese Website keine Steuerberatung. Unabhängiger professioneller steuerlicher Rat sollte unter Berücksichtigung Ihrer spezifischen Umstände und Rechtsordnungen eingeholt werden.',
 
     'disclosures.section18.title': '18. Zukunftsgerichtete und informative Aussagen',
     'disclosures.section18.p1':
       'Bestimmte Aussagen auf dieser Website können geplante Funktionen, künftige Serviceverfügbarkeit, erwartete Integrationen, Zielzeitpläne, Geschäftsrichtung oder operative Ziele beschreiben. Solche Aussagen dienen nur Informationszwecken und können ohne Vorankündigung geändert werden.',
     'disclosures.section18.p2':
-      'LLOYDS Bank übernimmt keine Verpflichtung, zukunftsgerichtete Aussagen zu pflegen, zu aktualisieren oder zu vervollständigen, außer soweit dies gesetzlich erforderlich ist.',
+      'Norton übernimmt keine Verpflichtung, zukunftsgerichtete Aussagen zu pflegen, zu aktualisieren oder zu vervollständigen, außer soweit dies gesetzlich erforderlich ist.',
 
     'disclosures.section19.title': '19. Genauigkeit des Website-Inhalts',
     'disclosures.section19.p1':
-      'Obwohl LLOYDS Bank bemüht ist sicherzustellen, dass die Informationen auf der Website korrekt und aktuell sind, können Fehler, Auslassungen, Verzögerungen, Ungenauigkeiten oder veraltete Inhalte auftreten. Es wird keine Zusicherung oder Gewährleistung dafür übernommen, dass der Inhalt der Website vollständig, aktuell, fehlerfrei oder für Ihren beabsichtigten Zweck geeignet ist.',
+      'Obwohl Norton bemüht ist sicherzustellen, dass die Informationen auf der Website korrekt und aktuell sind, können Fehler, Auslassungen, Verzögerungen, Ungenauigkeiten oder veraltete Inhalte auftreten. Es wird keine Zusicherung oder Gewährleistung dafür übernommen, dass der Inhalt der Website vollständig, aktuell, fehlerfrei oder für Ihren beabsichtigten Zweck geeignet ist.',
     'disclosures.section19.p2':
       'Formelle Kundendokumentation, unterzeichnete Vereinbarungen, Kontobedingungen, Servicemitteilungen und direkte Kommunikation gehen jeder allgemeinen Website-Zusammenfassung oder Marketingbeschreibung im Falle von Widersprüchen vor.',
 
@@ -451,14 +451,14 @@ export const disclosuresTranslations = {
 
     'disclosures.section22.title': '22. Änderungen der Offenlegungen',
     'disclosures.section22.p1':
-      'LLOYDS Bank kann diese Offenlegungen jederzeit aktualisieren, überarbeiten, ergänzen oder ersetzen, um Änderungen in Gesetz, Regulierung, Service-Struktur, Lizenzposition, Betriebsmodell, Partnervereinbarungen, Risikofaktoren oder Website-Inhalten widerzuspiegeln.',
+      'Norton kann diese Offenlegungen jederzeit aktualisieren, überarbeiten, ergänzen oder ersetzen, um Änderungen in Gesetz, Regulierung, Service-Struktur, Lizenzposition, Betriebsmodell, Partnervereinbarungen, Risikofaktoren oder Website-Inhalten widerzuspiegeln.',
     'disclosures.section22.p2':
       'Die fortgesetzte Nutzung der Website oder relevanter Dienstleistungen nach Inkrafttreten aktualisierter Offenlegungen kann im gesetzlich zulässigen Umfang als Kenntnisnahme der überarbeiteten Offenlegungen gelten.',
 
     'disclosures.contact.title': '23. Kontakt',
     'disclosures.contact.p1':
       'Fragen zu diesen Offenlegungen, Produkthinweisen, regulatorischen Erklärungen oder rechtlichen Website-Inhalten sollten gerichtet werden an:',
-    'disclosures.contact.office': 'LLOYDS Bank',
+    'disclosures.contact.office': 'Norton',
     'disclosures.contact.department': 'Rechts- und Compliance-Abteilung',
     'disclosures.contact.address1': '[Eingetragene Adresse einfügen]',
     'disclosures.contact.address2': '[Stadt, Land, Postleitzahl einfügen]',
@@ -473,7 +473,7 @@ export const disclosuresTranslations = {
     'disclosures.eyebrow': 'Legal y Cumplimiento',
     'disclosures.pageTitle': 'Divulgaciones',
     'disclosures.heroDescription':
-      'Estas divulgaciones tienen por objeto proporcionar información jurídica, regulatoria, operativa y relacionada con los riesgos acerca de los servicios bancarios, de pagos, fiat y de activos digitales de LLOYDS Bank. Deben leerse detenidamente junto con nuestros Términos de Servicio, Política de Privacidad, términos específicos de producto y toda la documentación aplicable al cliente.',
+      'Estas divulgaciones tienen por objeto proporcionar información jurídica, regulatoria, operativa y relacionada con los riesgos acerca de los servicios bancarios, de pagos, fiat y de activos digitales de Norton. Deben leerse detenidamente junto con nuestros Términos de Servicio, Política de Privacidad, términos específicos de producto y toda la documentación aplicable al cliente.',
     'disclosures.effectiveDate': 'Fecha de entrada en vigor',
     'disclosures.effectiveDateValue': '[Inserte la fecha]',
     'disclosures.lastUpdated': 'Última actualización',
@@ -489,11 +489,11 @@ export const disclosuresTranslations = {
     'disclosures.section1.p1':
       'La información puesta a disposición en este sitio web se ofrece únicamente con fines informativos generales y no constituye asesoramiento jurídico, regulatorio, fiscal, contable, de inversión, financiero ni de otro tipo profesional. Nada de lo contenido en este sitio web se interpretará como una recomendación, solicitud, oferta o invitación para comprar, vender, mantener, transferir o negociar de otro modo cualquier producto financiero, servicio bancario, instrumento de pago o activo digital, salvo cuando se indique expresamente y esté legalmente permitido.',
     'disclosures.section1.p2':
-      'LLOYDS Bank puede proporcionar o facilitar acceso a servicios relacionados con fiat, banca, pagos, tarjetas, tesorería y activos digitales, sujeto a las leyes aplicables, condiciones de licencia, políticas internas de riesgo, elegibilidad del cliente, requisitos de onboarding y restricciones jurisdiccionales.',
+      'Norton puede proporcionar o facilitar acceso a servicios relacionados con fiat, banca, pagos, tarjetas, tesorería y activos digitales, sujeto a las leyes aplicables, condiciones de licencia, políticas internas de riesgo, elegibilidad del cliente, requisitos de onboarding y restricciones jurisdiccionales.',
 
     'disclosures.section2.title': '2. Sin oferta o solicitud donde esté restringido',
     'disclosures.section2.p1':
-      'El acceso a este sitio web y a los servicios aquí descritos puede estar restringido o prohibido en determinadas jurisdicciones. Nada de lo contenido en este sitio web está dirigido ni destinado a su distribución a ninguna persona o entidad en una jurisdicción donde dicha distribución, acceso o uso sea ilícito o requiera registro, licencia o autorización que LLOYDS Bank o sus afiliadas o socios pertinentes no posean.',
+      'El acceso a este sitio web y a los servicios aquí descritos puede estar restringido o prohibido en determinadas jurisdicciones. Nada de lo contenido en este sitio web está dirigido ni destinado a su distribución a ninguna persona o entidad en una jurisdicción donde dicha distribución, acceso o uso sea ilícito o requiera registro, licencia o autorización que Norton o sus afiliadas o socios pertinentes no posean.',
     'disclosures.section2.p2':
       'Es su responsabilidad asegurarse de que su acceso y uso de este sitio web y de cualquier servicio relacionado sean lícitos en su jurisdicción y conformes con todos los requisitos legales y regulatorios aplicables.',
 
@@ -501,11 +501,11 @@ export const disclosuresTranslations = {
     'disclosures.section3.p1':
       'Los productos y servicios mencionados en este sitio web pueden no estar disponibles para todos los clientes, en todas las regiones o en todo momento. La disponibilidad puede depender del tipo de cliente, el resultado del onboarding, la jurisdicción, el estado regulatorio, el control de sanciones, la evaluación del riesgo, la idoneidad del producto, consideraciones operativas, el apoyo de socios bancarios, el apoyo de custodia y otras condiciones internas o de terceros.',
     'disclosures.section3.p2':
-      'LLOYDS Bank se reserva el derecho de modificar, suspender, retirar, restringir o descontinuar cualquier producto, funcionalidad, jurisdicción, canal de servicio, soporte de activos o segmento de clientes en cualquier momento, en la medida permitida por la ley aplicable.',
+      'Norton se reserva el derecho de modificar, suspender, retirar, restringir o descontinuar cualquier producto, funcionalidad, jurisdicción, canal de servicio, soporte de activos o segmento de clientes en cualquier momento, en la medida permitida por la ley aplicable.',
 
     'disclosures.section4.title': '4. Divulgación sobre servicios bancarios y fiat',
     'disclosures.section4.p1':
-      'Los servicios bancarios, fiat, de transferencias, pagos, tarjetas, tesorería y relacionados pueden ser prestados directamente por LLOYDS Bank, a través de afiliadas o conjuntamente con entidades bancarias de terceros, procesadores de pagos, emisores de tarjetas, entidades corresponsales, intermediarios de liquidación o socios regulados.',
+      'Los servicios bancarios, fiat, de transferencias, pagos, tarjetas, tesorería y relacionados pueden ser prestados directamente por Norton, a través de afiliadas o conjuntamente con entidades bancarias de terceros, procesadores de pagos, emisores de tarjetas, entidades corresponsales, intermediarios de liquidación o socios regulados.',
     'disclosures.section4.p2':
       'Los tiempos de procesamiento, la ejecución de transacciones, la liquidación, la conversión de divisas, el enrutamiento de transferencias, la disponibilidad del servicio y la funcionalidad de las cuentas pueden verse afectados por requisitos de intermediarios, revisiones regulatorias, controles de sanciones, condiciones de mercado, horarios de corte, días festivos, dependencias técnicas y retrasos operativos.',
 
@@ -513,7 +513,7 @@ export const disclosuresTranslations = {
     'disclosures.section5.p1':
       "Las criptomonedas se aceptan únicamente como medio de pago externo para impuestos y añadir fondos. Las cuentas mantienen divisas fiduciarias; no se ofrecen saldos de criptomonedas, negociación, staking ni custodia.",
     'disclosures.section5.p2':
-      'No todos los activos digitales están admitidos, y los activos admitidos pueden modificarse, suspenderse, excluirse de listado, restringirse o descontinuarse en cualquier momento. LLOYDS Bank no garantiza el soporte continuado de ninguna red blockchain, token, estándar de wallet, protocolo o característica de activo en particular.',
+      'No todos los activos digitales están admitidos, y los activos admitidos pueden modificarse, suspenderse, excluirse de listado, restringirse o descontinuarse en cualquier momento. Norton no garantiza el soporte continuado de ninguna red blockchain, token, estándar de wallet, protocolo o característica de activo en particular.',
 
     'disclosures.section6.title': '6. Divulgación de riesgos de activos digitales',
     'disclosures.section6.p1':
@@ -523,7 +523,7 @@ export const disclosuresTranslations = {
 
     'disclosures.section7.title': '7. Divulgación sobre redes blockchain',
     'disclosures.section7.p1':
-      'Las redes blockchain operan independientemente de LLOYDS Bank y pueden estar sujetas a congestión, forks, comportamiento de validadores o mineros, ataques de red, cambios de protocolo, vulnerabilidades de software, caídas de nodos, reordenación de transacciones, fallos de transacción o eventos de pérdida permanente. Los tiempos de confirmación de las transacciones pueden variar y están fuera de nuestro control.',
+      'Las redes blockchain operan independientemente de Norton y pueden estar sujetas a congestión, forks, comportamiento de validadores o mineros, ataques de red, cambios de protocolo, vulnerabilidades de software, caídas de nodos, reordenación de transacciones, fallos de transacción o eventos de pérdida permanente. Los tiempos de confirmación de las transacciones pueden variar y están fuera de nuestro control.',
     'disclosures.section7.p2':
       'Las transacciones blockchain pueden ser irreversibles. Una vez que una transacción ha sido iniciada, difundida o confirmada en una red blockchain, puede no ser posible cancelarla, revertirla, recuperarla o modificarla.',
 
@@ -531,7 +531,7 @@ export const disclosuresTranslations = {
     'disclosures.section8.p1':
       'Los clientes son los únicos responsables de verificar las direcciones de wallet, los datos de destino, los activos admitidos, la compatibilidad de la red, los memo tags, las referencias de pago y las instrucciones de transacción antes de iniciar cualquier transferencia de fondos fiat o activos digitales.',
     'disclosures.section8.p2':
-      'LLOYDS Bank no es responsable de pérdidas derivadas de instrucciones de pago inexactas, activos no admitidos, redes blockchain incompatibles, direcciones de wallet incorrectas, tags o referencias omitidos, fallos de wallets de terceros o errores del usuario.',
+      'Norton no es responsable de pérdidas derivadas de instrucciones de pago inexactas, activos no admitidos, redes blockchain incompatibles, direcciones de wallet incorrectas, tags o referencias omitidos, fallos de wallets de terceros o errores del usuario.',
 
     'disclosures.section9.title': '9. Sin asesoramiento de inversión',
     'disclosures.section9.p1':
@@ -541,11 +541,11 @@ export const disclosuresTranslations = {
 
     'disclosures.section10.title': '10. Sin relación fiduciaria',
     'disclosures.section10.p1':
-      'Salvo que se acuerde expresamente en un acuerdo escrito separado, LLOYDS Bank no actúa como su fiduciario, asesor de inversión, trustee, bróker, agente, asesor fiscal, asesor legal o asesor financiero personal por el mero hecho de su acceso a este sitio web o del uso de cualquier servicio aquí mencionado.',
+      'Salvo que se acuerde expresamente en un acuerdo escrito separado, Norton no actúa como su fiduciario, asesor de inversión, trustee, bróker, agente, asesor fiscal, asesor legal o asesor financiero personal por el mero hecho de su acceso a este sitio web o del uso de cualquier servicio aquí mencionado.',
 
     'disclosures.section11.title': '11. Sin garantía de rendimientos o desempeño',
     'disclosures.section11.p1':
-      'LLOYDS Bank no garantiza ninguna tasa de rendimiento, preservación de valor, resultado de precio, rendimiento, beneficio, calidad de ejecución, nivel de liquidez, continuidad de acceso al mercado ni desempeño futuro en relación con cualquier producto, servicio o activo digital.',
+      'Norton no garantiza ninguna tasa de rendimiento, preservación de valor, resultado de precio, rendimiento, beneficio, calidad de ejecución, nivel de liquidez, continuidad de acceso al mercado ni desempeño futuro en relación con cualquier producto, servicio o activo digital.',
     'disclosures.section11.p2':
       'Cualquier ejemplo, escenario, cifra o ilustración proporcionados en este sitio web tienen únicamente fines informativos y no deben considerarse como garantías, pronósticos o promesas de resultados futuros.',
 
@@ -553,11 +553,11 @@ export const disclosuresTranslations = {
     'disclosures.section12.p1':
       'Determinados servicios pueden depender de terceros proveedores, incluidas entidades bancarias, esquemas de tarjetas, custodios, proveedores de infraestructura blockchain, proveedores de verificación de identidad, centros de liquidez, procesadores de pagos, proveedores cloud, proveedores de analítica y otros proveedores de tecnología o servicios de cumplimiento.',
     'disclosures.section12.p2':
-      'LLOYDS Bank no es responsable de actos, omisiones, insolvencia, interrupciones del servicio, restricciones, conductas indebidas, fallos técnicos o retrasos de terceros, salvo en la medida en que dicha responsabilidad no pueda excluirse legalmente.',
+      'Norton no es responsable de actos, omisiones, insolvencia, interrupciones del servicio, restricciones, conductas indebidas, fallos técnicos o retrasos de terceros, salvo en la medida en que dicha responsabilidad no pueda excluirse legalmente.',
 
     'disclosures.section13.title': '13. Divulgación sobre cumplimiento, AML y sanciones',
     'disclosures.section13.p1':
-      'LLOYDS Bank puede realizar debida diligencia del cliente, debida diligencia reforzada, controles de sanciones, controles de personas políticamente expuestas, revisión de medios adversos, monitorización de transacciones, revisión de wallets, revisión del origen de los fondos, revisión del origen del patrimonio y otros controles de cumplimiento según lo exijan la ley, la regulación, la política interna o los estándares de gestión del riesgo.',
+      'Norton puede realizar debida diligencia del cliente, debida diligencia reforzada, controles de sanciones, controles de personas políticamente expuestas, revisión de medios adversos, monitorización de transacciones, revisión de wallets, revisión del origen de los fondos, revisión del origen del patrimonio y otros controles de cumplimiento según lo exijan la ley, la regulación, la política interna o los estándares de gestión del riesgo.',
     'disclosures.section13.p2':
       'Podemos retrasar, rechazar, bloquear, congelar, suspender, reportar o restringir transacciones, servicios, acceso a cuentas o relaciones con clientes cuando lo exija o permita la ley o cuando determinemos que puede existir un riesgo elevado jurídico, regulatorio, de sanciones, fraude o delincuencia financiera.',
 
@@ -583,17 +583,17 @@ export const disclosuresTranslations = {
     'disclosures.section17.p1':
       'Los clientes son los únicos responsables de determinar y cumplir sus propias obligaciones fiscales asociadas con cualquier servicio, producto, cuenta, transacción fiat, transacción de activos digitales, conversión, transferencia, tenencia, ganancia, pérdida o hecho generador de ingresos.',
     'disclosures.section17.p2':
-      'LLOYDS Bank no proporciona asesoramiento fiscal a través de este sitio web. Debe obtenerse asesoramiento fiscal profesional independiente a la luz de sus circunstancias y jurisdicciones específicas.',
+      'Norton no proporciona asesoramiento fiscal a través de este sitio web. Debe obtenerse asesoramiento fiscal profesional independiente a la luz de sus circunstancias y jurisdicciones específicas.',
 
     'disclosures.section18.title': '18. Declaraciones prospectivas e informativas',
     'disclosures.section18.p1':
       'Determinadas declaraciones en este sitio web pueden describir funcionalidades previstas, disponibilidad futura de servicios, integraciones anticipadas, calendarios objetivo, dirección del negocio u objetivos operativos. Dichas declaraciones son solo informativas y están sujetas a cambios sin previo aviso.',
     'disclosures.section18.p2':
-      'LLOYDS Bank no asume ninguna obligación de mantener, actualizar o completar declaraciones prospectivas, salvo cuando la ley lo exija.',
+      'Norton no asume ninguna obligación de mantener, actualizar o completar declaraciones prospectivas, salvo cuando la ley lo exija.',
 
     'disclosures.section19.title': '19. Exactitud del contenido del sitio web',
     'disclosures.section19.p1':
-      'Aunque LLOYDS Bank procura garantizar que la información del sitio web sea exacta y actual, pueden producirse errores, omisiones, retrasos, inexactitudes o contenido desactualizado. No se ofrece ninguna manifestación o garantía de que el contenido del sitio web sea completo, actual, libre de errores o adecuado para el propósito pretendido.',
+      'Aunque Norton procura garantizar que la información del sitio web sea exacta y actual, pueden producirse errores, omisiones, retrasos, inexactitudes o contenido desactualizado. No se ofrece ninguna manifestación o garantía de que el contenido del sitio web sea completo, actual, libre de errores o adecuado para el propósito pretendido.',
     'disclosures.section19.p2':
       'La documentación formal del cliente, los acuerdos suscritos, los términos de cuenta, los avisos de servicio y las comunicaciones directas prevalecerán sobre cualquier resumen general del sitio web o descripción de marketing en la medida en que exista inconsistencia.',
 
@@ -607,14 +607,14 @@ export const disclosuresTranslations = {
 
     'disclosures.section22.title': '22. Cambios en las divulgaciones',
     'disclosures.section22.p1':
-      'LLOYDS Bank puede actualizar, revisar, complementar o sustituir estas divulgaciones en cualquier momento para reflejar cambios en la ley, la regulación, la estructura del servicio, la posición de licencias, el modelo operativo, los acuerdos con socios, los factores de riesgo o el contenido del sitio web.',
+      'Norton puede actualizar, revisar, complementar o sustituir estas divulgaciones en cualquier momento para reflejar cambios en la ley, la regulación, la estructura del servicio, la posición de licencias, el modelo operativo, los acuerdos con socios, los factores de riesgo o el contenido del sitio web.',
     'disclosures.section22.p2':
       'El uso continuado del sitio web o de los servicios pertinentes después de que entren en vigor las divulgaciones actualizadas puede constituir reconocimiento de las divulgaciones revisadas en la medida permitida por la ley.',
 
     'disclosures.contact.title': '23. Contáctenos',
     'disclosures.contact.p1':
       'Las preguntas relativas a estas divulgaciones, avisos de productos, declaraciones regulatorias o contenido legal del sitio web deben dirigirse a:',
-    'disclosures.contact.office': 'LLOYDS Bank',
+    'disclosures.contact.office': 'Norton',
     'disclosures.contact.department': 'Oficina Legal y de Cumplimiento',
     'disclosures.contact.address1': '[Inserte la dirección registrada]',
     'disclosures.contact.address2': '[Inserte la ciudad, el país y el código postal]',
@@ -629,7 +629,7 @@ export const disclosuresTranslations = {
     'disclosures.eyebrow': 'Legale e Conformità',
     'disclosures.pageTitle': 'Informazioni',
     'disclosures.heroDescription':
-      "Le presenti informative hanno lo scopo di fornire importanti informazioni giuridiche, regolamentari, operative e relative ai rischi riguardanti i servizi bancari, di pagamento, fiat e di asset digitali di LLOYDS Bank. Devono essere lette attentamente insieme ai nostri Termini di Servizio, all'Informativa sulla Privacy, ai termini specifici di prodotto e a tutta la documentazione cliente applicabile.",
+      "Le presenti informative hanno lo scopo di fornire importanti informazioni giuridiche, regolamentari, operative e relative ai rischi riguardanti i servizi bancari, di pagamento, fiat e di asset digitali di Norton. Devono essere lette attentamente insieme ai nostri Termini di Servizio, all'Informativa sulla Privacy, ai termini specifici di prodotto e a tutta la documentazione cliente applicabile.",
     'disclosures.effectiveDate': 'Data di efficacia',
     'disclosures.effectiveDateValue': '[Inserire la data]',
     'disclosures.lastUpdated': 'Ultimo aggiornamento',
@@ -645,11 +645,11 @@ export const disclosuresTranslations = {
     'disclosures.section1.p1':
       'Le informazioni rese disponibili su questo sito web sono fornite esclusivamente a scopo informativo generale e non costituiscono consulenza legale, regolamentare, fiscale, contabile, d’investimento, finanziaria o altra consulenza professionale. Nulla di quanto contenuto su questo sito web deve essere interpretato come raccomandazione, sollecitazione, offerta o invito ad acquistare, vendere, detenere, trasferire o altrimenti negoziare qualsiasi prodotto finanziario, servizio bancario, strumento di pagamento o asset digitale, salvo ove espressamente indicato e legalmente consentito.',
     'disclosures.section1.p2':
-      'LLOYDS Bank può fornire o agevolare l’accesso a servizi relativi a fiat, banca, pagamenti, carte, tesoreria e asset digitali, nel rispetto delle leggi applicabili, delle condizioni di licenza, delle politiche interne di rischio, dell’idoneità del cliente, dei requisiti di onboarding e delle restrizioni giurisdizionali.',
+      'Norton può fornire o agevolare l’accesso a servizi relativi a fiat, banca, pagamenti, carte, tesoreria e asset digitali, nel rispetto delle leggi applicabili, delle condizioni di licenza, delle politiche interne di rischio, dell’idoneità del cliente, dei requisiti di onboarding e delle restrizioni giurisdizionali.',
 
     'disclosures.section2.title': '2. Nessuna offerta o sollecitazione ove limitata',
     'disclosures.section2.p1':
-      'L’accesso a questo sito web e ai servizi qui descritti può essere limitato o vietato in determinate giurisdizioni. Nulla su questo sito web è diretto o destinato alla distribuzione a persone o entità in giurisdizioni in cui tale distribuzione, accesso o utilizzo sarebbe illecito o richiederebbe registrazioni, licenze o autorizzazioni non detenute da LLOYDS Bank o dalle sue affiliate o partner pertinenti.',
+      'L’accesso a questo sito web e ai servizi qui descritti può essere limitato o vietato in determinate giurisdizioni. Nulla su questo sito web è diretto o destinato alla distribuzione a persone o entità in giurisdizioni in cui tale distribuzione, accesso o utilizzo sarebbe illecito o richiederebbe registrazioni, licenze o autorizzazioni non detenute da Norton o dalle sue affiliate o partner pertinenti.',
     'disclosures.section2.p2':
       'È responsabilità dell’utente assicurarsi che il proprio accesso e utilizzo di questo sito web e di qualsiasi servizio correlato siano leciti nella propria giurisdizione e conformi a tutti i requisiti legali e regolamentari applicabili.',
 
@@ -657,11 +657,11 @@ export const disclosuresTranslations = {
     'disclosures.section3.p1':
       'I prodotti e i servizi indicati su questo sito web potrebbero non essere disponibili per tutti i clienti, in tutte le regioni o in ogni momento. La disponibilità può dipendere dal tipo di cliente, dall’esito dell’onboarding, dalla giurisdizione, dallo status regolamentare, dallo screening sanzionatorio, dalla valutazione del rischio, dall’idoneità del prodotto, da considerazioni operative, dal supporto dei partner bancari, dal supporto di custodia e da altre condizioni interne o di terzi.',
     'disclosures.section3.p2':
-      'LLOYDS Bank si riserva il diritto di modificare, sospendere, ritirare, limitare o interrompere qualsiasi prodotto, funzionalità, giurisdizione, canale di servizio, supporto a determinati asset o segmento di clientela in qualsiasi momento, nella misura consentita dalla legge applicabile.',
+      'Norton si riserva il diritto di modificare, sospendere, ritirare, limitare o interrompere qualsiasi prodotto, funzionalità, giurisdizione, canale di servizio, supporto a determinati asset o segmento di clientela in qualsiasi momento, nella misura consentita dalla legge applicabile.',
 
     'disclosures.section4.title': '4. Informativa sui servizi bancari e fiat',
     'disclosures.section4.p1':
-      'I servizi bancari, fiat, di trasferimento, pagamento, carte, tesoreria e correlati possono essere forniti direttamente da LLOYDS Bank, tramite affiliate o in collaborazione con istituti bancari terzi, processori di pagamento, emittenti di carte, istituzioni corrispondenti, intermediari di regolamento o partner regolamentati.',
+      'I servizi bancari, fiat, di trasferimento, pagamento, carte, tesoreria e correlati possono essere forniti direttamente da Norton, tramite affiliate o in collaborazione con istituti bancari terzi, processori di pagamento, emittenti di carte, istituzioni corrispondenti, intermediari di regolamento o partner regolamentati.',
     'disclosures.section4.p2':
       'I tempi di elaborazione, l’esecuzione delle transazioni, il regolamento, la conversione valutaria, l’instradamento dei trasferimenti, la disponibilità del servizio e la funzionalità del conto possono essere influenzati da requisiti degli intermediari, revisioni regolamentari, controlli sanzionatori, condizioni di mercato, orari limite, giorni festivi, dipendenze tecniche e ritardi operativi.',
 
@@ -669,7 +669,7 @@ export const disclosuresTranslations = {
     'disclosures.section5.p1':
       "Le criptovalute sono accettate esclusivamente come metodo di pagamento esterno per imposte e aggiunta di fondi. I conti detengono valute tradizionali; non sono offerti saldi in criptovalute, trading, staking o custodia.",
     'disclosures.section5.p2':
-      'Non tutti gli asset digitali sono supportati e gli asset supportati possono essere modificati, sospesi, rimossi dal listino, limitati o interrotti in qualsiasi momento. LLOYDS Bank non garantisce il supporto continuativo di alcuna particolare rete blockchain, token, standard di wallet, protocollo o funzionalità di asset.',
+      'Non tutti gli asset digitali sono supportati e gli asset supportati possono essere modificati, sospesi, rimossi dal listino, limitati o interrotti in qualsiasi momento. Norton non garantisce il supporto continuativo di alcuna particolare rete blockchain, token, standard di wallet, protocollo o funzionalità di asset.',
 
     'disclosures.section6.title': '6. Informativa sui rischi degli asset digitali',
     'disclosures.section6.p1':
@@ -679,7 +679,7 @@ export const disclosuresTranslations = {
 
     'disclosures.section7.title': '7. Informativa sulla rete blockchain',
     'disclosures.section7.p1':
-      'Le reti blockchain operano indipendentemente da LLOYDS Bank e possono essere soggette a congestione, fork, comportamento di validator o miner, attacchi di rete, cambiamenti di protocollo, vulnerabilità software, interruzioni dei nodi, riordinamento delle transazioni, fallimenti di transazione o eventi di perdita permanente. I tempi di conferma delle transazioni possono variare e sono fuori dal nostro controllo.',
+      'Le reti blockchain operano indipendentemente da Norton e possono essere soggette a congestione, fork, comportamento di validator o miner, attacchi di rete, cambiamenti di protocollo, vulnerabilità software, interruzioni dei nodi, riordinamento delle transazioni, fallimenti di transazione o eventi di perdita permanente. I tempi di conferma delle transazioni possono variare e sono fuori dal nostro controllo.',
     'disclosures.section7.p2':
       'Le transazioni blockchain possono essere irreversibili. Una volta che una transazione è stata avviata, trasmessa o confermata su una rete blockchain, potrebbe non essere possibile annullarla, stornarla, recuperarla o modificarla.',
 
@@ -687,7 +687,7 @@ export const disclosuresTranslations = {
     'disclosures.section8.p1':
       'I clienti sono gli unici responsabili della verifica degli indirizzi wallet, dei dettagli di destinazione, degli asset supportati, della compatibilità della rete, dei memo tag, dei riferimenti di pagamento e delle istruzioni di transazione prima di avviare qualsiasi trasferimento di fondi fiat o asset digitali.',
     'disclosures.section8.p2':
-      'LLOYDS Bank non è responsabile per perdite derivanti da istruzioni di pagamento inesatte, asset non supportati, reti blockchain incompatibili, indirizzi wallet errati, tag o riferimenti omessi, malfunzionamenti di wallet di terzi o errori dell’utente.',
+      'Norton non è responsabile per perdite derivanti da istruzioni di pagamento inesatte, asset non supportati, reti blockchain incompatibili, indirizzi wallet errati, tag o riferimenti omessi, malfunzionamenti di wallet di terzi o errori dell’utente.',
 
     'disclosures.section9.title': '9. Nessuna consulenza in materia di investimenti',
     'disclosures.section9.p1':
@@ -697,11 +697,11 @@ export const disclosuresTranslations = {
 
     'disclosures.section10.title': '10. Nessun rapporto fiduciario',
     'disclosures.section10.p1':
-      'Salvo espresso accordo in una separata intesa scritta, LLOYDS Bank non agisce quale vostro fiduciario, consulente per gli investimenti, trustee, broker, agente, consulente fiscale, consulente legale o consulente finanziario personale per il solo fatto del vostro accesso a questo sito web o dell’utilizzo di un servizio qui menzionato.',
+      'Salvo espresso accordo in una separata intesa scritta, Norton non agisce quale vostro fiduciario, consulente per gli investimenti, trustee, broker, agente, consulente fiscale, consulente legale o consulente finanziario personale per il solo fatto del vostro accesso a questo sito web o dell’utilizzo di un servizio qui menzionato.',
 
     'disclosures.section11.title': '11. Nessuna garanzia di rendimenti o performance',
     'disclosures.section11.p1':
-      'LLOYDS Bank non garantisce alcun tasso di rendimento, conservazione del valore, esito di prezzo, yield, profitto, qualità di esecuzione, livello di liquidità, continuità di accesso al mercato o performance future in relazione a qualsiasi prodotto, servizio o asset digitale.',
+      'Norton non garantisce alcun tasso di rendimento, conservazione del valore, esito di prezzo, yield, profitto, qualità di esecuzione, livello di liquidità, continuità di accesso al mercato o performance future in relazione a qualsiasi prodotto, servizio o asset digitale.',
     'disclosures.section11.p2':
       'Qualsiasi esempio, scenario, cifra o illustrazione forniti su questo sito web hanno esclusivamente finalità informative e non devono essere considerati come assicurazioni, previsioni o promesse di risultati futuri.',
 
@@ -709,11 +709,11 @@ export const disclosuresTranslations = {
     'disclosures.section12.p1':
       'Determinati servizi possono dipendere da fornitori terzi, inclusi istituti bancari, circuiti di carte, custodi, fornitori di infrastrutture blockchain, fornitori di verifica dell’identità, sedi di liquidità, processori di pagamento, provider cloud, fornitori di analytics e altri fornitori di tecnologia o servizi di conformità.',
     'disclosures.section12.p2':
-      'LLOYDS Bank non è responsabile per atti, omissioni, insolvenze, interruzioni del servizio, restrizioni, condotte scorrette, guasti tecnici o ritardi di terzi, salvo nella misura in cui tale responsabilità non possa essere legalmente esclusa.',
+      'Norton non è responsabile per atti, omissioni, insolvenze, interruzioni del servizio, restrizioni, condotte scorrette, guasti tecnici o ritardi di terzi, salvo nella misura in cui tale responsabilità non possa essere legalmente esclusa.',
 
     'disclosures.section13.title': '13. Informativa su conformità, AML e sanzioni',
     'disclosures.section13.p1':
-      'LLOYDS Bank può svolgere adeguata verifica della clientela, adeguata verifica rafforzata, screening sanzionatorio, screening delle persone politicamente esposte, revisione di adverse media, monitoraggio delle transazioni, screening dei wallet, revisione della provenienza dei fondi, revisione della provenienza del patrimonio e altri controlli di conformità come richiesto dalla legge, dalla regolamentazione, dalle politiche interne o dagli standard di gestione del rischio.',
+      'Norton può svolgere adeguata verifica della clientela, adeguata verifica rafforzata, screening sanzionatorio, screening delle persone politicamente esposte, revisione di adverse media, monitoraggio delle transazioni, screening dei wallet, revisione della provenienza dei fondi, revisione della provenienza del patrimonio e altri controlli di conformità come richiesto dalla legge, dalla regolamentazione, dalle politiche interne o dagli standard di gestione del rischio.',
     'disclosures.section13.p2':
       'Possiamo ritardare, rifiutare, bloccare, congelare, sospendere, segnalare o limitare transazioni, servizi, accesso ai conti o rapporti con i clienti ove richiesto o consentito dalla legge o quando determiniamo che possa essere presente un elevato rischio legale, regolamentare, sanzionatorio, di frode o di criminalità finanziaria.',
 
@@ -739,17 +739,17 @@ export const disclosuresTranslations = {
     'disclosures.section17.p1':
       'I clienti sono gli unici responsabili di determinare e adempiere ai propri obblighi fiscali associati a qualsiasi servizio, prodotto, conto, transazione fiat, transazione di asset digitali, conversione, trasferimento, detenzione, guadagno, perdita o evento reddituale.',
     'disclosures.section17.p2':
-      'LLOYDS Bank non fornisce consulenza fiscale tramite questo sito web. Occorre ottenere consulenza fiscale professionale indipendente alla luce delle circostanze e delle giurisdizioni specifiche dell’utente.',
+      'Norton non fornisce consulenza fiscale tramite questo sito web. Occorre ottenere consulenza fiscale professionale indipendente alla luce delle circostanze e delle giurisdizioni specifiche dell’utente.',
 
     'disclosures.section18.title': '18. Dichiarazioni previsionali e informative',
     'disclosures.section18.p1':
       'Alcune dichiarazioni presenti su questo sito web possono descrivere funzionalità pianificate, futura disponibilità dei servizi, integrazioni previste, tempistiche obiettivo, direzione dell’attività o obiettivi operativi. Tali dichiarazioni hanno solo finalità informative e sono soggette a modifica senza preavviso.',
     'disclosures.section18.p2':
-      'LLOYDS Bank non assume alcun obbligo di mantenere, aggiornare o completare dichiarazioni previsionali, salvo ove richiesto dalla legge.',
+      'Norton non assume alcun obbligo di mantenere, aggiornare o completare dichiarazioni previsionali, salvo ove richiesto dalla legge.',
 
     'disclosures.section19.title': '19. Accuratezza dei contenuti del sito web',
     'disclosures.section19.p1':
-      'Sebbene LLOYDS Bank cerchi di assicurare che le informazioni del sito web siano accurate e aggiornate, possono verificarsi errori, omissioni, ritardi, inesattezze o contenuti obsoleti. Non viene fornita alcuna dichiarazione o garanzia che i contenuti del sito web siano completi, aggiornati, privi di errori o idonei allo scopo previsto dall’utente.',
+      'Sebbene Norton cerchi di assicurare che le informazioni del sito web siano accurate e aggiornate, possono verificarsi errori, omissioni, ritardi, inesattezze o contenuti obsoleti. Non viene fornita alcuna dichiarazione o garanzia che i contenuti del sito web siano completi, aggiornati, privi di errori o idonei allo scopo previsto dall’utente.',
     'disclosures.section19.p2':
       'La documentazione formale del cliente, gli accordi sottoscritti, i termini di conto, gli avvisi di servizio e le comunicazioni dirette prevarranno su qualsiasi riepilogo generale del sito web o descrizione di marketing nella misura di eventuali incongruenze.',
 
@@ -763,14 +763,14 @@ export const disclosuresTranslations = {
 
     'disclosures.section22.title': '22. Modifiche alle informative',
     'disclosures.section22.p1':
-      'LLOYDS Bank può aggiornare, rivedere, integrare o sostituire le presenti informative in qualsiasi momento per riflettere cambiamenti nella legge, nella regolamentazione, nella struttura del servizio, nella posizione autorizzativa, nel modello operativo, negli accordi con i partner, nei fattori di rischio o nei contenuti del sito web.',
+      'Norton può aggiornare, rivedere, integrare o sostituire le presenti informative in qualsiasi momento per riflettere cambiamenti nella legge, nella regolamentazione, nella struttura del servizio, nella posizione autorizzativa, nel modello operativo, negli accordi con i partner, nei fattori di rischio o nei contenuti del sito web.',
     'disclosures.section22.p2':
       'L’uso continuato del sito web o dei servizi pertinenti dopo l’entrata in vigore delle informative aggiornate può costituire presa d’atto delle informative riviste nella misura consentita dalla legge.',
 
     'disclosures.contact.title': '23. Contattaci',
     'disclosures.contact.p1':
       'Le domande relative a queste informative, agli avvisi di prodotto, alle dichiarazioni regolamentari o ai contenuti legali del sito web devono essere indirizzate a:',
-    'disclosures.contact.office': 'LLOYDS Bank',
+    'disclosures.contact.office': 'Norton',
     'disclosures.contact.department': 'Ufficio Legale e Conformità',
     'disclosures.contact.address1': '[Inserire l’indirizzo registrato]',
     'disclosures.contact.address2': '[Inserire città, Paese e CAP]',
@@ -785,7 +785,7 @@ export const disclosuresTranslations = {
     'disclosures.eyebrow': 'Νομικά & Συμμόρφωση',
     'disclosures.pageTitle': 'Ανακοινώσεις',
     'disclosures.heroDescription':
-      'Οι παρούσες ανακοινώσεις αποσκοπούν στην παροχή σημαντικών νομικών, κανονιστικών, λειτουργικών και σχετικών με τον κίνδυνο πληροφοριών σχετικά με τις τραπεζικές, πληρωμών, fiat και ψηφιακών περιουσιακών στοιχείων υπηρεσίες της LLOYDS Bank. Πρέπει να διαβάζονται προσεκτικά μαζί με τους Όρους Χρήσης μας, την Πολιτική Απορρήτου, τους ειδικούς όρους προϊόντων και κάθε εφαρμοστέα τεκμηρίωση πελάτη.',
+      'Οι παρούσες ανακοινώσεις αποσκοπούν στην παροχή σημαντικών νομικών, κανονιστικών, λειτουργικών και σχετικών με τον κίνδυνο πληροφοριών σχετικά με τις τραπεζικές, πληρωμών, fiat και ψηφιακών περιουσιακών στοιχείων υπηρεσίες της Norton. Πρέπει να διαβάζονται προσεκτικά μαζί με τους Όρους Χρήσης μας, την Πολιτική Απορρήτου, τους ειδικούς όρους προϊόντων και κάθε εφαρμοστέα τεκμηρίωση πελάτη.',
     'disclosures.effectiveDate': 'Ημερομηνία έναρξης ισχύος',
     'disclosures.effectiveDateValue': '[Εισαγάγετε ημερομηνία]',
     'disclosures.lastUpdated': 'Τελευταία ενημέρωση',
@@ -801,11 +801,11 @@ export const disclosuresTranslations = {
     'disclosures.section1.p1':
       'Οι πληροφορίες που διατίθενται σε αυτόν τον ιστότοπο παρέχονται αποκλειστικά για γενικούς ενημερωτικούς σκοπούς και δεν συνιστούν νομική, κανονιστική, φορολογική, λογιστική, επενδυτική, χρηματοοικονομική ή άλλη επαγγελματική συμβουλή. Τίποτα στον παρόντα ιστότοπο δεν πρέπει να ερμηνεύεται ως σύσταση, προτροπή, προσφορά ή πρόσκληση για αγορά, πώληση, διακράτηση, μεταφορά ή άλλη συναλλαγή σε οποιοδήποτε χρηματοοικονομικό προϊόν, τραπεζική υπηρεσία, μέσο πληρωμών ή ψηφιακό περιουσιακό στοιχείο, εκτός όπου δηλώνεται ρητά και επιτρέπεται νόμιμα.',
     'disclosures.section1.p2':
-      'Η LLOYDS Bank μπορεί να παρέχει ή να διευκολύνει την πρόσβαση σε υπηρεσίες που σχετίζονται με fiat, τραπεζικές υπηρεσίες, πληρωμές, κάρτες, ταμειακή διαχείριση και ψηφιακά περιουσιακά στοιχεία, με την επιφύλαξη των εφαρμοστέων νόμων, των όρων αδειοδότησης, των εσωτερικών πολιτικών κινδύνου, της επιλεξιμότητας πελατών, των απαιτήσεων onboarding και των περιορισμών δικαιοδοσίας.',
+      'Η Norton μπορεί να παρέχει ή να διευκολύνει την πρόσβαση σε υπηρεσίες που σχετίζονται με fiat, τραπεζικές υπηρεσίες, πληρωμές, κάρτες, ταμειακή διαχείριση και ψηφιακά περιουσιακά στοιχεία, με την επιφύλαξη των εφαρμοστέων νόμων, των όρων αδειοδότησης, των εσωτερικών πολιτικών κινδύνου, της επιλεξιμότητας πελατών, των απαιτήσεων onboarding και των περιορισμών δικαιοδοσίας.',
 
     'disclosures.section2.title': '2. Καμία προσφορά ή προτροπή όπου υπάρχει περιορισμός',
     'disclosures.section2.p1':
-      'Η πρόσβαση σε αυτόν τον ιστότοπο και στις υπηρεσίες που περιγράφονται στο παρόν μπορεί να είναι περιορισμένη ή απαγορευμένη σε ορισμένες δικαιοδοσίες. Τίποτα στον παρόντα ιστότοπο δεν απευθύνεται ή δεν προορίζεται για διανομή σε οποιοδήποτε πρόσωπο ή οντότητα σε δικαιοδοσία όπου μια τέτοια διανομή, πρόσβαση ή χρήση θα ήταν παράνομη ή θα απαιτούσε καταχώριση, άδεια ή εξουσιοδότηση που δεν κατέχει η LLOYDS Bank ή οι σχετικές συνδεδεμένες εταιρείες ή συνεργάτες της.',
+      'Η πρόσβαση σε αυτόν τον ιστότοπο και στις υπηρεσίες που περιγράφονται στο παρόν μπορεί να είναι περιορισμένη ή απαγορευμένη σε ορισμένες δικαιοδοσίες. Τίποτα στον παρόντα ιστότοπο δεν απευθύνεται ή δεν προορίζεται για διανομή σε οποιοδήποτε πρόσωπο ή οντότητα σε δικαιοδοσία όπου μια τέτοια διανομή, πρόσβαση ή χρήση θα ήταν παράνομη ή θα απαιτούσε καταχώριση, άδεια ή εξουσιοδότηση που δεν κατέχει η Norton ή οι σχετικές συνδεδεμένες εταιρείες ή συνεργάτες της.',
     'disclosures.section2.p2':
       'Αποτελεί δική σας ευθύνη να διασφαλίσετε ότι η πρόσβαση και η χρήση του παρόντος ιστοτόπου και οποιωνδήποτε σχετικών υπηρεσιών είναι νόμιμες στη δικαιοδοσία σας και σύμφωνες με όλες τις εφαρμοστέες νομικές και κανονιστικές απαιτήσεις.',
 
@@ -813,11 +813,11 @@ export const disclosuresTranslations = {
     'disclosures.section3.p1':
       'Τα προϊόντα και οι υπηρεσίες που αναφέρονται στον παρόντα ιστότοπο ενδέχεται να μην είναι διαθέσιμα σε όλους τους πελάτες, σε όλες τις περιοχές ή ανά πάσα στιγμή. Η διαθεσιμότητα μπορεί να εξαρτάται από τον τύπο πελάτη, το αποτέλεσμα του onboarding, τη δικαιοδοσία, το κανονιστικό καθεστώς, τον έλεγχο κυρώσεων, την αξιολόγηση κινδύνου, την καταλληλότητα του προϊόντος, λειτουργικούς παράγοντες, την υποστήριξη τραπεζικών συνεργατών, την υποστήριξη θεματοφυλακής και άλλες εσωτερικές ή τρίτες προϋποθέσεις.',
     'disclosures.section3.p2':
-      'Η LLOYDS Bank διατηρεί το δικαίωμα να τροποποιεί, να αναστέλλει, να αποσύρει, να περιορίζει ή να διακόπτει οποιοδήποτε προϊόν, λειτουργία, δικαιοδοσία, κανάλι υπηρεσίας, υποστήριξη περιουσιακών στοιχείων ή τμήμα πελατών ανά πάσα στιγμή, στον βαθμό που επιτρέπεται από το εφαρμοστέο δίκαιο.',
+      'Η Norton διατηρεί το δικαίωμα να τροποποιεί, να αναστέλλει, να αποσύρει, να περιορίζει ή να διακόπτει οποιοδήποτε προϊόν, λειτουργία, δικαιοδοσία, κανάλι υπηρεσίας, υποστήριξη περιουσιακών στοιχείων ή τμήμα πελατών ανά πάσα στιγμή, στον βαθμό που επιτρέπεται από το εφαρμοστέο δίκαιο.',
 
     'disclosures.section4.title': '4. Ανακοίνωση για τραπεζικές υπηρεσίες και υπηρεσίες fiat',
     'disclosures.section4.p1':
-      'Οι τραπεζικές υπηρεσίες, οι υπηρεσίες fiat, μεταφορών, πληρωμών, καρτών, ταμειακής διαχείρισης και οι συναφείς υπηρεσίες μπορεί να παρέχονται απευθείας από τη LLOYDS Bank, μέσω συνδεδεμένων εταιρειών ή σε συνεργασία με τρίτα τραπεζικά ιδρύματα, παρόχους επεξεργασίας πληρωμών, εκδότες καρτών, ιδρύματα ανταποκριτών, ενδιάμεσους διακανονισμού ή ρυθμιζόμενους συνεργάτες.',
+      'Οι τραπεζικές υπηρεσίες, οι υπηρεσίες fiat, μεταφορών, πληρωμών, καρτών, ταμειακής διαχείρισης και οι συναφείς υπηρεσίες μπορεί να παρέχονται απευθείας από τη Norton, μέσω συνδεδεμένων εταιρειών ή σε συνεργασία με τρίτα τραπεζικά ιδρύματα, παρόχους επεξεργασίας πληρωμών, εκδότες καρτών, ιδρύματα ανταποκριτών, ενδιάμεσους διακανονισμού ή ρυθμιζόμενους συνεργάτες.',
     'disclosures.section4.p2':
       'Οι χρόνοι επεξεργασίας, η εκτέλεση συναλλαγών, ο διακανονισμός, η μετατροπή νομισμάτων, η δρομολόγηση μεταφορών, η διαθεσιμότητα υπηρεσιών και η λειτουργικότητα λογαριασμών μπορεί να επηρεάζονται από απαιτήσεις ενδιάμεσων, κανονιστικούς ελέγχους, ελέγχους κυρώσεων, συνθήκες αγοράς, ώρες διακοπής, αργίες, τεχνικές εξαρτήσεις και λειτουργικές καθυστερήσεις.',
 
@@ -825,7 +825,7 @@ export const disclosuresTranslations = {
     'disclosures.section5.p1':
       "Τα κρυπτονομίσματα γίνονται δεκτά μόνο ως εξωτερικός τρόπος πληρωμής φόρων και προσθήκης χρημάτων. Οι λογαριασμοί τηρούν συμβατικά νομίσματα· δεν παρέχονται υπόλοιπα κρυπτονομισμάτων, συναλλαγές, staking ή φύλαξη.",
     'disclosures.section5.p2':
-      'Δεν υποστηρίζονται όλα τα ψηφιακά περιουσιακά στοιχεία και τα υποστηριζόμενα περιουσιακά στοιχεία μπορούν να αλλάξουν, να ανασταλούν, να διαγραφούν, να περιοριστούν ή να διακοπούν ανά πάσα στιγμή. Η LLOYDS Bank δεν εγγυάται συνεχή υποστήριξη για οποιοδήποτε συγκεκριμένο δίκτυο blockchain, token, πρότυπο wallet, πρωτόκολλο ή χαρακτηριστικό περιουσιακού στοιχείου.',
+      'Δεν υποστηρίζονται όλα τα ψηφιακά περιουσιακά στοιχεία και τα υποστηριζόμενα περιουσιακά στοιχεία μπορούν να αλλάξουν, να ανασταλούν, να διαγραφούν, να περιοριστούν ή να διακοπούν ανά πάσα στιγμή. Η Norton δεν εγγυάται συνεχή υποστήριξη για οποιοδήποτε συγκεκριμένο δίκτυο blockchain, token, πρότυπο wallet, πρωτόκολλο ή χαρακτηριστικό περιουσιακού στοιχείου.',
 
     'disclosures.section6.title': '6. Ανακοίνωση κινδύνου ψηφιακών περιουσιακών στοιχείων',
     'disclosures.section6.p1':
@@ -835,7 +835,7 @@ export const disclosuresTranslations = {
 
     'disclosures.section7.title': '7. Ανακοίνωση για δίκτυα blockchain',
     'disclosures.section7.p1':
-      'Τα δίκτυα blockchain λειτουργούν ανεξάρτητα από τη LLOYDS Bank και μπορεί να υπόκεινται σε συμφόρηση, forks, συμπεριφορά επικυρωτών ή miners, επιθέσεις δικτύου, αλλαγές πρωτοκόλλου, ευπάθειες λογισμικού, διακοπές κόμβων, αναδιάταξη συναλλαγών, αποτυχία συναλλαγών ή μόνιμα γεγονότα απώλειας. Οι χρόνοι επιβεβαίωσης συναλλαγών μπορεί να διαφέρουν και βρίσκονται εκτός του ελέγχου μας.',
+      'Τα δίκτυα blockchain λειτουργούν ανεξάρτητα από τη Norton και μπορεί να υπόκεινται σε συμφόρηση, forks, συμπεριφορά επικυρωτών ή miners, επιθέσεις δικτύου, αλλαγές πρωτοκόλλου, ευπάθειες λογισμικού, διακοπές κόμβων, αναδιάταξη συναλλαγών, αποτυχία συναλλαγών ή μόνιμα γεγονότα απώλειας. Οι χρόνοι επιβεβαίωσης συναλλαγών μπορεί να διαφέρουν και βρίσκονται εκτός του ελέγχου μας.',
     'disclosures.section7.p2':
       'Οι συναλλαγές blockchain μπορεί να είναι μη αναστρέψιμες. Μόλις μια συναλλαγή έχει εκκινηθεί, μεταδοθεί ή επιβεβαιωθεί σε δίκτυο blockchain, ενδέχεται να μην είναι δυνατή η ακύρωση, η αναστροφή, η ανάκτηση ή η τροποποίησή της.',
 
@@ -843,7 +843,7 @@ export const disclosuresTranslations = {
     'disclosures.section8.p1':
       'Οι πελάτες είναι αποκλειστικά υπεύθυνοι για την επαλήθευση διευθύνσεων wallet, στοιχείων προορισμού, υποστηριζόμενων περιουσιακών στοιχείων, συμβατότητας δικτύου, memo tags, αναφορών πληρωμής και οδηγιών συναλλαγής πριν από την έναρξη οποιασδήποτε μεταφοράς κεφαλαίων fiat ή ψηφιακών περιουσιακών στοιχείων.',
     'disclosures.section8.p2':
-      'Η LLOYDS Bank δεν ευθύνεται για απώλειες που προκύπτουν από ανακριβείς οδηγίες πληρωμής, μη υποστηριζόμενα περιουσιακά στοιχεία, μη συμβατά δίκτυα blockchain, εσφαλμένες διευθύνσεις wallet, παραλειφθέντα tags ή αναφορές, αστοχίες wallet τρίτων ή σφάλμα χρήστη.',
+      'Η Norton δεν ευθύνεται για απώλειες που προκύπτουν από ανακριβείς οδηγίες πληρωμής, μη υποστηριζόμενα περιουσιακά στοιχεία, μη συμβατά δίκτυα blockchain, εσφαλμένες διευθύνσεις wallet, παραλειφθέντα tags ή αναφορές, αστοχίες wallet τρίτων ή σφάλμα χρήστη.',
 
     'disclosures.section9.title': '9. Καμία επενδυτική συμβουλή',
     'disclosures.section9.p1':
@@ -853,11 +853,11 @@ export const disclosuresTranslations = {
 
     'disclosures.section10.title': '10. Καμία σχέση εμπιστευματικού χαρακτήρα',
     'disclosures.section10.p1':
-      'Εκτός εάν συμφωνηθεί ρητά σε ξεχωριστή γραπτή συμφωνία, η LLOYDS Bank δεν ενεργεί ως θεματοφύλακας εμπιστοσύνης, επενδυτικός σύμβουλος, trustee, broker, αντιπρόσωπος, φορολογικός σύμβουλος, νομικός σύμβουλος ή προσωπικός χρηματοοικονομικός σύμβουλός σας μόνο λόγω της πρόσβασής σας στον παρόντα ιστότοπο ή της χρήσης οποιασδήποτε υπηρεσίας που αναφέρεται στο παρόν.',
+      'Εκτός εάν συμφωνηθεί ρητά σε ξεχωριστή γραπτή συμφωνία, η Norton δεν ενεργεί ως θεματοφύλακας εμπιστοσύνης, επενδυτικός σύμβουλος, trustee, broker, αντιπρόσωπος, φορολογικός σύμβουλος, νομικός σύμβουλος ή προσωπικός χρηματοοικονομικός σύμβουλός σας μόνο λόγω της πρόσβασής σας στον παρόντα ιστότοπο ή της χρήσης οποιασδήποτε υπηρεσίας που αναφέρεται στο παρόν.',
 
     'disclosures.section11.title': '11. Καμία εγγύηση αποδόσεων ή επίδοσης',
     'disclosures.section11.p1':
-      'Η LLOYDS Bank δεν εγγυάται κανένα ποσοστό απόδοσης, διατήρηση αξίας, αποτέλεσμα τιμής, απόδοση, κέρδος, ποιότητα εκτέλεσης, επίπεδο ρευστότητας, συνέχεια πρόσβασης στην αγορά ή μελλοντική επίδοση σε σχέση με οποιοδήποτε προϊόν, υπηρεσία ή ψηφιακό περιουσιακό στοιχείο.',
+      'Η Norton δεν εγγυάται κανένα ποσοστό απόδοσης, διατήρηση αξίας, αποτέλεσμα τιμής, απόδοση, κέρδος, ποιότητα εκτέλεσης, επίπεδο ρευστότητας, συνέχεια πρόσβασης στην αγορά ή μελλοντική επίδοση σε σχέση με οποιοδήποτε προϊόν, υπηρεσία ή ψηφιακό περιουσιακό στοιχείο.',
     'disclosures.section11.p2':
       'Οποιαδήποτε παραδείγματα, σενάρια, στοιχεία ή απεικονίσεις παρέχονται στον παρόντα ιστότοπο μόνο για ενημερωτικούς σκοπούς και δεν πρέπει να θεωρούνται διαβεβαιώσεις, προβλέψεις ή υποσχέσεις μελλοντικών αποτελεσμάτων.',
 
@@ -865,11 +865,11 @@ export const disclosuresTranslations = {
     'disclosures.section12.p1':
       'Ορισμένες υπηρεσίες μπορεί να εξαρτώνται από τρίτους παρόχους, συμπεριλαμβανομένων τραπεζικών ιδρυμάτων, σχημάτων καρτών, θεματοφυλάκων, παρόχων υποδομής blockchain, παρόχων επαλήθευσης ταυτότητας, τόπων ρευστότητας, παρόχων επεξεργασίας πληρωμών, παρόχων cloud, παρόχων analytics και άλλων παρόχων τεχνολογίας ή υπηρεσιών συμμόρφωσης.',
     'disclosures.section12.p2':
-      'Η LLOYDS Bank δεν ευθύνεται για πράξεις, παραλείψεις, αφερεγγυότητα, διακοπές υπηρεσιών, περιορισμούς, παραπτώματα, τεχνικές αστοχίες ή καθυστερήσεις τρίτων, εκτός στον βαθμό που τέτοια ευθύνη δεν μπορεί να αποκλειστεί νομίμως.',
+      'Η Norton δεν ευθύνεται για πράξεις, παραλείψεις, αφερεγγυότητα, διακοπές υπηρεσιών, περιορισμούς, παραπτώματα, τεχνικές αστοχίες ή καθυστερήσεις τρίτων, εκτός στον βαθμό που τέτοια ευθύνη δεν μπορεί να αποκλειστεί νομίμως.',
 
     'disclosures.section13.title': '13. Ανακοίνωση για συμμόρφωση, AML και κυρώσεις',
     'disclosures.section13.p1':
-      'Η LLOYDS Bank μπορεί να διενεργεί δέουσα επιμέλεια πελάτη, ενισχυμένη δέουσα επιμέλεια, έλεγχο κυρώσεων, έλεγχο πολιτικώς εκτεθειμένων προσώπων, έλεγχο adverse media, παρακολούθηση συναλλαγών, έλεγχο wallet, έλεγχο προέλευσης κεφαλαίων, έλεγχο προέλευσης περιουσίας και άλλους ελέγχους συμμόρφωσης όπως απαιτούνται από τον νόμο, τη ρύθμιση, την εσωτερική πολιτική ή τα πρότυπα διαχείρισης κινδύνου.',
+      'Η Norton μπορεί να διενεργεί δέουσα επιμέλεια πελάτη, ενισχυμένη δέουσα επιμέλεια, έλεγχο κυρώσεων, έλεγχο πολιτικώς εκτεθειμένων προσώπων, έλεγχο adverse media, παρακολούθηση συναλλαγών, έλεγχο wallet, έλεγχο προέλευσης κεφαλαίων, έλεγχο προέλευσης περιουσίας και άλλους ελέγχους συμμόρφωσης όπως απαιτούνται από τον νόμο, τη ρύθμιση, την εσωτερική πολιτική ή τα πρότυπα διαχείρισης κινδύνου.',
     'disclosures.section13.p2':
       'Μπορούμε να καθυστερούμε, να απορρίπτουμε, να μπλοκάρουμε, να παγώνουμε, να αναστέλλουμε, να αναφέρουμε ή να περιορίζουμε συναλλαγές, υπηρεσίες, πρόσβαση σε λογαριασμούς ή σχέσεις πελατών όταν αυτό απαιτείται ή επιτρέπεται από τον νόμο ή όταν κρίνουμε ότι μπορεί να υπάρχει αυξημένος νομικός, κανονιστικός, κυρωτικός, κίνδυνος απάτης ή χρηματοοικονομικού εγκλήματος.',
 
@@ -895,17 +895,17 @@ export const disclosuresTranslations = {
     'disclosures.section17.p1':
       'Οι πελάτες είναι αποκλειστικά υπεύθυνοι για τον προσδιορισμό και την εκπλήρωση των δικών τους φορολογικών υποχρεώσεων που συνδέονται με οποιαδήποτε υπηρεσία, προϊόν, λογαριασμό, συναλλαγή fiat, συναλλαγή ψηφιακού περιουσιακού στοιχείου, μετατροπή, μεταφορά, διακράτηση, κέρδος, ζημία ή γεγονός εισοδήματος.',
     'disclosures.section17.p2':
-      'Η LLOYDS Bank δεν παρέχει φορολογικές συμβουλές μέσω του παρόντος ιστοτόπου. Θα πρέπει να λαμβάνεται ανεξάρτητη επαγγελματική φορολογική συμβουλή υπό το πρίσμα των ειδικών περιστάσεων και δικαιοδοσιών σας.',
+      'Η Norton δεν παρέχει φορολογικές συμβουλές μέσω του παρόντος ιστοτόπου. Θα πρέπει να λαμβάνεται ανεξάρτητη επαγγελματική φορολογική συμβουλή υπό το πρίσμα των ειδικών περιστάσεων και δικαιοδοσιών σας.',
 
     'disclosures.section18.title': '18. Μελλοντοστρεφείς και ενημερωτικές δηλώσεις',
     'disclosures.section18.p1':
       'Ορισμένες δηλώσεις στον παρόντα ιστότοπο μπορεί να περιγράφουν προγραμματισμένες λειτουργίες, μελλοντική διαθεσιμότητα υπηρεσιών, αναμενόμενες ενσωματώσεις, στοχευμένα χρονοδιαγράμματα, κατεύθυνση δραστηριότητας ή λειτουργικούς στόχους. Οι δηλώσεις αυτές είναι μόνο ενημερωτικές και υπόκεινται σε αλλαγές χωρίς προειδοποίηση.',
     'disclosures.section18.p2':
-      'Η LLOYDS Bank δεν αναλαμβάνει καμία υποχρέωση να διατηρεί, να ενημερώνει ή να συμπληρώνει μελλοντοστρεφείς δηλώσεις, εκτός όπου αυτό απαιτείται από τον νόμο.',
+      'Η Norton δεν αναλαμβάνει καμία υποχρέωση να διατηρεί, να ενημερώνει ή να συμπληρώνει μελλοντοστρεφείς δηλώσεις, εκτός όπου αυτό απαιτείται από τον νόμο.',
 
     'disclosures.section19.title': '19. Ακρίβεια περιεχομένου ιστοτόπου',
     'disclosures.section19.p1':
-      'Παρόλο που η LLOYDS Bank επιδιώκει να διασφαλίζει ότι οι πληροφορίες του ιστοτόπου είναι ακριβείς και ενημερωμένες, ενδέχεται να προκύψουν σφάλματα, παραλείψεις, καθυστερήσεις, ανακρίβειες ή παρωχημένο περιεχόμενο. Δεν παρέχεται καμία δήλωση ή εγγύηση ότι το περιεχόμενο του ιστοτόπου είναι πλήρες, επίκαιρο, χωρίς σφάλματα ή κατάλληλο για τον προοριζόμενο σκοπό σας.',
+      'Παρόλο που η Norton επιδιώκει να διασφαλίζει ότι οι πληροφορίες του ιστοτόπου είναι ακριβείς και ενημερωμένες, ενδέχεται να προκύψουν σφάλματα, παραλείψεις, καθυστερήσεις, ανακρίβειες ή παρωχημένο περιεχόμενο. Δεν παρέχεται καμία δήλωση ή εγγύηση ότι το περιεχόμενο του ιστοτόπου είναι πλήρες, επίκαιρο, χωρίς σφάλματα ή κατάλληλο για τον προοριζόμενο σκοπό σας.',
     'disclosures.section19.p2':
       'Η επίσημη τεκμηρίωση πελάτη, οι εκτελεσθείσες συμφωνίες, οι όροι λογαριασμών, οι ειδοποιήσεις υπηρεσιών και οι άμεσες επικοινωνίες θα υπερισχύουν οποιασδήποτε γενικής περίληψης ιστοτόπου ή περιγραφής μάρκετινγκ στον βαθμό ασυνέπειας.',
 
@@ -919,14 +919,14 @@ export const disclosuresTranslations = {
 
     'disclosures.section22.title': '22. Αλλαγές στις ανακοινώσεις',
     'disclosures.section22.p1':
-      'Η LLOYDS Bank μπορεί να ενημερώνει, να αναθεωρεί, να συμπληρώνει ή να αντικαθιστά τις παρούσες ανακοινώσεις ανά πάσα στιγμή ώστε να αντικατοπτρίζει αλλαγές στον νόμο, τη ρύθμιση, τη δομή υπηρεσιών, τη θέση αδειοδότησης, το λειτουργικό μοντέλο, τις συμφωνίες με συνεργάτες, τους παράγοντες κινδύνου ή το περιεχόμενο του ιστοτόπου.',
+      'Η Norton μπορεί να ενημερώνει, να αναθεωρεί, να συμπληρώνει ή να αντικαθιστά τις παρούσες ανακοινώσεις ανά πάσα στιγμή ώστε να αντικατοπτρίζει αλλαγές στον νόμο, τη ρύθμιση, τη δομή υπηρεσιών, τη θέση αδειοδότησης, το λειτουργικό μοντέλο, τις συμφωνίες με συνεργάτες, τους παράγοντες κινδύνου ή το περιεχόμενο του ιστοτόπου.',
     'disclosures.section22.p2':
       'Η συνεχής χρήση του ιστοτόπου ή των σχετικών υπηρεσιών μετά την έναρξη ισχύος ενημερωμένων ανακοινώσεων μπορεί να συνιστά αναγνώριση των αναθεωρημένων ανακοινώσεων στον βαθμό που επιτρέπεται από τον νόμο.',
 
     'disclosures.contact.title': '23. Επικοινωνήστε μαζί μας',
     'disclosures.contact.p1':
       'Ερωτήσεις σχετικά με τις παρούσες ανακοινώσεις, ειδοποιήσεις προϊόντων, κανονιστικές δηλώσεις ή νομικό περιεχόμενο ιστοτόπου θα πρέπει να απευθύνονται στη:',
-    'disclosures.contact.office': 'LLOYDS Bank',
+    'disclosures.contact.office': 'Norton',
     'disclosures.contact.department': 'Υπηρεσία Νομικών Υποθέσεων και Συμμόρφωσης',
     'disclosures.contact.address1': '[Εισαγάγετε την καταχωρισμένη διεύθυνση]',
     'disclosures.contact.address2': '[Εισαγάγετε πόλη, χώρα και ταχυδρομικό κώδικα]',

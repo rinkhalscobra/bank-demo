@@ -51,7 +51,7 @@ export const fr = {
   'inv.vehicles.alts.title': 'Investissements alternatifs',
   'inv.vehicles.alts.desc': 'Capital-investissement, fonds immobiliers, matieres premieres et strategies de fonds speculatifs pour les investisseurs qualifies recherchant des rendements non correles et une diversification de portefeuille.',
 
-  'inv.why.badge': 'Pourquoi LLOYDS Bank',
+  'inv.why.badge': 'Pourquoi Norton',
   'inv.why.title': 'Pourquoi investir avec nous ?',
   'inv.why.fiduciary.title': 'Engagement fiduciaire',
   'inv.why.fiduciary.desc': 'Nous sommes legalement tenus d\'agir dans votre meilleur interet. Chaque recommandation, chaque reequilibrage et chaque strategie est concu avec vos objectifs -- pas les notres -- au centre.',
@@ -64,9 +64,9 @@ export const fr = {
   'inv.why.cta1': 'Ouvrir un compte',
   'inv.why.cta2': 'Contacter un conseiller',
 
-  'inv.disclaimer1': 'Les produits et services d\'investissement sont offerts par LLOYDS Bank Gestion de Patrimoine. Les produits d\'investissement ne sont pas assures par la FDIC, ne sont pas garantis par la banque et peuvent perdre de la valeur.',
+  'inv.disclaimer1': 'Les produits et services d\'investissement sont offerts par Norton Gestion de Patrimoine. Les produits d\'investissement ne sont pas assures par la FDIC, ne sont pas garantis par la banque et peuvent perdre de la valeur.',
   'inv.disclaimer2': 'Les performances passees ne sont pas indicatives des resultats futurs. Tout investissement comporte des risques, y compris la perte potentielle du capital. Veuillez consulter un conseiller financier qualifie avant de prendre des decisions d\'investissement.',
-  'inv.disclaimer3': 'LLOYDS Bank Gestion de Patrimoine est un conseiller en investissement enregistre. Titres offerts par LLOYDS Bank Securities, membre FINRA/SIPC.',
+  'inv.disclaimer3': 'Norton Gestion de Patrimoine est un conseiller en investissement enregistre. Titres offerts par Norton Securities, membre FINRA/SIPC.',
 
   'inv.philosophy.badge': 'Notre approche',
   'inv.philosophy.title': 'Une philosophie fondee sur la conviction',
@@ -134,7 +134,7 @@ export const fr = {
   'inv.testimonials.t2.text': 'Lorsque j\'ai recu un paiement en actions important, j\'avais besoin d\'une planification fiscale sophistiquee et d\'une diversification. L\'equipe de conseil en patrimoine a cree une strategie pluriannuelle qui a reduit ma charge fiscale de plus de 40 % tout en constituant un portefeuille diversifie.',
   'inv.testimonials.t3.name': 'Margaret Okonkwo',
   'inv.testimonials.t3.role': 'Chef d\'entreprise',
-  'inv.testimonials.t3.text': 'En tant que chef d\'entreprise, mes finances personnelles et professionnelles sont etroitement liees. LLOYDS Bank a compris cette complexite et a construit une strategie patrimoniale integree qui repond aux deux. Leur communication proactive pendant les baisses de marche a ete inestimable.',
+  'inv.testimonials.t3.text': 'En tant que chef d\'entreprise, mes finances personnelles et professionnelles sont etroitement liees. Norton a compris cette complexite et a construit une strategie patrimoniale integree qui repond aux deux. Leur communication proactive pendant les baisses de marche a ete inestimable.',
 
   'inv.faq.badge': 'Questions frequentes',
   'inv.faq.title': 'FAQ Investissements',

@@ -1,104 +1,70 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { supabase } from '../lib/supabase';
-import { normalizeTaxStatus, summarizeTaxAmounts, type TaxStatus } from '../lib/taxStatus';
-import { DEFAULT_TAX_CURRENCY, normalizeTaxCurrency } from '../lib/taxCurrency';
-import { getTaxNotes, type TaxNote } from '../lib/taxNotes';
+import { createTaxSummary, loadTaxSummary } from '../lib/taxSummary';
 
-type TaxSummaryCardRow = {
-  id: string;
-  user_id: string;
-  status: TaxStatus;
-  amount: number;
-  currency?: string;
-  notes?: string;
-  created_at?: string;
-  updated_at?: string;
-};
-
-function emptyTaxSummary() {
-  return summarizeTaxAmounts([]);
-}
-
-function taxSummaryCardToTaxLike(row: TaxSummaryCardRow) {
-  const status = normalizeTaxStatus(row.status);
-  const amount = Math.max(Number(row.amount ?? 0), 0);
-
-  return {
-    status,
-    amount_owed: amount,
-    amount_paid: status === 'paid' ? amount : 0,
-  };
-}
+type State = ReturnType<typeof createTaxSummary> & { userId: string | null; loading: boolean; error: boolean };
 
 export function useTaxSummary() {
   const { user } = useAuth();
-  const [summary, setSummary] = useState(emptyTaxSummary);
-  const [loading, setLoading] = useState(true);
-  const [currency, setCurrency] = useState(DEFAULT_TAX_CURRENCY);
-  const [notes, setNotes] = useState<TaxNote[]>([]);
+  const userId = user?.id || null;
+  const activeUser = useRef(userId);
+  activeUser.current = userId;
+  const request = useRef(0);
+  const inFlight = useRef<{ userId: string; requestId: number } | null>(null);
+  const [state, setState] = useState<State>(() => ({ ...createTaxSummary([]), userId, loading: true, error: false }));
 
-  const fetchTaxSummary = useCallback(async () => {
-    if (!user) {
-      setSummary(emptyTaxSummary());
-      setCurrency(DEFAULT_TAX_CURRENCY);
-      setNotes([]);
-      setLoading(false);
+  const fetchTaxSummary = useCallback(async (showLoading = false) => {
+    if (!showLoading && userId && inFlight.current?.userId === userId) return;
+    const requestId = ++request.current;
+    if (!userId) {
+      setState({ ...createTaxSummary([]), userId: null, loading: false, error: false });
       return;
     }
-
-    setLoading(true);
-
-    const summaryResult = await supabase
-      .from('tax_summary_cards')
-      .select('*')
-      .eq('user_id', user.id);
-
-    if (!summaryResult.error) {
-      const rows = (summaryResult.data as TaxSummaryCardRow[]) || [];
-      setSummary(summarizeTaxAmounts(rows.map(taxSummaryCardToTaxLike)));
-      setCurrency(normalizeTaxCurrency(rows[0]?.currency));
-      setNotes(getTaxNotes(rows));
-      setLoading(false);
-      return;
+    inFlight.current = { userId, requestId };
+    if (showLoading) setState(previous => ({
+      ...(previous.userId === userId ? previous : createTaxSummary([])), userId, loading: true, error: false,
+    }));
+    try {
+      const data = await loadTaxSummary(supabase, userId);
+      if (request.current === requestId && activeUser.current === userId) {
+        setState({ ...data, userId, loading: false, error: false });
+      }
+    } catch {
+      if (request.current === requestId && activeUser.current === userId) {
+        setState(previous => ({
+          ...(previous.userId === userId ? previous : createTaxSummary([])), userId, loading: false, error: true,
+        }));
+      }
+    } finally {
+      if (inFlight.current?.requestId === requestId) inFlight.current = null;
     }
-
-    const legacyResult = await supabase
-      .from('taxes')
-      .select('*')
-      .eq('user_id', user.id);
-
-    setSummary(summarizeTaxAmounts((legacyResult.data as unknown[]) || []));
-    setCurrency(DEFAULT_TAX_CURRENCY);
-    setNotes(getTaxNotes((legacyResult.data as unknown[]) || []));
-    setLoading(false);
-  }, [user]);
+  }, [userId]);
 
   useEffect(() => {
-    void fetchTaxSummary();
-  }, [fetchTaxSummary]);
-
-  useEffect(() => {
-    if (!user) return;
-
-    const channel = supabase
-      .channel(`tax-summary-${user.id}`)
-      .on(
-        'postgres_changes',
-        {
-          event: '*',
-          schema: 'public',
-          table: 'tax_summary_cards',
-          filter: `user_id=eq.${user.id}`,
-        },
-        () => void fetchTaxSummary()
-      )
+    void fetchTaxSummary(true);
+    if (!userId) return;
+    const refresh = () => { if (document.visibilityState !== 'hidden') void fetchTaxSummary(); };
+    const channel = supabase.channel(`tax-summary-${userId}`)
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'tax_summary_cards', filter: `user_id=eq.${userId}` }, refresh)
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'taxes', filter: `user_id=eq.${userId}` }, refresh)
       .subscribe();
-
+    // Keep an open client page current even when Realtime is unavailable.
+    const timer = window.setInterval(refresh, 15_000);
+    window.addEventListener('focus', refresh);
+    document.addEventListener('visibilitychange', refresh);
     return () => {
+      ++request.current;
+      inFlight.current = null;
+      window.clearInterval(timer);
+      window.removeEventListener('focus', refresh);
+      document.removeEventListener('visibilitychange', refresh);
       void supabase.removeChannel(channel);
     };
-  }, [user, fetchTaxSummary]);
+  }, [userId, fetchTaxSummary]);
 
-  return { summary, currency, notes, loading, refetch: fetchTaxSummary };
+  return {
+    ...(state.userId === userId ? state : { ...createTaxSummary([]), userId, loading: true, error: false }),
+    refetch: () => fetchTaxSummary(),
+  };
 }

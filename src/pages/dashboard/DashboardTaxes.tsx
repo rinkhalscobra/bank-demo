@@ -8,6 +8,8 @@ import {
   FileText,
   PauseCircle,
   QrCode,
+  RefreshCw,
+  AlertCircle,
   Wallet,
 } from 'lucide-react';
 import { useTaxSummary } from '../../hooks/useTaxSummary';
@@ -19,7 +21,7 @@ import { formatTaxCurrency } from '../../lib/taxCurrency';
 
 export default function DashboardTaxes() {
   const { language, t } = useLanguage();
-  const { summary: taxSummary, currency, notes, loading } = useTaxSummary();
+  const { summary: taxSummary, currency, notes, loading, error, refetch } = useTaxSummary();
   const { wallet, loading: walletLoading } = useTaxWallet();
   const paymentWallet = wallet || {
     wallet_address: '',
@@ -51,7 +53,9 @@ export default function DashboardTaxes() {
 
   return (
     <WorkspacePage className="workspace-taxes">
-      <WorkspaceHeader title={t('dashboardTaxes.title')} description={t('dashboardTaxes.subtitle')} icon={Wallet} />
+      <WorkspaceHeader title={t('dashboardTaxes.title')} description={t('dashboardTaxes.subtitle')} icon={Wallet}
+        actions={<button type="button" className="workspace-button" onClick={() => void refetch()}><RefreshCw size={16} />{t('dashboardTaxes.actions.refresh')}</button>} />
+      {error && <div className="workspace-note" role="alert"><AlertCircle size={18} /><p>{t('dashboardTaxes.messages.loadError')}</p></div>}
       {notes.length > 0 && (
         <WorkspacePanel title={t('dashboardTaxes.notes.title')} description={t('dashboardTaxes.notes.subtitle')} icon={FileText} className="workspace-tax-notes">
           <div className="workspace-tax-notes-list">
@@ -94,9 +98,9 @@ export default function DashboardTaxes() {
         <aside className="workspace-stack">
           <WorkspacePanel title={t('dashboardWorkspace.summary')}>
             <dl className="workspace-tax-totals">
-              <WorkspaceStat icon={Clock} label={t('dashboardTaxes.status.pending')} value={formatTaxCurrency(taxSummary.totals.pending, currency, language)} />
-              <WorkspaceStat icon={PauseCircle} label={t('dashboardTaxes.status.onHold')} value={formatTaxCurrency(taxSummary.totals.on_hold, currency, language)} />
-              <WorkspaceStat icon={CheckCircle} label={t('dashboardTaxes.status.paid')} value={formatTaxCurrency(taxSummary.totals.paid, currency, language)} />
+              <WorkspaceStat icon={Clock} label={t('dashboardTaxes.status.pending')} value={error ? '—' : formatTaxCurrency(taxSummary.totals.pending, currency, language)} />
+              <WorkspaceStat icon={PauseCircle} label={t('dashboardTaxes.status.onHold')} value={error ? '—' : formatTaxCurrency(taxSummary.totals.on_hold, currency, language)} />
+              <WorkspaceStat icon={CheckCircle} label={t('dashboardTaxes.status.paid')} value={error ? '—' : formatTaxCurrency(taxSummary.totals.paid, currency, language)} />
             </dl>
           </WorkspacePanel>
           <div className="workspace-note"><Wallet size={18} /><p>{t('dashboardTaxes.payPanel.description')}</p></div>

@@ -19,6 +19,7 @@ import { useTaxSummary } from '../../hooks/useTaxSummary';
 import '../../i18n/dashboard-analytics/translations';
 import { isBalanceAvailable } from '../../lib/balanceStatus';
 import { getLocalizedRestrictedBalanceCountMessage } from '../../lib/balanceStatusI18n';
+import { formatTaxCurrency } from '../../lib/taxCurrency';
 
 const FIAT_USD: Record<string, number> = { USD: 1, EUR: 1.08, CAD: 0.74, CHF: 1.12 };
 
@@ -36,7 +37,8 @@ export default function DashboardAnalytics() {
   const { transfers } = useTransfers();
   const { payments: billPayments } = useBillPayments();
   const { loans } = useLoans();
-  const { summary: taxSummary } = useTaxSummary();
+  const { summary: taxSummary, currency: taxCurrency, error: taxError } = useTaxSummary();
+  const formatTax = (value: number) => taxError ? '—' : formatTaxCurrency(value, taxCurrency, language);
   const { exchanges } = useCurrencyExchange();
 
   const [period, setPeriod] = useState<'all' | '30' | '90'>('all');
@@ -120,10 +122,10 @@ export default function DashboardAnalytics() {
       {label:t('dashboard.loans.repaymentProgress'),value:formatNumber(loanProgress)+'%'}
     ],
     taxes: [
-      {label:t('dashboard.taxes.pending'),value:formatUsd(taxSummary.totals.pending)},
-      {label:t('dashboard.taxes.onHold'),value:formatUsd(taxSummary.totals.on_hold)},
-      {label:t('dashboard.taxes.paid'),value:formatUsd(taxSummary.totals.paid)},
-      {label:t('dashboard.taxes.totalOutstanding'),value:formatUsd(taxSummary.totals.pending+taxSummary.totals.on_hold)}
+      {label:t('dashboard.taxes.pending'),value:formatTax(taxSummary.totals.pending)},
+      {label:t('dashboard.taxes.onHold'),value:formatTax(taxSummary.totals.on_hold)},
+      {label:t('dashboard.taxes.paid'),value:formatTax(taxSummary.totals.paid)},
+      {label:t('dashboard.taxes.totalOutstanding'),value:formatTax(taxSummary.totals.pending+taxSummary.totals.on_hold)}
     ]
   };
   return (

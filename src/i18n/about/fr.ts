@@ -1,12 +1,12 @@
 export const fr = {
-  'about.hero.badge': 'A PROPOS DE LLOYDS Bank',
+  'about.hero.badge': 'A PROPOS DE Norton',
   'about.hero.title1': 'Un H\u00e9ritage d\u2019',
   'about.hero.title2': 'Excellence Financi\u00e8re',
-  'about.hero.desc': 'LLOYDS Bank propose des services financiers sûrs et transparents pour aider les particuliers, les familles et les entreprises à gérer leurs finances en toute confiance.',
+  'about.hero.desc': 'Norton propose des services financiers sûrs et transparents pour aider les particuliers, les familles et les entreprises à gérer leurs finances en toute confiance.',
 
   'about.story.badge': 'Notre Histoire',
   'about.story.title': 'Bâtie sur une Fondation de Confiance',
-  'about.story.p1': 'LLOYDS Bank repose sur une conviction simple : chaque client mérite des services bancaires équitables, transparents et fiables. Nos équipes accompagnent particuliers et entreprises avec des solutions adaptées.',
+  'about.story.p1': 'Norton repose sur une conviction simple : chaque client mérite des services bancaires équitables, transparents et fiables. Nos équipes accompagnent particuliers et entreprises avec des solutions adaptées.',
   'about.story.p2': 'Notre approche associe une gestion rigoureuse des risques, un crédit responsable et un service attentif. Nous privilégions une communication claire et des pratiques financières solides.',
   'about.story.p3': 'Aujourd\u2019hui, nous combinons des principes bancaires \u00e9prouv\u00e9s avec la technologie moderne pour offrir une exp\u00e9rience fluide qui honore notre h\u00e9ritage tout en r\u00e9pondant aux exigences d\u2019un paysage financier en \u00e9volution rapide.',
   'about.story.stat': 'Confiance',
@@ -28,7 +28,7 @@ export const fr = {
   'about.mission.v6.title': 'Responsabilit\u00e9',
   'about.mission.v6.desc': 'Nous nous tenons aux normes les plus \u00e9lev\u00e9es de responsabilit\u00e9 fiduciaire et de gouvernance d\u2019entreprise dans chaque d\u00e9cision que nous prenons.',
 
-  'about.stats.badge': 'LLOYDS Bank en un Coup d\u2019\u0152il',
+  'about.stats.badge': 'Norton en un Coup d\u2019\u0152il',
   'about.stats.title': 'Les Chiffres Parlent d\u2019Eux-m\u00eames',
   'about.stats.desc': 'Des d\u00e9cennies de croissance disciplin\u00e9e et de banque centr\u00e9e sur le client ont b\u00e2ti une institution qui figure parmi les plus fiables du secteur.',
   'about.stats.s1.value': '48 Mds\u00a0$+',
@@ -46,7 +46,7 @@ export const fr = {
 
   'about.community.badge': 'Communaut\u00e9 et Durabilit\u00e9',
   'about.community.title': 'Investir dans un Avenir Meilleur',
-  'about.community.desc': 'LLOYDS Bank croit que le v\u00e9ritable succ\u00e8s va au-del\u00e0 du bilan. Nous sommes profond\u00e9ment engag\u00e9s \u00e0 cr\u00e9er un impact positif et durable dans les communaut\u00e9s que nous servons gr\u00e2ce \u00e0 des investissements strat\u00e9giques dans l\u2019\u00e9ducation, le logement, la durabilit\u00e9 et les initiatives philanthropiques.',
+  'about.community.desc': 'Norton croit que le v\u00e9ritable succ\u00e8s va au-del\u00e0 du bilan. Nous sommes profond\u00e9ment engag\u00e9s \u00e0 cr\u00e9er un impact positif et durable dans les communaut\u00e9s que nous servons gr\u00e2ce \u00e0 des investissements strat\u00e9giques dans l\u2019\u00e9ducation, le logement, la durabilit\u00e9 et les initiatives philanthropiques.',
   'about.community.i1.title': 'Logement Abordable',
   'about.community.i1.stat': '320 M\u00a0$',
   'about.community.i1.desc': 'Engag\u00e9s dans le pr\u00eat au d\u00e9veloppement communautaire, aidant \u00e0 construire des logements abordables dans les quartiers d\u00e9favoris\u00e9s depuis 2010.',
@@ -58,11 +58,11 @@ export const fr = {
   'about.community.i3.desc': 'Neutralit\u00e9 carbone atteinte sur l\u2019ensemble de nos op\u00e9rations en 2023. Objectif 100% \u00e9nergie renouvelable dans toutes les agences d\u2019ici 2027.',
   'about.community.i4.title': 'Dons Caritatifs',
   'about.community.i4.stat': '14 M\u00a0$',
-  'about.community.i4.desc': 'Donn\u00e9s chaque ann\u00e9e via la Fondation LLOYDS Bank pour soutenir la sant\u00e9, l\u2019\u00e9ducation et les secours en cas de catastrophe dans le monde.',
+  'about.community.i4.desc': 'Donn\u00e9s chaque ann\u00e9e via la Fondation Norton pour soutenir la sant\u00e9, l\u2019\u00e9ducation et les secours en cas de catastrophe dans le monde.',
   'about.community.floatStat': '500+',
   'about.community.floatDesc': '\u00c9v\u00e9nements communautaires organis\u00e9s chaque ann\u00e9e dans toutes les r\u00e9gions',
 
-  'about.cta.title': 'Pr\u00eat \u00e0 D\u00e9couvrir la Diff\u00e9rence LLOYDS Bank\u00a0?',
+  'about.cta.title': 'Pr\u00eat \u00e0 D\u00e9couvrir la Diff\u00e9rence Norton\u00a0?',
   'about.cta.desc': 'Que vous ouvriez votre premier compte, planifiiez votre retraite ou d\u00e9veloppiez votre entreprise \u00e0 l\u2019international, notre \u00e9quipe de professionnels d\u00e9vou\u00e9s est l\u00e0 pour vous accompagner \u00e0 chaque \u00e9tape.',
   'about.cta.btn1': 'Prendre Rendez-vous',
   'about.cta.btn2': 'Ouvrir un Compte',
